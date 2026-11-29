@@ -2,49 +2,60 @@
   "id": 608664,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Nae Hayan Neukdae-neun Gwihada",
-  "mangabaka_title": "Nae Hayan Neukdae-neun Gwihada",
+  "display_title": "My White Wolf is Precious",
+  "mangabaka_title": "Nae Hayan Neukdaeneun Gwihada",
   "native_title": "내 하얀 늑대는 귀하다",
-  "romanized_title": "Nae Hayan Neukdae-neun Gwihada",
+  "romanized_title": "Nae Hayan Neukdaeneun Gwihada",
   "titles": [
     {
       "language": "ko",
       "title": "내 하얀 늑대는 귀하다",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "My White Wolf is Precious",
       "traits": [],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ko-Latn",
-      "title": "Nae Hayan Neukdae-neun Gwihada",
-      "traits": [],
+      "title": "Nae Hayan Neukdaeneun Gwihada",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Abandoned for his white fur and red eyes—deemed a curse—the wolf Adrian was saved from the brink of death by the Black Panther King, Leon.\n\nGrown under Leon’s protection, Adrian faces a life-threatening crisis when his first heat arrives, as his body is overwhelmed by an excess of pheromones. Ultimately, Leon begins to claim him under the guise of \"treatment\"... *(Source: [ToYou's Dream](https://www.toyoudream.com/work/webtoonView?work_no=1154), translated)*\n\n**Original Webtoon:**  \nBomtoon, Lezhin",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQxNTQwLmpwZw",
-  "total_chapters": null,
-  "status": "unknown",
-  "content_rating": "safe",
+  "description": "Abandoned for his white fur and red eyes—deemed a curse—the wolf Adrian was saved from the brink of death by the Black Panther King, Leon.\n\nGrown under Leon’s protection, Adrian faces a life-threatening crisis when his first heat arrives, as his body is overwhelmed by an excess of pheromones. Ultimately, Leon begins to claim him under the guise of \"treatment\"... *(Source: [ToYou's Dream](https://www.toyoudream.com/work/webtoonView?work_no=1154), translated)*\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/my_white_wolf), [Lezhin](https://www.lezhin.com/ko/comic/my_white_wolf)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDM3Ni1YRVR0NmlmSXIxRU4ucG5n",
+  "total_chapters": "8",
+  "status": "releasing",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-26",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-10-30T00:42:29.449Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-16T01:56:11.592Z",
+  "last_updated_at": "2026-11-28T05:39:45.553Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
     "Gyeoulsom"
   ],
   "artists": [
-    "Bbosom"
+    "Pposom"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/608664",
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220376,
+      "rating": null,
+      "url": "https://anilist.co/manga/220376"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "vxs3qvk",
@@ -61,19 +76,42 @@
     }
   },
   "tag_ids": [
+    279,
     36,
+    46,
+    41,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "36": "defining",
+    "41": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "279": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 4,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6463,
+    "popularityPercentile": 1.1404,
+    "fanFavouriteDiscoveryScore": 5.6146,
+    "fanFavouriteDiscoveryPercentile": 1.0649
   }
 }

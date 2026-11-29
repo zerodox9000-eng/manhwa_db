@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "First Snow",
-  "mangabaka_title": "First Snow",
+  "mangabaka_title": "Cheonnun",
   "native_title": "첫눈",
-  "romanized_title": "Cheot Nun",
+  "romanized_title": "Cheonnun",
   "titles": [
     {
       "language": "ko",
       "title": "첫눈",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Cheonnun",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -18,7 +29,7 @@
       "language": "ko-Latn",
       "title": "Cheot Nun",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -30,29 +41,29 @@
     }
   ],
   "description": "News of a longtime crush—his close friend—getting married. Hyunwoo decides to finally put a period at the end of his long unrequited love. At the wedding, which he attends with a bitter heart, he meets his friend's younger brother, Heegeon. From that day on, Heegeon strangely starts hovering around Hyunwoo.\n\n*\"Can we keep in touch, hyung?\"*\n\nHyunwoo, who is used to loving one person for a long time, and Heegeon, who slowly awakens new feelings inside him. A new connection that arrives after a love he thought was over. What name will the relationship between these two come to be called? *(Source: RIDI, translated)*\n\n[Character Profile](https://misc.ridibooks.com/desc.intro/2404040067)\n\n---\n\n**Original Novel:**  \n[RIDI](https://ridibooks.com/books/4450000538)\n\n**Original Webtoon:**  \nR19: [RIDI](https://ridibooks.com/books/2404040067)   \nR15: [RIDI](https://ridibooks.com/books/2404040068)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNTk5LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDM4MC1Tbk9PWDhYcHVOMnguanBn",
   "total_chapters": "1",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-25",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-10-28T00:42:18.622Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-27T11:50:37.359Z",
+  "last_updated_at": "2026-11-28T10:54:32.611Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
     "BIN",
-    "Boyseason"
+    "Boisijeun"
   ],
   "artists": [
-    "Ji-ryong"
+    "Doran"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/608501",
@@ -60,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220380,
+      "rating": null,
+      "url": "https://anilist.co/manga/220380"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "xw1cdbc",
@@ -69,20 +84,36 @@
     }
   },
   "tag_ids": [
+    180,
     16,
     31,
     9,
-    7
+    7,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "7": "defining",
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 7,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6463,
+    "popularityPercentile": 2.9129,
+    "fanFavouriteDiscoveryScore": 6.3349,
+    "fanFavouriteDiscoveryPercentile": 2.7068
   }
 }

@@ -3,21 +3,32 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "It's Not the Director's Baby",
-  "mangabaka_title": "It's Not the Director's Baby",
-  "native_title": "[순애 단편선] 본부장님 아기가 아니에요",
-  "romanized_title": null,
+  "mangabaka_title": "Bonbujangnim Agiga Anieyo",
+  "native_title": "본부장님 아기가 아니에요",
+  "romanized_title": "Bonbujangnim Agiga Anieyo",
   "titles": [
     {
       "language": "ko",
       "title": "본부장님 아기가 아니에요",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[순애 단편선] 본부장님 아기가 아니에요",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Bonbujangnim Agiga Anieyo",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -57,6 +68,13 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "[Sunae Danpyeonseon] Bonbujangnim Agiga Anieyo",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
       "language": "en",
       "title": "The Director's Imaginary Baby",
       "traits": [],
@@ -64,31 +82,30 @@
       "note": null
     }
   ],
-  "description": "“Han So-jung, are you pregnant?”  \n“Well… um, it's not the Director's child.”\n\nFalsely accused of pregnancy, So-jung tries to explain that the baby isn't the Director's, but...\n\n“I don't believe that. I will do my best for my child and the child's mother. Don't take away the opportunity for me to give love to my unborn baby.”\n\nEven today, the Director goes all out for a nonexistent baby in her belly.\n\n**Original Webtoon:**  \n[Ridibooks](https://ridibooks.com/books/5285003313)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzMzUyLmpwZw",
+  "description": "*Note: Part of Metatoon's Sunae Danpyeonseon (순애 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDM4MS1jWEIyczJVUGJXQ1UuanBn",
   "total_chapters": "7",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-11-22",
+    "end_date": "2026-11-22",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-11-23T00:42:16.608Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-27T20:56:37.978Z",
+  "last_updated_at": "2026-11-28T20:14:30.556Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "May (메이)",
-    "Moon Jung-Min"
+    "Jeong-Min Mun",
+    "Mei"
   ],
   "artists": [
-    "Ahwa",
-    "Metatoon"
+    "Ahwa"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611786",
@@ -96,7 +113,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220381,
+      "rating": null,
+      "url": "https://anilist.co/manga/220381"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "qr4bzvn",
@@ -106,19 +127,35 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6463,
+    "popularityPercentile": 0.1099,
+    "fanFavouriteDiscoveryScore": 5.2266,
+    "fanFavouriteDiscoveryPercentile": 0.1099
   }
 }
