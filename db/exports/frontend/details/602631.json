@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Not Knowing How Scary a Husband Is",
-  "mangabaka_title": "Not Knowing How Scary a Husband Is",
-  "native_title": "[플래이 단편선] 남편 무서운 줄 모르고",
-  "romanized_title": null,
+  "mangabaka_title": "Nampyeon Museoun Jul Moreugo",
+  "native_title": "남편 무서운 줄 모르고",
+  "romanized_title": "Nampyeon Museoun Jul Moreugo",
   "titles": [
     {
       "language": "ko",
       "title": "남편 무서운 줄 모르고",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -19,6 +21,15 @@
       "title": "[플래이 단편선] 남편 무서운 줄 모르고",
       "traits": [],
       "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Nampyeon Museoun Jul Moreugo",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -34,31 +45,39 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Play Danpyeonseon] Nampyeon Museoun Jul Moreugo",
+      "traits": [],
+      "is_primary": false,
+      "note": null
     }
   ],
-  "description": "**Original Webtoon:**    \n[Naver Series](https://series.naver.com/comic/detail.series?productNo=14667192), [Bomtoon](https://www.bomtoon.com/detail/lainey_195), [Lezhin](https://www.lezhin.com/ko/comic/scary_husband)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTM4NDA1LmpwZw",
+  "description": "*Note: Part of Playtoon's Play Danpyeonseon (플래이 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQwMy00bG1HWE5VcG9xN2wuanBn",
   "total_chapters": "11",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-10",
+    "end_date": "2026-09-10",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-11T05:10:53.100Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-18T21:22:37.331Z",
+  "last_updated_at": "2026-11-29T02:36:40.649Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Song Tae-Rin"
+    "Rangmal",
+    "Tae-Rin Song"
   ],
   "artists": [
-    "Rangmal"
+    "Wappuri"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/602631",
@@ -66,7 +85,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220403,
+      "rating": null,
+      "url": "https://anilist.co/manga/220403"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "dxpe2pq",
@@ -76,18 +99,35 @@
   },
   "tag_ids": [
     43,
+    108,
     15,
-    41
+    41,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "15": "defining",
+    "41": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6906,
+    "popularityPercentile": 0.1578,
+    "fanFavouriteDiscoveryScore": 5.2512,
+    "fanFavouriteDiscoveryPercentile": 0.1578
   }
 }

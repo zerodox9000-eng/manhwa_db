@@ -3,21 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "My Nemesis",
-  "mangabaka_title": "Gyeoktae Gyeokti",
+  "mangabaka_title": "Gyeoktaegyeokti",
   "native_title": "격태격티",
-  "romanized_title": "Gyeoktae Gyeokti",
+  "romanized_title": "Gyeoktaegyeokti",
   "titles": [
     {
       "language": "ko",
       "title": "격태격티",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ko-Latn",
-      "title": "Gyeoktae Gyeokti",
-      "traits": [],
+      "title": "Gyeoktaegyeokti",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,21 +34,21 @@
     }
   ],
   "description": "In the Department of Spatial Design, there’s a rumor lately that has everyone curious.\n\nBeom Chi-woo, known as a good-natured heartthrob, and Heo Geon-joo, who’s famous for being sociable, are at each other’s throats every time they make eye contact—so whose fault is this feud, anyway?\n\nNobody knows why this fight, which was sparked by Beom Chi-woo’s one-sided hatred, even started. Not even Heo Geon-joo, the guy right in the middle of it.\n\n*Why? Seriously, for what reason? Did I do something wrong or what?*  \nNo matter how much he racks his brain, there’s no one around to give him a straight answer, leaving him fuming on his own for a whole month.\n\nBeom Chi-woo has got to be crazy.  \nAt least, as far as Heo Geon-joo is concerned. *(Source: Bomtoon, translated)*\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/My_Nemesis)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNDgwLmpwZw",
-  "total_chapters": "1",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQxMC1wemZzQU9nS3ZMNnEuanBn",
+  "total_chapters": "6",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-22",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-10-31T00:42:12.077Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-28T22:02:34.632Z",
+  "last_updated_at": "2026-11-29T20:21:20.336Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220410,
+      "rating": null,
+      "url": "https://anilist.co/manga/220410"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "d5608zj",
@@ -68,20 +76,36 @@
     }
   },
   "tag_ids": [
+    180,
     16,
     6,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 3,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6906,
+    "popularityPercentile": 0.7136,
+    "fanFavouriteDiscoveryScore": 5.4586,
+    "fanFavouriteDiscoveryPercentile": 0.6725
   }
 }

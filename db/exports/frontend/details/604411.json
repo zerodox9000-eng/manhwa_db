@@ -3,21 +3,32 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "No Leaving Work Before Bed",
-  "mangabaka_title": "No Leaving Work Before Bed",
-  "native_title": "[플래이 단편선] 자기 전엔 퇴근 금지",
-  "romanized_title": null,
+  "mangabaka_title": "Jagi Jeonen Toegeun Geumji",
+  "native_title": "자기 전엔 퇴근 금지",
+  "romanized_title": "Jagi Jeonen Toegeun Geumji",
   "titles": [
     {
       "language": "ko",
       "title": "자기 전엔 퇴근 금지",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[플래이 단편선] 자기 전엔 퇴근 금지",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jagi Jeonen Toegeun Geumji",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -34,29 +45,36 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Play Danpyeonseon] Jagi Jeonen Toegeun Geumji",
+      "traits": [],
+      "is_primary": false,
+      "note": null
     }
   ],
-  "description": "Trapped. \n\nIn the same room with Yoon Suho, the person I despise most in the world. And a notice attached to that door:\n\n'If you don't engage in a relationship within the time limit, the door will never open.'\n\nFrom the moment the two of them saw this phrase, the countdown began.   \n\n\"Are you just going to wait like this?\"   \n\n\"Then can you do it with me?\"  \n\n\"What's stopping me?\"  \n\n\"I clearly told you. Don't do anything you'll regret.\"\n\n**Original Webtoon:**  \n[Naver Series](https://series.naver.com/comic/detail.series?productNo=14676122), [Bomtoon](https://www.bomtoon.com/detail/lainey_196), [Lezhin](https://www.lezhin.com/ko/comic/bed_overtime)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTM4MzU4LmpwZw",
+  "description": "*Note: Part of Playtoon's Play Danpyeonseon (플래이 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQzNC1CTlVuajlSUFpsMGcuanBn",
   "total_chapters": "6",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-14",
+    "end_date": "2026-09-14",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-25T04:43:01.262Z",
+  "last_updated_at": "2026-11-29T23:36:23.575Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Geum Gumbi",
-    "Seol Iyoung"
+    "Gum-Bi Geum",
+    "Yi-Yeong Seol"
   ],
   "artists": [
     "Somsom"
@@ -67,7 +85,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220434,
+      "rating": null,
+      "url": "https://anilist.co/manga/220434"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "2lkd8gk",
@@ -77,19 +99,35 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6906,
+    "popularityPercentile": 0.1578,
+    "fanFavouriteDiscoveryScore": 5.2512,
+    "fanFavouriteDiscoveryPercentile": 0.1578
   }
 }

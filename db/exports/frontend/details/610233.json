@@ -2,15 +2,26 @@
   "id": 610233,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Temperature of the Embers",
-  "mangabaka_title": "Temperature of the Embers",
+  "display_title": "Temperature of The Embers",
+  "mangabaka_title": "Janburui Ondo",
   "native_title": "잔불의 온도",
-  "romanized_title": null,
+  "romanized_title": "Janburui Ondo",
   "titles": [
     {
       "language": "ko",
       "title": "잔불의 온도",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Janburui Ondo",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,35 +41,35 @@
     },
     {
       "language": "en",
-      "title": "Temperature of the Embers",
+      "title": "Temperature of The Embers",
       "traits": [],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "Yoon Jung-woo is a lawyer handling a lawsuit regarding a fatal fire. He meets Park Hae-on, a firefighter who was present at the scene and is also a suspect, as a witness. The bereaved family, who hired Jung-woo, believes the accident was caused by Hae-on's corruption. Just as sharp tension hangs between the two, Jung-woo becomes aroused by Hae-on's pheromones and falls into rut. As an Alpha, Jung-woo naturally assumes Hae-on is an Omega, but in fact, Hae-on is also an Alpha. Mistaking each other for Omegas, the two Alphas gradually become entangled as the lawsuit progresses.\n\n[Original Webtoon](https://www.bomtoon.com/detail/scent_of_embers)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQyMzE3LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQwNC1aWkQ2TmNLSnZDZDIucG5n",
   "total_chapters": "6",
   "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-09",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-11T00:42:19.612Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-28T11:25:33.519Z",
+  "last_updated_at": "2026-11-29T10:11:14.556Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "TAFFY"
+    "Taffy"
   ],
   "artists": [
-    "TAFFY"
+    "Taffy"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/610233",
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220404,
+      "rating": null,
+      "url": "https://anilist.co/manga/220404"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "huh72o2",
@@ -77,18 +92,36 @@
   "tag_ids": [
     4347,
     46,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted",
+    "4347": "core"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 3,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6906,
+    "popularityPercentile": 0.7136,
+    "fanFavouriteDiscoveryScore": 5.4586,
+    "fanFavouriteDiscoveryPercentile": 0.6725
   }
 }

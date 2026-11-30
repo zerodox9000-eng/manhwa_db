@@ -2,16 +2,16 @@
   "id": 608509,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Sentimental Black Hole",
-  "mangabaka_title": "Sentimental Black Hole",
-  "native_title": "센블",
-  "romanized_title": null,
+  "display_title": "Sentimental Blackhole",
+  "mangabaka_title": "Sentimental Blackhole",
+  "native_title": "센티멘탈 블랙홀",
+  "romanized_title": "Sentimental Blackhole",
   "titles": [
     {
       "language": "ko",
       "title": "센블",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -22,29 +22,40 @@
       "note": null
     },
     {
-      "language": "en",
-      "title": "Sentimental Black Hole",
-      "traits": [],
+      "language": "ko",
+      "title": "센티멘탈 블랙홀",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Sentimental Blackhole",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "*\"Was I only your hyung when you were fucking me? You only treat me like an adult—and your hyung—at times like this?\"*\n\nDue to their parents' remarriage, Seon-woo and Ji-hyun go from being \"the boys next door\" to \"brothers on paper.\"\nFor ten years, they have been tangled together physically more intensely than anyone else, yet to Seon-woo, Ji-hyun was nothing more and nothing less than \"the cute, broad-shouldered younger guy next door who's great in bed.\"\n\nTerrified of the responsibility and feelings that come with a deeper relationship, Seon-woo has drifted from man to man, desperately turning a blind eye to Ji-hyun's heavy, sincere devotion. To make matters worse, when their parents' remarriage prompts Seon-woo to show signs of cutting Ji-hyun off completely—even as a sex partner—Ji-hyun, who has held back for a decade, finally snaps.\n\nNormally foul-tempered and arrogant, the younger man sheds tears like a child as he pours out ten years of pent-up heartache. Seon-woo, who had been mocking Ji-hyun under a facade of nonchalance, is finally forced to confront the massive reality of the feelings he had been avoiding in the face of Ji-hyun's desperate confession.\n\nWhat awaits at the end of this relentless avoidance—salvation, or a black hole from which there is no escape?\n\nA fierce and desperate tale of shifting power dynamics between two men who shatter taboos and sink into each other's abyss. *(Source: RIDI, translated)*\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/4116006294)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNTg0LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDM3OS1MSFkwTHppSW1vMG0uanBn",
   "total_chapters": "10",
   "status": "completed",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-11-25",
+    "end_date": "2026-11-25",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-10-28T00:42:18.622Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-28T11:39:03.197Z",
+  "last_updated_at": "2026-11-29T10:24:43.187Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220379,
+      "rating": null,
+      "url": "https://anilist.co/manga/220379"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "2pbma71",
@@ -68,18 +83,34 @@
     }
   },
   "tag_ids": [
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 3,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6906,
+    "popularityPercentile": 0.7136,
+    "fanFavouriteDiscoveryScore": 5.4586,
+    "fanFavouriteDiscoveryPercentile": 0.6725
   }
 }

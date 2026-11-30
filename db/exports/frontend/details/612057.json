@@ -2,21 +2,23 @@
   "id": 612057,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Murder Is Forbidden!",
-  "mangabaka_title": "Murder Is Forbidden!",
+  "display_title": "Murder is Forbidden!",
+  "mangabaka_title": "Sarineun An Dwae!",
   "native_title": "살인은 안 돼!",
   "romanized_title": "Salineun Andwae!",
   "titles": [
     {
       "language": "ko",
       "title": "살인은 안 돼!",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "en",
-      "title": "Murder Is Forbidden!",
+      "title": "Murder is Forbidden!",
       "traits": [],
       "is_primary": true,
       "note": null
@@ -32,33 +34,42 @@
       "language": "ko-Latn",
       "title": "Salineun Andwae!",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Sarineun An Dwae!",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "*“I’ll do anything for you. Even if you... killed someone!”*\n\nHyeongwon has had a one-sided crush on Yeonu for a long time, quietly staying by his side as a friend. One day, Yeonu comes to Hyeongwon for help, confessing that he committed murder. All of a sudden, a sweet-yet-thrilling cohabitation begins between the two, and while Hyeongwon is simply happy with what feels like a dream... It seems like Yeonu is hiding some kind of secret? *(Source: Bomtoon, translated)*\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/No_killing)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNTk3LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQwNy1nT0ZqUWdBVm91bmEuanBn",
   "total_chapters": "6",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-21",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-11-26T00:42:26.973Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-26T21:27:38.815Z",
+  "last_updated_at": "2026-11-29T03:16:41.206Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Sing Saeng Song"
+    "Singsaengsong"
   ],
   "artists": [
-    "Sing Saeng Song"
+    "Singsaengsong"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612057",
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220407,
+      "rating": null,
+      "url": "https://anilist.co/manga/220407"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "5gp8pzv",
@@ -75,18 +90,36 @@
     }
   },
   "tag_ids": [
+    180,
     23,
-    31
+    6,
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "23": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6906,
+    "popularityPercentile": 0.1578,
+    "fanFavouriteDiscoveryScore": 5.2512,
+    "fanFavouriteDiscoveryPercentile": 0.1578
   }
 }

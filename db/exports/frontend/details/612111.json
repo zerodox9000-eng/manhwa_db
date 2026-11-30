@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Director, Don't Go!",
-  "mangabaka_title": "Director, Don't Go!",
+  "mangabaka_title": "Isanim, Gaji Maseyo!",
   "native_title": "이사님, 가지 마세요!",
-  "romanized_title": null,
+  "romanized_title": "Isanim, Gaji Maseyo!",
   "titles": [
     {
       "language": "ko",
       "title": "이사님, 가지 마세요!",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -29,6 +31,15 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "Isanim, Gaji Maseyo!",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "th",
       "title": "ผอ.ครับ อย่าไปนะครับ!",
       "traits": [],
@@ -37,21 +48,21 @@
     }
   ],
   "description": "Choi Jin is the perfect director, possessing intelligence, good looks, and undeniable sex appeal. But he has a little secret: he's a master of pillow talk! Having climbed his way up to become a director at AJ Group through his pillow business, he accidentally sleeps with Kang Haram, an innocent-looking new employee, during a company dinner. Since it was just a one-night mistake with nothing to gain from it, Jin intends to quietly have his fun and then dump Haram. However, it turns out that Haram is actually the biological grandson of AJ Group's chairman...?! Well, that changes everything. I absolutely have to make him mine! Will Choi Jin's pillow business(?) finally pay off?\n\n[Original Webtoon](https://www.bomtoon.com/detail/DontgoIsa)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNjY0LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQwNS11ZFZpSTJSN1NVNFYuanBn",
   "total_chapters": "6",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-10",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-27T00:42:29.884Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-28T06:39:29.841Z",
+  "last_updated_at": "2026-11-29T02:46:40.899Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220405,
+      "rating": null,
+      "url": "https://anilist.co/manga/220405"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "2k0rq1n",
@@ -75,20 +90,36 @@
     }
   },
   "tag_ids": [
+    180,
     16,
     6,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6906,
+    "popularityPercentile": 0.1578,
+    "fanFavouriteDiscoveryScore": 5.2512,
+    "fanFavouriteDiscoveryPercentile": 0.1578
   }
 }
