@@ -3,13 +3,22 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Shining Nana Nana",
-  "mangabaka_title": "Shining Nananana",
+  "mangabaka_title": "Binnaneun Nananana",
   "native_title": "빛나는 나나나나",
-  "romanized_title": null,
+  "romanized_title": "Binnaneun Nananana",
   "titles": [
     {
       "language": "ko",
       "title": "빛나는 나나나나",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Binnaneun Nananana",
       "traits": [
         "native"
       ],
@@ -52,7 +61,7 @@
       "note": null
     }
   ],
-  "description": "After being bullied and living as a reclusive loner addicted to gaming, she gains the courage through Chan, whom she met in a brilliant game.\n\nCould a disguise help her go outside?\n\nAnd on the day she went out in disguise for the first time, she couldn't even recognize the girl who used to torment her...?!\n\nFrom wigs, contact lenses, makeup, posture, to voice tone, she transforms her appearance and decides to go back to school. With this new look, she's confident!\n\nBut the guy she ends up living with in a share house is so cold towards her!\n\nBut... could that guy possibly...? Can she manage to keep her double life as \"Bright\" a secret?\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=818205), [Naver Series](https://series.naver.com/comic/detail.series?originalProductId=534093)\n\n**Official Translations:**  \n[T.Chinese](https://www.webtoons.com/zh-hant/romance/shining-nana/list?title_no=6143), [Thai](https://www.webtoons.com/th/romance/shining-nana/list?title_no=6604), [Japanese](https://manga.line.me/product/periodic?id=Z0003412), [Spanish](https://www.webtoons.com/es/romance/shining-nana/list?title_no=6791)",
+  "description": "After being bullied and living as a reclusive loner addicted to gaming, Bitna gains courage from Chani, whom she meets in a game. She wonders if she can go out if she disguises herself. And on her first day out disguised, even the girl who used to bully her doesn't recognize her...?! Then, Bitna decides to go back to school, transformed by a new look: wig, contact lenses, makeup, even her posture and voice tone! She's confident in this new look! But the boy she ends up living with in the share house is so cold to her! But... could he really be...? Will Bitna's double life go unnoticed?",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9hL2EvYS9iL2YvNS81LzgvYmJlNC80OTBiLzhjNDQvODZjMjU2ZmNkZDFl",
   "total_chapters": "98",
   "status": "releasing",
@@ -67,7 +76,7 @@
   },
   "first_seen_at": "2026-06-10T15:46:39.151Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-11-29T02:19:56.802Z",
+  "last_updated_at": "2026-11-30T04:06:25.572Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -82,7 +91,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220447,
+      "rating": null,
+      "url": "https://anilist.co/manga/220447"
+    },
     "animeplanet": {
       "id": "shining-nananana",
       "rating": null,
@@ -98,6 +111,7 @@
     40,
     107,
     6,
+    31,
     9,
     42,
     93,
@@ -106,15 +120,29 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "31": "defining",
+    "40": "defining",
+    "42": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "107": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6956,
+    "popularityPercentile": 0.3909,
+    "fanFavouriteDiscoveryScore": 5.3382,
+    "fanFavouriteDiscoveryPercentile": 0.3772
   },
   "context": {
     "primaryProfile": "modern-korea",

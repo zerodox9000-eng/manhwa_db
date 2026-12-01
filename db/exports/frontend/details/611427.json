@@ -2,50 +2,70 @@
   "id": 611427,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Uncle's Fucktoy",
-  "mangabaka_title": "Uncle's Fucktoy",
+  "display_title": "Mister’s Plaything",
+  "mangabaka_title": "Mister’s Plaything",
   "native_title": "아저씨의 X집",
-  "romanized_title": null,
+  "romanized_title": "Ajeossiui X-jip",
   "titles": [
+    {
+      "language": "ko-Latn",
+      "title": "Ajeossiui X-jip",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Mister’s Plaything",
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
     {
       "language": "en",
       "title": "Uncle's Fucktoy",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
       "language": "ko",
       "title": "아저씨의 X집",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Hangyeol had secretly been in love with Dojin, the man who adopted him fifteen years ago. \n\n“So, our little one had a secret like this.”    \n“N-No… Please… ngh, don’t look…”    \n“Now I see… You weren’t a son, but a daughter all along. Hmm?”\n\n[Original Webtoon](https://www.mrblue.com/webtoon/wt_000081461)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQyOTk1LmpwZw",
+  "description": "Hangyeol had secretly been in love with Dojin, the man who adopted him fifteen years ago.\n\n\"So, our little one had a secret like this.\"  \n\"N-No... Please... ngh, don't look...\"  \n\"Now I see... You weren't a son, but a daughter all along. Hmm?\"\n\n**Original Novel:**  \n[RIDI](https://ridibooks.com/books/2922000234), [MrBlue](https://www.mrblue.com/novel/E000114310)\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081461)\n\n**Official Translations:**  \nEnglish (Dec 13, Lezhin US)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQ2My1Jd3JQQ29CWGdOdFQuanBn",
   "total_chapters": "6",
   "status": "completed",
   "content_rating": "erotica",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-11-15",
+    "end_date": "2026-11-15",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-11-19T00:42:36.998Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-27T21:42:04.966Z",
+  "last_updated_at": "2026-11-30T19:16:05.261Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "dduk-ph.D",
-    "Rakkyoboy"
+    "Rakkyo Boy",
+    "Ttokbaksa"
   ],
   "artists": [
-    "Norunja Geongmulju"
+    "Noreunjageonmulju"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611427",
@@ -53,7 +73,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220463,
+      "rating": null,
+      "url": "https://anilist.co/manga/220463"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "4n2z8f1",
@@ -65,18 +89,37 @@
     46,
     15,
     41,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "unweighted",
+    "15": "defining",
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6956,
+    "popularityPercentile": 0.1371,
+    "fanFavouriteDiscoveryScore": 5.2445,
+    "fanFavouriteDiscoveryPercentile": 0.1371
   }
 }
