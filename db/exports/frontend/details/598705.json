@@ -71,7 +71,7 @@
   },
   "first_seen_at": "2026-07-31T04:15:25.825Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-01T00:19:18.511Z",
+  "last_updated_at": "2026-12-02T00:21:04.045Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -90,7 +90,7 @@
   "source": {
     "anilist": {
       "id": 214717,
-      "rating": 61,
+      "rating": 62,
       "url": "https://anilist.co/manga/214717"
     },
     "animeplanet": null,
@@ -114,11 +114,14 @@
     16,
     31,
     9,
+    226,
     93,
     57,
     428
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    226
+  ],
   "tag_weights": {
     "9": "defining",
     "14": "unweighted",
@@ -132,22 +135,23 @@
     "161": "incidental",
     "169": "incidental",
     "180": "incidental",
+    "226": "incidental",
     "287": "unweighted",
     "392": "incidental",
     "428": "unweighted",
     "4547": "incidental"
   },
   "stats": {
-    "popularity": 97,
+    "popularity": 98,
     "favourites": 1,
-    "meanScore": 62
+    "meanScore": 63
   },
   "analytics": {
-    "fanFavouriteRaw": 1.0309,
-    "fanRatioPercentile": 50.4697,
-    "popularityPercentile": 36.6317,
-    "fanFavouriteDiscoveryScore": 40.3732,
-    "fanFavouriteDiscoveryPercentile": 45.2307
+    "fanFavouriteRaw": 1.0204,
+    "fanRatioPercentile": 50.1816,
+    "popularityPercentile": 36.7985,
+    "fanFavouriteDiscoveryScore": 40.2538,
+    "fanFavouriteDiscoveryPercentile": 45.1175
   },
   "context": {
     "primaryProfile": "modern-korea",

@@ -3,7 +3,7 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "You and Me (Jang Green)",
-  "mangabaka_title": "Nikangnaekang",
+  "mangabaka_title": "Two Scoops of Summer",
   "native_title": "니캉내캉",
   "romanized_title": "Knock Knock (Jang Green)",
   "titles": [
@@ -55,6 +55,15 @@
     },
     {
       "language": "en",
+      "title": "Two Scoops of Summer",
+      "traits": [
+        "official"
+      ],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
       "title": "You and Me",
       "traits": [],
       "is_primary": false,
@@ -80,7 +89,7 @@
   "total_chapters": "10",
   "status": "completed",
   "content_rating": "erotica",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-08-15",
@@ -90,7 +99,7 @@
   },
   "first_seen_at": "2026-08-16T02:16:31.420Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-30T05:02:03.120Z",
+  "last_updated_at": "2026-12-01T05:02:16.831Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -150,14 +159,14 @@
   },
   "stats": {
     "popularity": 145,
-    "favourites": null,
+    "favourites": 1,
     "meanScore": 84
   },
   "analytics": {
-    "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.6956,
-    "popularityPercentile": 44.1473,
-    "fanFavouriteDiscoveryScore": 28.8401,
-    "fanFavouriteDiscoveryPercentile": 31.1184
+    "fanFavouriteRaw": 0.6897,
+    "fanRatioPercentile": 40.1905,
+    "popularityPercentile": 44.1307,
+    "fanFavouriteDiscoveryScore": 35.4455,
+    "fanFavouriteDiscoveryPercentile": 38.9228
   }
 }

@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Fruit Shop Daughter Dandelion",
-  "mangabaka_title": "Fruit Shop Daughter Dandelion",
+  "mangabaka_title": "Gwailjim Ttal Mindeulle",
   "native_title": "과일집 딸 민들레",
-  "romanized_title": null,
+  "romanized_title": "Gwailjim Ttal Mindeulle",
   "titles": [
     {
       "language": "ko",
       "title": "과일집 딸 민들레",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,31 +22,40 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Gwailjim Ttal Mindeulle",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": "“I have things I want to do, too!” \n\nShe shouted that she would break free from her parents’ embrace and stand entirely on her own, but the world was never kind to this naive youth. Min Deul-Le, the fruit shop owner’s daughter who endures more tenaciously the more she is trampled upon : will Min Deul-Le be able to bloom her own season?\n\n**Original Webtoon:**    \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=856824), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14938083)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQyODIyLnBuZw",
+  "description": "*“I have my own dreams, too!”*\n\nShe boldly declared she would break free from Mom and Dad’s embrace and stand on her own two feet, but the world was far from kind to this young, inexperienced girl. “Dandelion,” the daughter of a fruit vendor who grows even tougher the more she’s trampled on—will she be able to bloom into her own season?\n\n(Source: Naver, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQ2OC1UT2Vqd3hIeWZqdGQuanBn",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-16",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-17T00:42:08.385Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-27T01:53:01.384Z",
+  "last_updated_at": "2026-12-02T00:33:46.766Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Park Tae-Wook"
+    "Tae-Uk Park"
   ],
   "artists": [
-    "Park Tae-Wook"
+    "Tae-Uk Park"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611236",
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220468,
+      "rating": null,
+      "url": "https://anilist.co/manga/220468"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "1vxbco8",
@@ -65,14 +80,20 @@
     7
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "7": "defining",
+    "31": "defining"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7006,
+    "popularityPercentile": 0.1645,
+    "fanFavouriteDiscoveryScore": 5.2553,
+    "fanFavouriteDiscoveryPercentile": 0.1645
   }
 }
