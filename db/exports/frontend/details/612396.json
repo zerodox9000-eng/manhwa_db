@@ -2,49 +2,53 @@
   "id": 612396,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Jeungohaneun Mabeopsa-ege",
-  "mangabaka_title": "Jeungohaneun Mabeopsa-ege",
+  "display_title": "Jeungohaneun Mabeopsaege",
+  "mangabaka_title": "Jeungohaneun Mabeopsaege",
   "native_title": "증오하는 마법사에게",
-  "romanized_title": "Jeungohaneun Mabeopsa-ege",
+  "romanized_title": "Jeungohaneun Mabeopsaege",
   "titles": [
     {
       "language": "ko",
       "title": "증오하는 마법사에게",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ko-Latn",
-      "title": "Jeungohaneun Mabeopsa-ege",
-      "traits": [],
+      "title": "Jeungohaneun Mabeopsaege",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "**Original Webtoon:**  \nLezhin",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzODY2LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDQ0MS02V2xMMkt4dE1mZGkuanBn",
   "total_chapters": null,
-  "status": "unknown",
-  "content_rating": "safe",
+  "status": "upcoming",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-18",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-30T00:42:03.973Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-01T18:20:21.776Z",
+  "last_updated_at": "2026-12-02T18:22:40.673Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Rin (III)"
+    "Rin"
   ],
   "artists": [
-    "Rin (III)"
+    "Rin"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612396",
@@ -52,7 +56,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220441,
+      "rating": null,
+      "url": "https://anilist.co/manga/220441"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "rox6p5c",
@@ -61,17 +69,28 @@
     }
   },
   "tag_ids": [
-    16
+    180,
+    16,
+    31,
+    9
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "180": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 4,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7308,
+    "popularityPercentile": 1.1846,
+    "fanFavouriteDiscoveryScore": 5.6463,
+    "fanFavouriteDiscoveryPercentile": 1.1093
   }
 }

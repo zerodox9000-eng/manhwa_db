@@ -1,61 +1,61 @@
 {
   "contract": "manhwa-frontend-data",
   "schemaVersion": 1,
-  "buildId": "v1-6ebec6225009d3f2",
-  "generatedAt": "2026-12-02T00:53:49.991Z",
+  "buildId": "v1-80cf7d9da41ad368",
+  "generatedAt": "2026-12-03T00:53:25.055Z",
   "chunkTargetBytes": 8388608,
   "datasets": {
     "catalog": {
       "kind": "array",
-      "count": 21943,
+      "count": 21961,
       "chunks": [
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0001.json.gz",
-          "bytes": 1843210,
-          "sha256": "3b56e5f573b20442f17f178850d899cbb77044870ad018622c3eee2bb2c6a45c",
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0001.json.gz",
+          "bytes": 1843318,
+          "sha256": "0404eb0c835834bedc18dcfb1ac81facf6208d022fa61b13fa7a18fb25f25478",
           "records": 2517
         },
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0002.json.gz",
-          "bytes": 1714811,
-          "sha256": "64078918036d9439058ba83c3fee407b45d438fd3f9d495fde4090692a1ab31c",
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0002.json.gz",
+          "bytes": 1714992,
+          "sha256": "e1fc7ff1d8feee4b5057ecc56a3bfa0399272dd729ed44f99f4ff3dcb2b1d3b6",
           "records": 3201
         },
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0003.json.gz",
-          "bytes": 1920354,
-          "sha256": "329e11ac0372566a9abff7db11640afca2a17d9b7700c4e5d20b963f4743ac5c",
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0003.json.gz",
+          "bytes": 1920333,
+          "sha256": "108ecccfa39423e8f1fba6746b44c38ce2dbcb7008e92e91c2e6c57ad7639b2c",
           "records": 2648
         },
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0004.json.gz",
-          "bytes": 1932592,
-          "sha256": "c2ced87c142e63f82860df86f7e2e7583c4892c1082df5110e95fa1c5764fcf2",
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0004.json.gz",
+          "bytes": 1932506,
+          "sha256": "cef0a2ec8ce450bdb73add23617f0269f704257aaafd6a695f17ab493a018e9b",
           "records": 2686
         },
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0005.json.gz",
-          "bytes": 1833280,
-          "sha256": "2b9b317dfba7bcb3257f7eca7ebc8d477443dfb7d4eea246981b0c0cc6c3f447",
-          "records": 2938
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0005.json.gz",
+          "bytes": 1833126,
+          "sha256": "8c37e0aed18cff03d8e9ffa19f355903e22374915a8d90f0d4a49f7685ffbd4c",
+          "records": 2935
         },
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0006.json.gz",
-          "bytes": 1903523,
-          "sha256": "e256e72629d26fcd8b3e3ae178d5c99ed4fda1eebf490e34306d9c037013c938",
-          "records": 2646
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0006.json.gz",
+          "bytes": 1903095,
+          "sha256": "67431d4154e90a29737c047e6a5dd0ea4d9a34f5aeb560d627acb8082b91fb0d",
+          "records": 2642
         },
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0007.json.gz",
-          "bytes": 1728363,
-          "sha256": "9726f2de6f972a4753ed2d31852be13ced1e34b5e943d86e05df7992028f1aa7",
-          "records": 3109
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0007.json.gz",
+          "bytes": 1728091,
+          "sha256": "baa46ea1f01729b4572ff7d046bfb734a6e1b139f8fe502c1a7eabf2b9aec80e",
+          "records": 3113
         },
         {
-          "path": "builds/v1-6ebec6225009d3f2/catalog/0008.json.gz",
-          "bytes": 1312901,
-          "sha256": "7d81802a115169ece866e7afd8bb1e3446afb3e0b87218c9a3f383e91b2743b9",
-          "records": 2198
+          "path": "builds/v1-80cf7d9da41ad368/catalog/0008.json.gz",
+          "bytes": 1324740,
+          "sha256": "871ee0539c62379caf379bb1600f6a68bafcb24241952b325a804b96465f6205",
+          "records": 2219
         }
       ]
     },
@@ -64,7 +64,7 @@
       "count": 5525,
       "chunks": [
         {
-          "path": "builds/v1-6ebec6225009d3f2/tags/0001.json.gz",
+          "path": "builds/v1-80cf7d9da41ad368/tags/0001.json.gz",
           "bytes": 120293,
           "sha256": "e5bad0b9728c1280f960cc8329789857ea56bcec22b89b6c87182573f3abfda5",
           "records": 5525
@@ -73,13 +73,13 @@
     },
     "weeklyHistory": {
       "kind": "object",
-      "count": 14597,
+      "count": 14608,
       "chunks": [
         {
-          "path": "builds/v1-6ebec6225009d3f2/weeklyHistory/0001.json.gz",
-          "bytes": 675102,
-          "sha256": "ebbf2bb8c1be96efc0f3da7e1e87659f5fa67d5a97f0fa61f2e996fec34f322d",
-          "records": 14597
+          "path": "builds/v1-80cf7d9da41ad368/weeklyHistory/0001.json.gz",
+          "bytes": 674730,
+          "sha256": "2f07941443dd60cdea5a86e2ef294dcae3ae1310d9fe1cc695cd92f1af7744a2",
+          "records": 14608
         }
       ]
     },
@@ -88,7 +88,7 @@
       "count": 0,
       "chunks": [
         {
-          "path": "builds/v1-6ebec6225009d3f2/recommendations/0001.json.gz",
+          "path": "builds/v1-80cf7d9da41ad368/recommendations/0001.json.gz",
           "bytes": 22,
           "sha256": "21947b02ead137acb20e602e9448c7c453b2836d1a755aadd5e1c61ecd2eb034",
           "records": 0
@@ -100,9 +100,9 @@
       "count": 10,
       "chunks": [
         {
-          "path": "builds/v1-6ebec6225009d3f2/updates/0001.json.gz",
-          "bytes": 13607,
-          "sha256": "a815c2fe39dd17444c06b7bd10b48ee98dfbfa96068efa5e717e3c651606138c",
+          "path": "builds/v1-80cf7d9da41ad368/updates/0001.json.gz",
+          "bytes": 13714,
+          "sha256": "1800eb7f24131b2d663edaf2ca77f7c279a4e795d85bdb953ac310ef0278f4a9",
           "records": 10
         }
       ]

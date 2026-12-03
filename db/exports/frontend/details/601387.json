@@ -3,13 +3,22 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "When the Mist Falls",
-  "mangabaka_title": "When the Mist Falls",
-  "native_title": "[야, 한입] 안개비 내리면",
-  "romanized_title": null,
+  "mangabaka_title": "Angaebi Naerimyeon",
+  "native_title": "안개비 내리면",
+  "romanized_title": "Angaebi Naerimyeon",
   "titles": [
     {
       "language": "ko",
       "title": "안개비 내리면",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko",
+      "title": "[성로단] 안개비 내리면",
       "traits": [],
       "is_primary": false,
       "note": null
@@ -18,6 +27,15 @@
       "language": "ko",
       "title": "[야, 한입] 안개비 내리면",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Angaebi Naerimyeon",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -36,29 +54,29 @@
       "note": null
     }
   ],
-  "description": "Summer 1991. Yeon-Woo was chosen to study abroad but doesn't have the money to do so. So when her university professor, introduced her to a job that only consists of looking after a child in a remote mansion, she jumps right into it. The pay seems good but the child is a bit grown up...  \n\n\n[Original Webtoon](https://www.mrblue.com/webtoon/wt_000079932)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9hcC1wcm94eS5tYW5nYWJha2EuZGV2L3Byb3h5LnBocD91cmw9aHR0cHM6Ly9jZG4uYW5pbWUtcGxhbmV0LmNvbS9tYW5nYS9wcmltYXJ5L3doZW4tdGhlLW1pc3QtZmFsbHMtMS53ZWJwP3Q9MTc4ODM5NTY2OA",
+  "description": "In the sweltering summer of early July 1991, Seo Yeon-U began working as a housekeeper at a mansion in preparation for her exchange program. However, the one who greeted her was not a young master, but a full-grown man, Lee Kang-Hyeon. A strange tension hangs between them, and Kang-Hyeon presses her as if he’s known Yeon-U all along...\n\n*“Weren’t you the one who chose me, even though you knew it would get complicated, Ms. Yeon-U?”*\n\n(Source: MrBlue, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDUxMi1RWVliT29JWjkxelIuanBn",
   "total_chapters": "6",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-08-31",
+    "end_date": "2026-08-31",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-08-29T03:13:25.424Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-30T22:12:39.162Z",
+  "last_updated_at": "2026-12-02T22:15:17.118Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Seltos"
+    "Hamtos"
   ],
   "artists": [
-    "Seltos"
+    "Hamtos"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/601387",
@@ -66,7 +84,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220512,
+      "rating": null,
+      "url": "https://anilist.co/manga/220512"
+    },
     "animeplanet": {
       "id": "when-the-mist-falls",
       "rating": null,
@@ -80,6 +102,7 @@
   },
   "tag_ids": [
     43,
+    108,
     41,
     32,
     18,
@@ -90,14 +113,28 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "18": "defining",
+    "32": "defining",
+    "41": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7308,
+    "popularityPercentile": 1.7187,
+    "fanFavouriteDiscoveryScore": 5.8573,
+    "fanFavouriteDiscoveryPercentile": 1.6023
   }
 }

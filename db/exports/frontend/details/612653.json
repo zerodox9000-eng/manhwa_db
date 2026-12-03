@@ -4,20 +4,24 @@
   "type": "manhwa",
   "display_title": "Body of Water",
   "mangabaka_title": "Body of Water",
-  "native_title": null,
-  "romanized_title": null,
+  "native_title": "진녹의 안개",
+  "romanized_title": "Jinnogui Angae",
   "titles": [
     {
       "language": "ko",
       "title": "진녹의 안개",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "en",
       "title": "Body of Water",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -25,6 +29,15 @@
       "language": "es",
       "title": "El cuerpo en el agua",
       "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jinnogui Angae",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -51,28 +64,28 @@
     }
   ],
   "description": "**Original Webtoon:**  \nBomtoon\n\n**Official Translations:**  \nEnglish, Spanish, Japanese, T.Chinese, Thai\n\n##### Note: All official translations are uncensored, except for Japanese. This series is a global release, meaning all official translations come out on the same day as the original Korean.",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MjE0LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9tZWRpdW0vYjIyMDU1Ni01YmpENUpHTFBlTTYucG5n",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "upcoming",
   "content_rating": "safe",
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-22",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-02T00:42:35.076Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-01T22:26:42.077Z",
+  "last_updated_at": "2026-12-02T23:36:33.140Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "CTK"
+    "Chongtak"
   ],
   "artists": [
-    "CTK"
+    "Chongtak"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612653",
@@ -80,7 +93,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220556,
+      "rating": null,
+      "url": "https://anilist.co/manga/220556"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "b1eycdz",
@@ -89,17 +106,24 @@
     }
   },
   "tag_ids": [
+    180,
     16
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "16": "defining",
+    "180": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7308,
+    "popularityPercentile": 0.1301,
+    "fanFavouriteDiscoveryScore": 5.2475,
+    "fanFavouriteDiscoveryPercentile": 0.1301
   }
 }

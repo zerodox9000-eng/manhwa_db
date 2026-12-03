@@ -3,22 +3,24 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Prototype Usage Conditions",
-  "mangabaka_title": "Prototype Usage Conditions",
-  "native_title": "[야, 한입] 시제품 사용 조건",
-  "romanized_title": null,
+  "mangabaka_title": "Sijepum Sayong Jogeon",
+  "native_title": "시제품 사용 조건",
+  "romanized_title": "Sijepum Sayong Jogeon",
   "titles": [
     {
       "language": "ko",
-      "title": "시제품 사용조건",
-      "traits": [],
-      "is_primary": false,
+      "title": "시제품 사용 조건",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[야, 한입] 시제품 사용 조건",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -34,31 +36,40 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Sijepum Sayong Jogeon",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "[Original Webtoon](https://www.mrblue.com/webtoon/wt_000079932)    \n\nIn the near future, humaoid robots are now so common that some of them are seen as family. Yeon Somi runs an Izakaya and hates them because she thinks they are creepy. But when the cat robot that helps her at the restaurant needs to be repaired, she agrees for a free trial with another prototype. However, this prototype is an humanoid one, the kind she hates the most. For three months, she has to cohabitate with him.",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTM2ODgzLmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDUxMS1jM3RlZWVEQTJhaW0uanBn",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-08-31",
+    "end_date": "2026-08-31",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-08-29T03:13:25.424Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-29T22:11:34.623Z",
+  "last_updated_at": "2026-12-02T21:46:33.138Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Solar"
+    "Yang-Sin Tae"
   ],
   "artists": [
-    "Solar"
+    "Yang-Sin Tae"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/601388",
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220511,
+      "rating": null,
+      "url": "https://anilist.co/manga/220511"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "2gyid4l",
@@ -76,18 +91,33 @@
   },
   "tag_ids": [
     43,
+    108,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7308,
+    "popularityPercentile": 1.7187,
+    "fanFavouriteDiscoveryScore": 5.8573,
+    "fanFavouriteDiscoveryPercentile": 1.6023
   }
 }
