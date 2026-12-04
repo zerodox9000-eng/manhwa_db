@@ -2,8 +2,8 @@
   "id": 598499,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Late Bloomers (Rabong)",
-  "mangabaka_title": "Mansaengjong",
+  "display_title": "Late Bloomers",
+  "mangabaka_title": "Late Bloomers",
   "native_title": "만생종",
   "romanized_title": "Mansaengjong",
   "titles": [
@@ -19,15 +19,17 @@
     {
       "language": "en",
       "title": "Late Bloomers",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "en",
       "title": "Late Bloomers (Rabong)",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -62,7 +64,7 @@
   },
   "first_seen_at": "2026-07-28T03:59:03.929Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-02T08:06:25.070Z",
+  "last_updated_at": "2026-12-03T08:06:44.274Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -130,16 +132,16 @@
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 114,
+    "popularity": 115,
     "favourites": 2,
     "meanScore": 74
   },
   "analytics": {
-    "fanFavouriteRaw": 1.7544,
-    "fanRatioPercentile": 72.1515,
-    "popularityPercentile": 39.5577,
-    "fanFavouriteDiscoveryScore": 60.3289,
-    "fanFavouriteDiscoveryPercentile": 68.0088
+    "fanFavouriteRaw": 1.7391,
+    "fanRatioPercentile": 71.6183,
+    "popularityPercentile": 39.7248,
+    "fanFavouriteDiscoveryScore": 60.0192,
+    "fanFavouriteDiscoveryPercentile": 67.8327
   },
   "context": {
     "primaryProfile": "game-system",
