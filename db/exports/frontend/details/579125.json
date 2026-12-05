@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Assassin x Dragon",
-  "mangabaka_title": "Assassin x Dragon",
+  "mangabaka_title": "Asa x Dora",
   "native_title": "アサ×ドラ",
   "romanized_title": "Asa x Dora",
   "titles": [
     {
       "language": "ja-Latn",
       "title": "Asa x Dora",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -38,7 +40,9 @@
     {
       "language": "ja",
       "title": "アサ×ドラ",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
@@ -46,19 +50,19 @@
   "description": "Asebi is a flower shop owner whose intimidating aura tends to scare his customers away. One day, a girl being chased suddenly rushes into his shop. He soon learns that she’s the daughter of the strongest dragon in the world. When soldiers come to capture her, Asebi easily drives them off. But this quiet florist has secrets of his own… and the girl isn’t the only one hiding a mysterious power.\nAnd so begins the journey of an unlikely duo, the flower seller and the dragon girl, as they travel the world together to gather the scattered powers of dragons.",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTM4NDYyLmpwZw",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-02-14",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-06-10T15:50:50.308Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-03T23:04:22.690Z",
+  "last_updated_at": "2026-12-05T00:23:09.016Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -73,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220650,
+      "rating": null,
+      "url": "https://anilist.co/manga/220650"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "cmq7jt0",
@@ -88,15 +96,23 @@
     31
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "31": "defining",
+    "36": "defining",
+    "39": "defining"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7268,
+    "popularityPercentile": 0.1642,
+    "fanFavouriteDiscoveryScore": 5.2594,
+    "fanFavouriteDiscoveryPercentile": 0.1642
   },
   "context": {
     "primaryProfile": "romance-core",

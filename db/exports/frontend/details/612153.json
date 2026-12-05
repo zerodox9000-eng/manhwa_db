@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Violet Scandal",
-  "mangabaka_title": "Violet Scandal",
+  "mangabaka_title": "Violet Chijeonggeuk",
   "native_title": "바이올렛 치정극",
-  "romanized_title": null,
+  "romanized_title": "Violet Chijeonggeuk",
   "titles": [
     {
       "language": "ko",
       "title": "바이올렛 치정극",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Violet Chijeonggeuk",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -37,26 +48,26 @@
     }
   ],
   "description": "A loveless marriage, a respectful husband, and a peaceful life. For Anais, that was enough to bury the painful scars of her past.\n\nUntil her childhood first love, Siasen, walks back into her life wearing a new name and a promise that his feelings have never changed.\n\nAs Siasen’s return shatters the calm of her arranged marriage, Anais realizes her \"gentle\" husband, Garcia, has been hiding a much darker, possessive side behind his polite smile.\n\n*\"Where are you returning from in such a hurry, my wife?\"*\n\n**Original Webtoon:**  \nR19: [Ridibooks](https://ridibooks.com/books/6417000001)     \nR15: [Ridibooks](https://ridibooks.com/books/6417000002)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNjg2LnBuZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDYyMC01VlFCWERWMktrR1guanBn",
   "total_chapters": "2",
   "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-26",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-27T00:42:29.884Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-03T18:50:30.954Z",
+  "last_updated_at": "2026-12-04T18:52:01.353Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Nightorange",
-    "Tya Nim"
+    "Olenji Bam",
+    "Tya-nim"
   ],
   "artists": [
     "Pieona"
@@ -67,7 +78,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220620,
+      "rating": null,
+      "url": "https://anilist.co/manga/220620"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "rkl73wj",
@@ -77,21 +92,43 @@
   },
   "tag_ids": [
     43,
+    125,
+    108,
     36,
     46,
     41,
+    31,
     32,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "32": "defining",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "125": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7268,
+    "popularityPercentile": 0.4173,
+    "fanFavouriteDiscoveryScore": 5.3532,
+    "fanFavouriteDiscoveryPercentile": 0.4036
   }
 }

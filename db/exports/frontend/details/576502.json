@@ -3,9 +3,9 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "One Night Isn't Enough for the Executive Director",
-  "mangabaka_title": "One Night Isn't Enough for the Executive Director",
+  "mangabaka_title": "Jeonmunimeun Harutbami Bujokada",
   "native_title": "전무님은 하룻밤이 부족하다",
-  "romanized_title": "Jeonmunim-eun Harutbam-i Bujokhada",
+  "romanized_title": "Jeonmunimeun Harutbami Bujokada",
   "titles": [
     {
       "language": "ko",
@@ -14,6 +14,15 @@
         "native"
       ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jeonmunimeun Harutbami Bujokada",
+      "traits": [
+        "native"
+      ],
+      "is_primary": false,
       "note": null
     },
     {
@@ -76,14 +85,14 @@
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-01-14",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-06-10T15:50:50.308Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-02T17:46:01.917Z",
+  "last_updated_at": "2026-12-05T00:23:40.869Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -100,7 +109,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220648,
+      "rating": null,
+      "url": "https://anilist.co/manga/220648"
+    },
     "animeplanet": {
       "id": "one-night-isnt-enough-for-the-executive-director",
       "rating": null,
@@ -124,15 +137,28 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "74": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7268,
+    "popularityPercentile": 0.1642,
+    "fanFavouriteDiscoveryScore": 5.2594,
+    "fanFavouriteDiscoveryPercentile": 0.1642
   },
   "context": {
     "primaryProfile": "corporate-workplace",

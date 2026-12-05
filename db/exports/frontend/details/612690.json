@@ -3,21 +3,32 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "I Thought This Only Happened in Erotic Novels",
-  "mangabaka_title": "I Thought This Only Happened in Erotic Novels",
-  "native_title": "[욕망 단편선] 이런 건 야설에서나 있는 일인 줄 알았는데",
-  "romanized_title": null,
+  "mangabaka_title": "Ireon Geon Yaseoreseona Inneun Irin Jul Aranneunde",
+  "native_title": "이런 건 야설에서나 있는 일인 줄 알았는데",
+  "romanized_title": "Ireon Geon Yaseoreseona Inneun Irin Jul Aranneunde",
   "titles": [
     {
       "language": "ko",
       "title": "이런 건 야설에서나 있는 일인 줄 알았는데",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[욕망 단편선] 이런 건 야설에서나 있는 일인 줄 알았는데",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Ireon Geon Yaseoreseona Inneun Irin Jul Aranneunde",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -57,6 +68,13 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "[Yongmang Danpyeonseon] Ireon Geon Yaseoreseona Inneun Irin Jul Aranneunde",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
       "language": "ru",
       "title": "Я подумал, что ночью что-то случилось",
       "traits": [],
@@ -64,31 +82,30 @@
       "note": null
     }
   ],
-  "description": "\"Do you want me to thrust harder? Deep inside? No wonder you were so focused on reading you didn't even notice I came in-was it stuff like this?\"\n\nI got caught reading adult romance novels by my childhood friend and lifelong nemesis!\n\n But what is happening right now?\n\n\"Spread your legs.\"\n\nThis kind of rapid-fire development only ever happens in smutty novels!\n\n**Original Webtoon:**  \n[Ridibooks](https://ridibooks.com/books/5285003347)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MjUwLmpwZw",
+  "description": "*Note: Part of Metatoon's Yongmang Danpyeonseon (욕망 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDYyMS1YWnlrTXBhOTBDV2YuanBn",
   "total_chapters": "4",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-11-29",
+    "end_date": "2026-11-29",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-03T00:42:19.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-03T05:58:55.225Z",
+  "last_updated_at": "2026-12-04T06:36:34.449Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Assassin",
-    "Eunjeong"
+    "Eossaesin",
+    "Eun Jeong"
   ],
   "artists": [
-    "Mayo",
-    "Metatoon"
+    "Mayo"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612690",
@@ -96,7 +113,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220621,
+      "rating": null,
+      "url": "https://anilist.co/manga/220621"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "xoyivt2",
@@ -106,19 +127,35 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7268,
+    "popularityPercentile": 0.1642,
+    "fanFavouriteDiscoveryScore": 5.2594,
+    "fanFavouriteDiscoveryPercentile": 0.1642
   }
 }

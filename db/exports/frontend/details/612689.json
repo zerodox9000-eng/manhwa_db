@@ -3,21 +3,32 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "My Commander Looks Like a Woman",
-  "mangabaka_title": "My Commander Looks Like a Woman",
-  "native_title": "[순애 단편선] 단장님이 여자로 보여요",
-  "romanized_title": null,
+  "mangabaka_title": "Danjangnimi Yeojaro Boyeoyo",
+  "native_title": "단장님이 여자로 보여요",
+  "romanized_title": "Danjangnimi Yeojaro Boyeoyo",
   "titles": [
     {
       "language": "ko",
       "title": "단장님이 여자로 보여요",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[순애 단편선] 단장님이 여자로 보여요",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Danjangnimi Yeojaro Boyeoyo",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -57,6 +68,13 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "[Sunae Danpyeonseon] Danjangnimi Yeojaro Boyeoyo",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
       "language": "en",
       "title": "The Commander Looks Like a Woman",
       "traits": [],
@@ -85,31 +103,30 @@
       "note": null
     }
   ],
-  "description": "'If Ellen wants it, even if the worst happens...!'\n\n Kyle Raynor, the vice-commander of the knight order, ended up sleeping with Ellen, his only superior and closest friend, purely by chance. He was ready to endure whatever came of it. What did pain or humiliation matter, if Ellen wanted him? Such was the depth of his pure devotion.\n\n When he timidly opened his trembling eyes, what came into view was a woman's body.\n\n\"Ellen?\"  \n\n\"Hmm?\"\n\n\"Ellen, you look like a woman... Am I severely drunk right now?\"  \n\n\"Well... because I am a woman?\"\n\nAll the agony, the torment over his identity, and the desperate efforts to hide his feelings-who were they all for? His entire world had been turned completely upside down.\n\n**Original Webtoon:**  \n[Ridibooks](https://ridibooks.com/books/5285003341)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MjUxLmpwZw",
+  "description": "*Note: Part of Metatoon's Sunae Danpyeonseon (순애 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDYxOS1BR3BsUWRjUmRKM1ouanBn",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-03T00:42:19.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-03T05:58:51.787Z",
+  "last_updated_at": "2026-12-04T06:06:33.952Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Eunjeong",
+    "Eun Jeong",
     "Tokkigongjak"
   ],
   "artists": [
-    "Geuldom",
-    "Metatoon"
+    "Geuldom"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612689",
@@ -117,7 +134,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220619,
+      "rating": null,
+      "url": "https://anilist.co/manga/220619"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "kefb61x",
@@ -127,21 +148,39 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
     46,
     41,
     6,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7268,
+    "popularityPercentile": 0.1642,
+    "fanFavouriteDiscoveryScore": 5.2594,
+    "fanFavouriteDiscoveryPercentile": 0.1642
   }
 }
