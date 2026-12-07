@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "My Dear Captor",
-  "mangabaka_title": "My Dear Captor",
+  "mangabaka_title": "Chinaehaneun Naui Napchija",
   "native_title": "친애하는 나의 납치자",
-  "romanized_title": null,
+  "romanized_title": "Chinaehaneun Naui Napchija",
   "titles": [
     {
       "language": "ko",
       "title": "친애하는 나의 납치자",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Chinaehaneun Naui Napchija",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,25 +41,25 @@
     }
   ],
   "description": "Sara, the daughter of a gang boss, was born and raised in the shadows. Burdened by an inferiority complex over her background, she has spent her life alone, shut away behind a barrier built partly by choice and partly by circumstance. Instead of dreaming of an ordinary, loving family, she chooses a far more dangerous alternative. \n\nKidnap Woo Seungha, the actor who perfectly matches her ideal type, have his child, and make that child her family for life. When Seungha hears Sara’s provocative plan, his expression hardens as he bluntly tells her that what she is proposing is a crime. Sara immediately corrects him. \n\n“All I want is a child. Once my wish comes true, I’ll disappear from your life forever and live up to my name. I swear.”\n\n**Original Webtoon:**   \n[Anytoon](https://www.anytoon.co.kr/webtoon/landing/episode/13063), [Ridibooks](https://ridibooks.com/books/5265000847)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTM5MzAxLmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDcwOC1CMG9xWHVzRXZZQUYuanBn",
   "total_chapters": "7",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-14",
+    "end_date": "2026-09-14",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-29T06:10:44.365Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-05T04:54:32.060Z",
+  "last_updated_at": "2026-12-06T21:16:05.572Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Jyoina"
+    "Joyna"
   ],
   "artists": [
     "0510"
@@ -59,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220708,
+      "rating": null,
+      "url": "https://anilist.co/manga/220708"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "057nsip",
@@ -69,21 +84,39 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     15,
     41,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "15": "defining",
+    "31": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6111,
+    "popularityPercentile": 0.1504,
+    "fanFavouriteDiscoveryScore": 5.2357,
+    "fanFavouriteDiscoveryPercentile": 0.1504
   }
 }

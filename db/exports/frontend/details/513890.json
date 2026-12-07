@@ -64,7 +64,7 @@
   },
   "first_seen_at": "2026-06-10T15:50:08.738Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-05T10:57:12.337Z",
+  "last_updated_at": "2026-12-06T18:16:27.549Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -99,12 +99,14 @@
     }
   },
   "tag_ids": [
+    351,
     366,
     3622,
     74,
     2796,
     1166,
     46,
+    14,
     41,
     1037,
     99,
@@ -122,6 +124,7 @@
   ],
   "tag_weights": {
     "9": "defining",
+    "14": "unweighted",
     "16": "defining",
     "31": "defining",
     "41": "defining",
@@ -131,6 +134,7 @@
     "93": "unweighted",
     "99": "incidental",
     "180": "defining",
+    "351": "incidental",
     "366": "core",
     "428": "unweighted",
     "1037": "core",
@@ -140,16 +144,16 @@
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 141,
+    "popularity": 142,
     "favourites": null,
     "meanScore": 49
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.6221,
-    "popularityPercentile": 43.5713,
-    "fanFavouriteDiscoveryScore": 28.6094,
-    "fanFavouriteDiscoveryPercentile": 30.9192
+    "fanRatioPercentile": 32.6111,
+    "popularityPercentile": 43.6774,
+    "fanFavouriteDiscoveryScore": 28.6307,
+    "fanFavouriteDiscoveryPercentile": 30.9501
   },
   "context": {
     "primaryProfile": "business-career",

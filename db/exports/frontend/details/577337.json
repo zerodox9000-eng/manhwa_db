@@ -64,7 +64,7 @@
   },
   "first_seen_at": "2026-06-10T15:50:50.307Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-05T12:42:13.297Z",
+  "last_updated_at": "2026-12-06T12:42:27.777Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -83,7 +83,7 @@
   "source": {
     "anilist": {
       "id": 206904,
-      "rating": 78,
+      "rating": 77,
       "url": "https://anilist.co/manga/206904"
     },
     "animeplanet": {
@@ -93,12 +93,29 @@
     },
     "mangaupdates": {
       "id": "2u0wepu",
-      "rating": 72,
+      "rating": 73,
       "url": "https://www.mangaupdates.com/series/2u0wepu"
     }
   },
   "tag_ids": [
+    1378,
+    1387,
+    1374,
+    1019,
+    579,
+    4989,
+    3230,
+    3007,
+    5956,
+    6604,
+    6159,
+    3059,
+    898,
+    1962,
+    1068,
     698,
+    1693,
+    575,
     36,
     46,
     14,
@@ -107,15 +124,21 @@
     160,
     39,
     180,
+    1947,
     16,
     31,
+    360,
+    3239,
     9,
     93,
+    4173,
     57,
     428,
     7332
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    3239
+  ],
   "tag_weights": {
     "9": "defining",
     "14": "unweighted",
@@ -130,21 +153,42 @@
     "93": "unweighted",
     "160": "unweighted",
     "180": "incidental",
+    "360": "core",
     "428": "unweighted",
-    "698": "unweighted",
+    "575": "core",
+    "579": "core",
+    "698": "core",
+    "898": "unweighted",
+    "1019": "core",
+    "1068": "core",
+    "1374": "core",
+    "1378": "core",
+    "1387": "core",
+    "1693": "core",
+    "1947": "core",
+    "1962": "core",
+    "3007": "core",
+    "3059": "core",
+    "3230": "core",
+    "3239": "core",
+    "4173": "core",
+    "4989": "core",
+    "5956": "core",
+    "6159": "core",
+    "6604": "core",
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 113,
+    "popularity": 115,
     "favourites": 3,
-    "meanScore": 78
+    "meanScore": 77
   },
   "analytics": {
-    "fanFavouriteRaw": 2.6549,
-    "fanRatioPercentile": 87.4709,
-    "popularityPercentile": 39.3585,
-    "fanFavouriteDiscoveryScore": 72.9382,
-    "fanFavouriteDiscoveryPercentile": 80.543
+    "fanFavouriteRaw": 2.6087,
+    "fanRatioPercentile": 86.9788,
+    "popularityPercentile": 39.6856,
+    "fanFavouriteDiscoveryScore": 72.8533,
+    "fanFavouriteDiscoveryPercentile": 80.4101
   },
   "context": {
     "primaryProfile": "modern-korea",

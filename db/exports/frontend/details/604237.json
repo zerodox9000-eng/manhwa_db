@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "I Don't Want to Break Up!",
-  "mangabaka_title": "I Don't Want to Break Up!",
+  "mangabaka_title": "Heeojigi Sireo!",
   "native_title": "헤어지기 싫어!",
-  "romanized_title": null,
+  "romanized_title": "Heeojigi Sireo!",
   "titles": [
     {
       "language": "ko",
       "title": "헤어지기 싫어!",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Heeojigi Sireo!",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -22,22 +33,22 @@
       "note": null
     }
   ],
-  "description": "Yoon Som falls in love at first sight and confesses to Cha Sun-woo, who is notorious at school as trash for changing girlfriends every month. Sun-woo, annoyed by people's attention, tries to use Yoon Som, but before he even realizes it, she begins to weave her way into his everyday life...\n\n**Original Webtoon:**      \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=854825), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14708700)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9hcC1wcm94eS5tYW5nYWJha2EuZGV2L3Byb3h5LnBocD91cmw9aHR0cHM6Ly9jZG4uYW5pbWUtcGxhbmV0LmNvbS9tYW5nYS9wcmltYXJ5L2ktZG9udC13YW50LXRvLWJyZWFrLXVwLTEud2VicD90PTE3ODk2NDkzOTk",
+  "description": "Yun Som falls head over heels at first sight for Cha Seon-U, a guy infamous around school for being a jerk who changes girlfriends every month. Annoyed by all the attention he gets from others, Cha Seon-U decides to use Yun Som for his own convenience. However, before he even realizes it, Yun Som gradually begins to become a part of his everyday life...\n\n(Source: Naver, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9tZWRpdW0vYjIyMDY4MC1vR2V3TVFGMFZrWTAuanBn",
   "total_chapters": "17",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-09-16",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-09-17T05:36:53.422Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-03T15:46:54.917Z",
+  "last_updated_at": "2026-12-06T15:47:17.622Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220680,
+      "rating": null,
+      "url": "https://anilist.co/manga/220680"
+    },
     "animeplanet": {
       "id": "i-dont-want-to-break-up",
       "rating": null,
@@ -66,6 +81,8 @@
   },
   "tag_ids": [
     43,
+    257,
+    108,
     9,
     93,
     57,
@@ -73,14 +90,26 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "257": "incidental",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6111,
+    "popularityPercentile": 0.417,
+    "fanFavouriteDiscoveryScore": 5.3341,
+    "fanFavouriteDiscoveryPercentile": 0.4033
   }
 }

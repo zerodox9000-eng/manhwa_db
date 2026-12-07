@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Cunning Fish of the Forest",
-  "mangabaka_title": "Cunning Fish of the Forest",
+  "mangabaka_title": "Gyohwalhan Supsogui Mulgogi",
   "native_title": "교활한 숲속의 물고기",
-  "romanized_title": null,
+  "romanized_title": "Gyohwalhan Supsogui Mulgogi",
   "titles": [
     {
       "language": "ko",
       "title": "교활한 숲속의 물고기",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -32,6 +34,15 @@
       "language": "en",
       "title": "Cunning Fish of the Forest",
       "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Gyohwalhan Supsogui Mulgogi",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -65,29 +76,29 @@
     }
   ],
   "description": "\"So, you've ended up wearing a bridal veil and pressing your forehead against a man you despise. How pitiful.\"\n\nA political marriage arranged by royal decree.\n\nYou were the one who imprisoned my freedom, yet you were also the one who acknowledged my right to it. But I wasn't kind enough to trust you, and you were too much of a bastard to let me go. You always infuriated me so much that I felt my head might explode. Yet, as time went by, your proposals began to frighten me more and more. Because I was afraid that one day, I might no longer be able to hate you.\n\nAfraid that I would lose the strength to tear down the walls that cunning man had built around himself.\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/4928005727)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNjYwLmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDcxNS1uenZTekljUzJWcW0uanBn",
   "total_chapters": "11",
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-25",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-27T00:42:29.884Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-05T15:49:09.632Z",
+  "last_updated_at": "2026-12-06T22:16:06.617Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Digitalis",
-    "Sontob"
+    "Baltop",
+    "Dikitalis"
   ],
   "artists": [
-    "Leon (리온)"
+    "Rion"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612114",
@@ -95,7 +106,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220715,
+      "rating": null,
+      "url": "https://anilist.co/manga/220715"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "otvx8rb",
@@ -105,21 +120,39 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
     46,
     41,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6111,
+    "popularityPercentile": 0.1504,
+    "fanFavouriteDiscoveryScore": 5.2357,
+    "fanFavouriteDiscoveryPercentile": 0.1504
   }
 }

@@ -2,7 +2,7 @@
   "id": 604308,
   "state": "active",
   "type": "manhwa",
-  "display_title": "A World Full of Fools",
+  "display_title": "A Bunch of Fools",
   "mangabaka_title": "Babo Cheonji",
   "native_title": "바보 천지",
   "romanized_title": "Babo Cheonji",
@@ -20,14 +20,14 @@
       "language": "en",
       "title": "A Bunch of Fools",
       "traits": [],
-      "is_primary": false,
+      "is_primary": true,
       "note": null
     },
     {
       "language": "en",
       "title": "A World Full of Fools",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -55,7 +55,7 @@
   },
   "first_seen_at": "2026-09-18T05:11:19.026Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-05T21:31:55.839Z",
+  "last_updated_at": "2026-12-06T21:34:34.241Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -83,6 +83,7 @@
     }
   },
   "tag_ids": [
+    14,
     180,
     16,
     228,
@@ -98,6 +99,7 @@
   "tag_weights": {
     "6": "defining",
     "9": "defining",
+    "14": "unweighted",
     "16": "defining",
     "31": "defining",
     "45": "defining",
@@ -108,15 +110,15 @@
     "428": "unweighted"
   },
   "stats": {
-    "popularity": 110,
+    "popularity": 112,
     "favourites": 2,
     "meanScore": 73
   },
   "analytics": {
-    "fanFavouriteRaw": 1.8182,
-    "fanRatioPercentile": 73.4168,
-    "popularityPercentile": 38.8319,
-    "fanFavouriteDiscoveryScore": 60.7661,
-    "fanFavouriteDiscoveryPercentile": 68.6226
+    "fanFavouriteRaw": 1.7857,
+    "fanRatioPercentile": 72.7136,
+    "popularityPercentile": 39.1319,
+    "fanFavouriteDiscoveryScore": 60.4413,
+    "fanFavouriteDiscoveryPercentile": 68.2638
   }
 }
