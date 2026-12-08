@@ -5,19 +5,32 @@
   "display_title": "Dirty Nerd",
   "mangabaka_title": "Dirty Nerd",
   "native_title": "더티 너드",
-  "romanized_title": null,
+  "romanized_title": "Dirty Nerd",
   "titles": [
     {
       "language": "ko",
       "title": "더티 너드",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "en",
       "title": "Dirty Nerd",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Dirty Nerd",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -57,30 +70,30 @@
       "note": null
     }
   ],
-  "description": "For eight years, Seun has survived the office with patience and competence-until Hado, the most hopeless new hire imaginable, lands on her team. He's clueless, helpless at every task, and somehow managed to get hired. But what if her sweet, innocent junior isn't so innocent after all?\n\n[Original Webtoon](https://ridibooks.com/books/5078005244)\n\n**Official Translations:**  \nR19: [English](https://manta.net/en/series/dirty-nerd-full-ver?seriesId=6077)  \nR15: [English](https://manta.net/en/series/dirty-nerd?seriesId=6078)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MTc3LmpwZw",
+  "description": "For eight years, Seun has survived the office with patience and competence—until Hado, the most hopeless new hire imaginable, lands on her team. He’s clueless, helpless at every task, and somehow managed to get hired. But what if her sweet, innocent junior isn’t so innocent after all?\n\n(Source: Manta)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDczNC1qdU9pQzhiYUduWkMuanBn",
   "total_chapters": "2",
   "status": "releasing",
   "content_rating": "pornographic",
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-01",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-27T00:42:29.882Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-06T16:45:44.654Z",
+  "last_updated_at": "2026-12-07T16:49:00.007Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "HAPPYCHUNG",
-    "Kang Yungyeol"
+    "Haengbokbeolle",
+    "Yun-Gyeol Kang"
   ],
   "artists": [
-    "Pyeongan"
+    "Pyeong-An"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612156",
@@ -88,7 +101,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220734,
+      "rating": null,
+      "url": "https://anilist.co/manga/220734"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "et8tyvu",
@@ -105,21 +122,48 @@
     2441,
     2438,
     2413,
+    108,
     46,
     41,
     99,
+    6,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "31": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "71": "defining",
+    "93": "unweighted",
+    "99": "defining",
+    "108": "unweighted",
+    "428": "unweighted",
+    "2413": "core",
+    "2438": "defining",
+    "2441": "defining",
+    "2443": "defining",
+    "2458": "defining",
+    "2533": "defining"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6137,
+    "popularityPercentile": 0.1503,
+    "fanFavouriteDiscoveryScore": 5.2361,
+    "fanFavouriteDiscoveryPercentile": 0.1503
   }
 }

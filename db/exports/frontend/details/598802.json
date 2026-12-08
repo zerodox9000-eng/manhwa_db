@@ -85,7 +85,7 @@
   },
   "first_seen_at": "2026-08-01T04:18:52.921Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-06T16:22:17.519Z",
+  "last_updated_at": "2026-12-07T16:25:05.842Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -105,7 +105,7 @@
   "source": {
     "anilist": {
       "id": 214592,
-      "rating": 59,
+      "rating": 60,
       "url": "https://anilist.co/manga/214592"
     },
     "animeplanet": {
@@ -125,11 +125,21 @@
     7549,
     74,
     164,
+    287,
+    280,
     46,
     10,
     15,
     41,
     109,
+    289,
+    373,
+    303,
+    99,
+    511,
+    103,
+    95,
+    173,
     31,
     30,
     1128,
@@ -139,7 +149,12 @@
     428,
     7332
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    289,
+    511,
+    103,
+    95
+  ],
   "tag_weights": {
     "8": "defining",
     "10": "defining",
@@ -152,9 +167,19 @@
     "59": "unweighted",
     "74": "unweighted",
     "93": "unweighted",
+    "95": "incidental",
+    "99": "incidental",
+    "103": "incidental",
     "109": "incidental",
     "164": "incidental",
+    "173": "incidental",
+    "280": "incidental",
+    "287": "unweighted",
+    "289": "incidental",
+    "303": "incidental",
+    "373": "incidental",
     "428": "unweighted",
+    "511": "incidental",
     "1128": "unweighted",
     "2058": "unweighted",
     "7332": "unweighted",
@@ -163,14 +188,14 @@
   "stats": {
     "popularity": 370,
     "favourites": 2,
-    "meanScore": 59
+    "meanScore": 60
   },
   "analytics": {
     "fanFavouriteRaw": 0.5405,
-    "fanRatioPercentile": 36.8216,
-    "popularityPercentile": 61.9412,
-    "fanFavouriteDiscoveryScore": 35.7371,
-    "fanFavouriteDiscoveryPercentile": 39.2891
+    "fanRatioPercentile": 36.8015,
+    "popularityPercentile": 61.9005,
+    "fanFavouriteDiscoveryScore": 35.714,
+    "fanFavouriteDiscoveryPercentile": 39.2745
   },
   "context": {
     "primaryProfile": "sports-career",

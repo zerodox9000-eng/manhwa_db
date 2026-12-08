@@ -3,21 +3,32 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "I Want Your Virginity!",
-  "mangabaka_title": "I Want Your Virginity!",
-  "native_title": "[짝사랑 단편선] 동정을 원해!",
-  "romanized_title": null,
+  "mangabaka_title": "Dongjeongeul Wonhae!",
+  "native_title": "동정을 원해!",
+  "romanized_title": "Dongjeongeul Wonhae!",
   "titles": [
     {
       "language": "ko",
       "title": "동정을 원해!",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[짝사랑 단편선] 동정을 원해!",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Dongjeongeul Wonhae!",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -64,6 +75,13 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "[Jjaksarang Danpyeonseon] Dongjeongeul Wonhae!",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
       "language": "en",
       "title": "Let Me Be Your First!",
       "traits": [],
@@ -71,31 +89,30 @@
       "note": null
     }
   ],
-  "description": "'If I had been a better man, would she have accepted me as her husband?'\n\nPrincess Celeste originally had a betrothed.  \nEngaged since childhood, the two cared for and loved each other.  \nHowever, Cassian's father, Marquis Argento, broke off the princess's engagement and pushed his own son into that place.\n\nCassian knew better than anyone that Celeste had no choice in the matter.  \nIt's just that Celeste's first betrothed ended up becoming her unfulfilled first love.\n\n**Original Webtoon:**  \n[Ridibooks](https://ridibooks.com/books/5285003365)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MzUxLmpwZw",
+  "description": "*Note: Part of Metatoon's Jjaksarang Danpyeonseon (짝사랑 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDcyNy1jdFFWcklLVlRveEwuanBn",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-04T00:42:39.745Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-06T15:51:09.353Z",
+  "last_updated_at": "2026-12-07T15:52:34.186Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
     "Cheonman",
-    "Nimdorsin"
+    "Nimdorusin"
   ],
   "artists": [
-    "Metatoon",
-    "Sana"
+    "Sa-Na"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612820",
@@ -103,7 +120,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220727,
+      "rating": null,
+      "url": "https://anilist.co/manga/220727"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "wwpv2ap",
@@ -113,20 +134,37 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6137,
+    "popularityPercentile": 0.1503,
+    "fanFavouriteDiscoveryScore": 5.2361,
+    "fanFavouriteDiscoveryPercentile": 0.1503
   }
 }
