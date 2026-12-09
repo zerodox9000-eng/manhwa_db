@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Man in the Window (YEMMINE)",
-  "mangabaka_title": "Man in the Window (YEMMINE)",
-  "native_title": "窓の中の男",
-  "romanized_title": null,
+  "mangabaka_title": "Changmun Song Namja",
+  "native_title": "창문 속 남자",
+  "romanized_title": "Changmun Song Namja",
   "titles": [
     {
       "language": "ko",
       "title": "창문 속 남자",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Changmun Song Namja",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -36,22 +47,22 @@
       "note": null
     }
   ],
-  "description": "On his very first night after moving in, Jung Sun-ho accidentally witnesses the man next door in the middle of an obscene act. Shocked by his first-ever live strip show, Sun-ho tries his best to ignore it. But as days pass and the neighbor keeps cycling through different men every night, Sun-ho’s mind is on the verge of breaking. Then one night, he sees the man being strangled—and calls the police… only to find out it was just part of the play?! Having unwittingly earned credit for busting down his door, the neighbor—Shin Won-je—threatens Sun-ho: if he doesn’t want to be sued, he’ll have to do exactly as Won-je says…\n\n**Original Webtoon:**  \n[Bomtoon](https://bomtoon.com/detail/M_inWINDOW/), [Lezhin](https://www.lezhin.com/ko/comic/m_inwindow)\n\n**Official Translations:**  \n[Japanese](https://www.beltoon.jp/detail/m_inwindow)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTM1MDg5LmpwZw",
+  "description": "On his first night after moving in, Jung Seon-Ho witnesses the lewd behavior of the man living next door. Shocked by a live sex show for the first time in his life, he tries his best not to let it bother him. Just as he is losing his mind due to the neighbor who switches men every day, he sees the man being strangled and calls the police, but it turns out it was just a game...?! Having suddenly played a pivotal role in breaking down the front gate of his neighbor, Shin Won-Je, Seon-Ho is threatened by Won-Je, who tells him to do as he says if he doesn't want to be sued...\n\n(Source: Bomtoon, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIxNjA0NS1LQzdSZHNjSVFIdFoucG5n",
   "total_chapters": "75",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2022,
   "published": {
-    "start_date": "2022-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2022-12-07",
+    "end_date": "2024-10-17",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:45:01.176Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-07T18:00:21.165Z",
+  "last_updated_at": "2026-12-08T13:06:15.949Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 216045,
+      "rating": null,
+      "url": "https://anilist.co/manga/216045"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "n7fm4co",
@@ -75,20 +90,39 @@
     }
   },
   "tag_ids": [
+    125,
     46,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "125": "incidental",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6991,
+    "popularityPercentile": 1.9026,
+    "fanFavouriteDiscoveryScore": 5.9257,
+    "fanFavouriteDiscoveryPercentile": 1.7799
   },
   "context": {
     "primaryProfile": "modern-korea",

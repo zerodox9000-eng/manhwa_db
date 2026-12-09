@@ -106,7 +106,7 @@
   },
   "first_seen_at": "2026-06-10T15:50:50.307Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-07T09:09:19.900Z",
+  "last_updated_at": "2026-12-08T09:09:33.326Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -140,9 +140,13 @@
     }
   },
   "tag_ids": [
+    288,
     351,
+    353,
     1378,
     4777,
+    158,
+    335,
     3561,
     2980,
     5268,
@@ -155,6 +159,7 @@
     3462,
     3360,
     2030,
+    314,
     2822,
     46,
     14,
@@ -167,6 +172,7 @@
     31,
     32,
     9,
+    5,
     994,
     1128,
     93,
@@ -174,8 +180,11 @@
     428,
     7332
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    5
+  ],
   "tag_weights": {
+    "5": "incidental",
     "6": "defining",
     "9": "defining",
     "14": "unweighted",
@@ -186,10 +195,15 @@
     "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
+    "158": "incidental",
     "180": "defining",
     "228": "defining",
     "260": "core",
-    "351": "unweighted",
+    "288": "unweighted",
+    "314": "defining",
+    "335": "incidental",
+    "351": "defining",
+    "353": "recurrent",
     "415": "unweighted",
     "428": "unweighted",
     "994": "defining",
@@ -211,16 +225,16 @@
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 1003,
+    "popularity": 1027,
     "favourites": 21,
     "meanScore": 80
   },
   "analytics": {
-    "fanFavouriteRaw": 2.0937,
-    "fanRatioPercentile": 79.4166,
-    "popularityPercentile": 79.4986,
-    "fanFavouriteDiscoveryScore": 78.8625,
-    "fanFavouriteDiscoveryPercentile": 85.8519
+    "fanFavouriteRaw": 2.0448,
+    "fanRatioPercentile": 78.7507,
+    "popularityPercentile": 79.8009,
+    "fanFavouriteDiscoveryScore": 78.2149,
+    "fanFavouriteDiscoveryPercentile": 85.2087
   },
   "context": {
     "primaryProfile": "modern-korea",

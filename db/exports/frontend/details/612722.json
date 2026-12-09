@@ -3,28 +3,46 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Last Swim",
-  "mangabaka_title": "Last Swim",
-  "native_title": "[제복 단편선] 마지막 유영",
-  "romanized_title": null,
+  "mangabaka_title": "Majimang Yuyeong",
+  "native_title": "마지막 유영",
+  "romanized_title": "[Jebong Danpyeonseon] Majimang Yuyeong",
   "titles": [
     {
       "language": "ko",
       "title": "마지막 유영",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[제복 단편선] 마지막 유영",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Jebong Danpyeonseon] Majimang Yuyeong",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
       "language": "en",
       "title": "Last Swim",
       "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Majimang Yuyeong",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -43,29 +61,29 @@
       "note": null
     }
   ],
-  "description": "Eunjae, a beloved national actor, grew up neglected by his parents and never learned how to give or receive love. But as long as he had his friend Yuyeong-the one person who comforted him, even through physical intimacy-he could always find a way to put the brakes on his otherwise chaotic life. However, Yuyeong decides to leave Eunjae and return to his family home to take over the family grape farm, intending to end their relationship...\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/Yuyeong), [Lezhin](https://www.lezhin.com/ko/comic/last_swim)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MjkyLmpwZw",
+  "description": "*Note: Part of Jaedam Media's Jebong Danpyeonseon (제복 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lL2EvNy9iL2IvZS9kLzMvZTdmZS80NDhlLzg2OGEvNmY3MjIzYTk1Mzg1",
   "total_chapters": "8",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-03T00:42:19.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-06T17:48:54.888Z",
+  "last_updated_at": "2026-12-09T00:16:42.331Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Swa"
+    "Donbil"
   ],
   "artists": [
-    "Donbil"
+    "Swa"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612722",
@@ -73,7 +91,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220793,
+      "rating": null,
+      "url": "https://anilist.co/manga/220793"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "hpyzck2",
@@ -83,18 +105,35 @@
   },
   "tag_ids": [
     46,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6991,
+    "popularityPercentile": 0.2319,
+    "fanFavouriteDiscoveryScore": 5.2799,
+    "fanFavouriteDiscoveryPercentile": 0.2319
   }
 }

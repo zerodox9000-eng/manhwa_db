@@ -4,54 +4,65 @@
   "type": "manhwa",
   "display_title": "Perfect Counter",
   "mangabaka_title": "Perfect Counter",
-  "native_title": "[동떡동락 단편선] 퍼펙트 카운터",
+  "native_title": "퍼펙트 카운터",
   "romanized_title": "[Dongtteokdongnak Danpyeonseon] Perfect Counter",
   "titles": [
     {
       "language": "ko",
       "title": "퍼펙트 카운터",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[동떡동락 단편선] 퍼펙트 카운터",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
       "language": "ko-Latn",
       "title": "[Dongtteokdongnak Danpyeonseon] Perfect Counter",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
-      "language": "en",
-      "title": "Perfect Counter",
+      "language": "ko-Latn",
+      "title": "[Dongtteokdongnang Danpyeonseon] Perfect Counter",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Perfect Counter",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "In a near-future world overrun by zombies, a young boy raised in an orphanage named Nine is adopted by Clemens, an influential guest who takes a keen interest in him.\n\nClemens is noble and refined, seeming as though he lives in a completely different world from the half-ruined one outside. Yet he suffers from extreme mysophobia-recoiling at anything dirty-and remains impossible to read.\n\nAt first, Clemens seems to offer Nine a kindness he has never experienced in his life, and Nine slowly begins to open his heart to him, only to discover he has actually been raised to be a combat operative to fight zombies.\n\nHaving every aspect of his life controlled by Clemens, Nine rebels violently against him. Where will the end of these two lead? *(Source: Bomtoon, translated)*\n\n**Original Webtoon:**  \n[Lezhin](https://www.lezhin.com/ko/comic/perfect_counters), [Bomtoon](https://www.bomtoon.com/detail/Perfect_counters)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNDEwLmpwZw",
+  "description": "*Note: The third story in Kidari Studio's Dongtteokdongnang Danpyeonseon (동떡동락 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDc5Ni03cEo2Ymx4TGdVVnMucG5n",
   "total_chapters": "1",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-06",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-24T01:50:16.439Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-07T19:08:32.062Z",
+  "last_updated_at": "2026-12-09T00:36:42.655Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220796,
+      "rating": null,
+      "url": "https://anilist.co/manga/220796"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "rikl1xt",
@@ -80,14 +95,21 @@
     31
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "1": "defining",
+    "16": "defining",
+    "31": "defining"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6991,
+    "popularityPercentile": 0.2319,
+    "fanFavouriteDiscoveryScore": 5.2799,
+    "fanFavouriteDiscoveryPercentile": 0.2319
   }
 }

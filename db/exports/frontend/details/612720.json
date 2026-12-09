@@ -4,47 +4,58 @@
   "type": "manhwa",
   "display_title": "Undefined",
   "mangabaka_title": "Undefined",
-  "native_title": "[제복 단편선] 언디파인드",
-  "romanized_title": null,
+  "native_title": "언디파인드",
+  "romanized_title": "[Jebong Danpyeonseon] Undefined",
   "titles": [
     {
       "language": "ko",
       "title": "언디파인드",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[제복 단편선] 언디파인드",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
-      "language": "en",
-      "title": "Undefined",
+      "language": "ko-Latn",
+      "title": "[Jebong Danpyeonseon] Undefined",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Undefined",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Yeon Seo-ho, bassist for the band YEON, is famous for his chemistry with lead singer Choi Do-gyeong. The two could pass for lovers. But Do-gyeong seems to have grown tired of Seo-ho and brings in a new bassist to take his place. Desperate to stay in the band, Seo-ho seeks Do-gyeong out and begs him for another chance.\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/undefined), [Lezhin](https://www.lezhin.com/ko/comic/undefined_)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MjkzLmpwZw",
+  "description": "Yeon-Seo-Ho, the bassist for the band , is famous for his romantic chemistry with vocalist Choi Do-Kyung. However, Do-Kyung, perhaps having grown tired of Seo-Ho, brings in a new bassist to replace him. Eventually, Seo-Ho goes to Do-Kyung and begs for a chance to stay in the band…\n\n(Source: Lezhin, translated)\n\n*Note: Part of Jaedam Media's Jebong Danpyeonseon (제복 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mLzIvNi8yLzQvMi8xLzUvYTAwOC80NzBjL2ExM2YvYmY0MmJhZDJiNzYx",
   "total_chapters": "8",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-03T00:42:19.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-07T17:52:38.809Z",
+  "last_updated_at": "2026-12-09T00:16:42.153Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220794,
+      "rating": null,
+      "url": "https://anilist.co/manga/220794"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "jxqbjjw",
@@ -68,19 +83,38 @@
     }
   },
   "tag_ids": [
+    4547,
     46,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted",
+    "4547": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6991,
+    "popularityPercentile": 0.2319,
+    "fanFavouriteDiscoveryScore": 5.2799,
+    "fanFavouriteDiscoveryPercentile": 0.2319
   }
 }

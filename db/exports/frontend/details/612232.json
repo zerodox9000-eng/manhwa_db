@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Baby Dragon Only Wants to Live Alone With the Princess",
-  "mangabaka_title": "The Baby Dragon Only Wants to Live Alone With the Princess",
+  "mangabaka_title": "Agi Dragon-eun Gongjunimirang Danduri Salgo Sipseumnida",
   "native_title": "아기 드래곤은 공주님이랑 단둘이 살고 싶습니다",
-  "romanized_title": null,
+  "romanized_title": "Agi Dragon-eun Gongjunimirang Danduri Salgo Sipseumnida",
   "titles": [
     {
       "language": "ko",
       "title": "아기 드래곤은 공주님이랑 단둘이 살고 싶습니다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Agi Dragon-eun Gongjunimirang Danduri Salgo Sipseumnida",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,29 +41,29 @@
     }
   ],
   "description": "Lulu, a four-year-old baby dragon, was living peacefully with her older sister Angela when, one day, she was confronted with a terrifying reality by a knight searching for a princess.\n\n\"Where is the villain who kidnapped you and the princess? I mean, the evil dragon.\"\n\nLu... Lulu... she is a dragon, but she's not a villain?! And Ungni is the princess? Ungni is Lulu's guardian?!\n\nHowever, the whole world already claims dragons are bad and only wants to take her sister back. To live with her sister just as they have been, she must prove that dragons are good!\n\n\"Alright, Lulu, on the move!\"\n\nSo she found the knight's lost sibling, saved a prince who wanted to die, and defeated the villain tormenting many people... but now people keep gathering around Lulu and Angela. Huh? Lulu just wants to live alone with Ungni?!\n\n\n**Original Webtoon:**  \n[KakaoPage](https://page.kakao.com/content/71405951/)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNzU0LmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mLzYvNS9lLzcvYy9jLzMvMjcwYi80OTZiLzgxMGIvZjhhZDk5MjhiZGU1",
   "total_chapters": "22",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-27",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-28T00:42:28.025Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-07T18:29:39.140Z",
+  "last_updated_at": "2026-12-08T20:06:04.491Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "badaC",
-    "Unicorn (II)"
+    "BadaC",
+    "Ilgaksu"
   ],
   "artists": [
-    "Pond"
+    "Yeonmot"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612232",
@@ -60,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220791,
+      "rating": null,
+      "url": "https://anilist.co/manga/220791"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "rsvlvm2",
@@ -69,18 +84,40 @@
     }
   },
   "tag_ids": [
+    7549,
+    108,
     36,
-    6
+    317,
+    6,
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "31": "defining",
+    "36": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "317": "incidental",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6991,
+    "popularityPercentile": 0.2319,
+    "fanFavouriteDiscoveryScore": 5.2799,
+    "fanFavouriteDiscoveryPercentile": 0.2319
   }
 }

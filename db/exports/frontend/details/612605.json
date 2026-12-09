@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Potion Merchant",
-  "mangabaka_title": "Potion Merchant",
+  "mangabaka_title": "Mullyaksangin",
   "native_title": "물약상인",
-  "romanized_title": null,
+  "romanized_title": "Mullyaksangin",
   "titles": [
     {
       "language": "ko",
       "title": "물약상인",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Mullyaksangin",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -23,28 +34,28 @@
     }
   ],
   "description": "**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=858021), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15077813)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MTgwLmpwZw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDc5Mi0zSXkySXRzQzJjYXYuanBn",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-30",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-02T00:42:35.079Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-01T17:46:12.179Z",
+  "last_updated_at": "2026-12-08T20:16:04.628Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Lee Dong"
+    "Lidong"
   ],
   "artists": [
-    "Lee Dong"
+    "Lidong"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612605",
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220792,
+      "rating": null,
+      "url": "https://anilist.co/manga/220792"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "koq6qlq",
@@ -62,17 +77,33 @@
   },
   "tag_ids": [
     8,
-    36
+    36,
+    39,
+    6,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "unweighted",
+    "8": "defining",
+    "36": "defining",
+    "39": "unweighted",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6991,
+    "popularityPercentile": 0.2319,
+    "fanFavouriteDiscoveryScore": 5.2799,
+    "fanFavouriteDiscoveryPercentile": 0.2319
   }
 }

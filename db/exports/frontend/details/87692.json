@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Black & Grey",
-  "mangabaka_title": "Black & Grey",
+  "mangabaka_title": "Black and Grey",
   "native_title": "블랙 앤 그레이",
-  "romanized_title": null,
+  "romanized_title": "Black and Grey",
   "titles": [
     {
       "language": "ko",
       "title": "블랙 앤 그레이",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -22,10 +24,12 @@
       "note": null
     },
     {
-      "language": "en",
+      "language": "ko-Latn",
       "title": "Black and Grey",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -36,30 +40,30 @@
       "note": null
     }
   ],
-  "description": "Yuchan, an impulsive and passionate individual, visits a tattoo shop and meets Jungeol, a reserved but talented tattoo artist known for his strict rules, including not tattooing minors. Despite Jungeol's firm stance and a directive for Yuchan to return in two years, Yuchan persistently engages with him, using charm and determination to challenge the artist's rigid boundaries. Through continuous interactions, occasional direct messages, and a charismatic personality, Yuchan begins to break through Jungeol's stoic demeanor, subtly softening the artist's guarded nature over time.\n\n\n\n\n\n\n[Original Novel](https://ridibooks.com/books/945058569)   \n\n**Original Webtoon:**    \nR19: [Ridibooks](https://ridibooks.com/books/3093002527)  \nR15: [Ridibooks](https://ridibooks.com/books/3093002528)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9hcC1wcm94eS5tYW5nYWJha2EuZGV2L3Byb3h5LnBocD91cmw9aHR0cHM6Ly9jZG4uYW5pbWUtcGxhbmV0LmNvbS9tYW5nYS9wcmltYXJ5L2JsYWNrLWFuZC1ncmV5LTEud2VicD90PTE3Nzc0ODczMDc",
+  "description": "Impulsively deciding to get a tattoo, Yoochan ends up meeting Joongeol, a reserved but highly skilled tattoo artist. Yoochan has the money, the time, and the enthusiasm, but for some reason, getting a tattoo from the meticulous Joongeol seems almost impossible. \n\n*“I’m heading out. I’ll DM you sometimes, so make sure to reply and don't ignore me. Oh, and drop a like on my posts too, okay?”\n“I’ll think about it.”* \n\nEven though the tattoo shop has a strict policy against minors, Yoochan jokes around, trying to get Joongeol to bend the rules. \n\n*“Don’t think about it, just do it. And promise you’ll tattoo me eventually. I’ll drop by during the break if I have time.”\n“Come back in two years. You’re annoying.”\n“I’ll DM you, Joongeol hyung!”* \n\nJoongeol brushes him off with a firm excuse, saying he might consider it in two years. \n\n*\"I stopped by the shop, but you weren’t there. Heard you went to the U.S.? Hope the tattooing’s going well. I’ll swing by again, hehe.\"* \n\nHowever, as Yoochan, relentless and determined like a bulldozer, keeps pushing forward, the tightly shut doors to Joongeol’s heart slowly begin to open... \n\n(Source: Ridibooks, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9tYW5nYS9jb3Zlci9sYXJnZS9ieDIyMDc3NS1iNFVZNXJ1RTBiWnYuanBn",
   "total_chapters": "51",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2024,
   "published": {
-    "start_date": "2024-01-01",
+    "start_date": "2024-11-30",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-06-10T15:48:24.827Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-05T02:08:02.963Z",
+  "last_updated_at": "2026-12-08T12:46:15.741Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Bellsuguk",
-    "Miru (미루)"
+    "Bell Suguk",
+    "Bi"
   ],
   "artists": [
-    "Bi (비)"
+    "Bi"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/87692",
@@ -67,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220775,
+      "rating": null,
+      "url": "https://anilist.co/manga/220775"
+    },
     "animeplanet": {
       "id": "black-and-grey",
       "rating": null,
@@ -80,25 +88,41 @@
     }
   },
   "tag_ids": [
+    7550,
     74,
     180,
     16,
     31,
+    9,
     93,
     57,
     428,
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "unweighted",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "74": "unweighted",
+    "93": "unweighted",
+    "180": "defining",
+    "428": "unweighted",
+    "7332": "unweighted",
+    "7550": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6991,
+    "popularityPercentile": 0.2319,
+    "fanFavouriteDiscoveryScore": 5.2799,
+    "fanFavouriteDiscoveryPercentile": 0.2319
   },
   "context": {
     "primaryProfile": "regression-return",
