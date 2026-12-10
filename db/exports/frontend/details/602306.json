@@ -3,15 +3,17 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Exclusive Maid's Exclusive Master",
-  "mangabaka_title": "The Exclusive Maid's Exclusive Master",
-  "native_title": "[성로단] 전속 하녀의 전속 주인",
-  "romanized_title": null,
+  "mangabaka_title": "Jeonsong Hanyeoui Jeonsong Juin",
+  "native_title": "전속 하녀의 전속 주인",
+  "romanized_title": "Jeonsong Hanyeoui Jeonsong Juin",
   "titles": [
     {
       "language": "ko",
       "title": "전속 하녀의 전속 주인",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -25,6 +27,15 @@
       "language": "ko",
       "title": "[야, 한입] 전속 하녀의 전속 주인",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jeonsong Hanyeoui Jeonsong Juin",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -36,22 +47,22 @@
       "note": null
     }
   ],
-  "description": "A maid assigned to serve one master and no one else - and, as the mirrored title insists, a master who belongs just as exclusively to her.\n\nA period household story about a service arrangement that runs in both directions.\n\n[Original Webtoon](https://www.mrblue.com/webtoon/wt_000079944)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTM3NDU2LnBuZw",
+  "description": "Viscount Adrian is a perfectionist. He wants his first time with his lover to be ecstatic and successful. However, having heard from his friends that a first time isn’t easy, he comes up with a clever plan. That plan is to ask for help from Lucy, his most prized possession and personal maid.\n\n *“Lucy, can you teach me about sex?”\n\n“…Yes, my lord. I’ll see you after midnight tomorrow.”*\n\nAfter his encounter with Lucy, who smelled wonderful and felt so soft, Adrian finds himself thinking of her constantly...\n\n *“I am your property, my lord. Do with me as you please.”*\n\n(Source: MrBlue, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzUvYS9iLzIvYi80L2UvYzE3OC80MjI2L2I1NDkvOThmZTZjMzUwNjE4",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-08-31",
+    "end_date": "2026-08-31",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-09T05:10:57.373Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-07T20:09:21.351Z",
+  "last_updated_at": "2026-12-09T02:46:18.372Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220754,
+      "rating": null,
+      "url": "https://anilist.co/manga/220754"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "b0ipx7u",
@@ -76,20 +91,43 @@
   },
   "tag_ids": [
     43,
+    336,
+    116,
+    108,
+    406,
     46,
     41,
     9,
-    45
+    45,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "45": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "116": "unweighted",
+    "336": "unweighted",
+    "406": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6814,
+    "popularityPercentile": 0.4974,
+    "fanFavouriteDiscoveryScore": 5.3757,
+    "fanFavouriteDiscoveryPercentile": 0.4838
   }
 }

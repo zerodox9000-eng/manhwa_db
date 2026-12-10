@@ -3,7 +3,7 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "My Girlfriend Returned as a Dragon",
-  "mangabaka_title": "Dragon Yeochini Gwihwanhaetda",
+  "mangabaka_title": "My Girlfriend Returned as a Dragon",
   "native_title": "드래곤 여친이 귀환했다",
   "romanized_title": "Dragon Yeochini Gwihwanhaetda",
   "titles": [
@@ -49,7 +49,9 @@
     {
       "language": "en",
       "title": "My Girlfriend Returned as a Dragon",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -66,6 +68,20 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "th",
+      "title": "เมื่อแฟนผมกลายเป็นมังกร",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "zh-Hant",
+      "title": "龍族女友強勢歸來",
+      "traits": [],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "Sia, Minjun's girlfriend whom he thought had died after being caught in a Gate Break, has returned as a dragon after a year. But his joy is short-lived; the more physical intimacy he shares with Sia, the more his life is in danger. Is the only way to survive and continue their love to fully wield the dragon's power? Will Minjun be able to transcend the limits of his species and protect his passionate love with Sia?\n\n_Source: Naver, Translated_",
@@ -73,7 +89,7 @@
   "total_chapters": "16",
   "status": "releasing",
   "content_rating": "safe",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-09-29",
@@ -83,7 +99,7 @@
   },
   "first_seen_at": "2026-09-30T06:00:01.377Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-08T10:22:08.932Z",
+  "last_updated_at": "2026-12-09T10:22:38.554Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -95,13 +111,15 @@
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/605346",
-    "read_en": null,
-    "read_en_all": []
+    "read_en": "https://www.webtoons.com/en/-/-/list?title_no=11735",
+    "read_en_all": [
+      "https://www.webtoons.com/en/-/-/list?title_no=11735"
+    ]
   },
   "source": {
     "anilist": {
       "id": 217515,
-      "rating": 70,
+      "rating": 71,
       "url": "https://anilist.co/manga/217515"
     },
     "animeplanet": {
@@ -191,15 +209,15 @@
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 2676,
+    "popularity": 2797,
     "favourites": 33,
-    "meanScore": 70
+    "meanScore": 71
   },
   "analytics": {
-    "fanFavouriteRaw": 1.2332,
-    "fanRatioPercentile": 57.3241,
-    "popularityPercentile": 91.1688,
-    "fanFavouriteDiscoveryScore": 57.1722,
-    "fanFavouriteDiscoveryPercentile": 64.8391
+    "fanFavouriteRaw": 1.1798,
+    "fanRatioPercentile": 55.9319,
+    "popularityPercentile": 91.4753,
+    "fanFavouriteDiscoveryScore": 55.7874,
+    "fanFavouriteDiscoveryPercentile": 63.4072
   }
 }

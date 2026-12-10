@@ -4,21 +4,23 @@
   "type": "manhwa",
   "display_title": "Juyuso Nari",
   "mangabaka_title": "Juyuso Nari",
-  "native_title": "[동떡동락 단편선] 주유소 나리",
+  "native_title": "주유소 나리",
   "romanized_title": "[Dongtteokdongnak Danpyeonseon] Juyuso Nari",
   "titles": [
     {
       "language": "ko",
       "title": "주유소 나리",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[동떡동락 단편선] 주유소 나리",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -30,35 +32,44 @@
     },
     {
       "language": "ko-Latn",
-      "title": "Juyuso Nari",
+      "title": "[Dongtteokdongnang Danpyeonseon] Juyuso Nari",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Juyuso Nari",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Exhausted by his harsh, grueling daily life, Junyeong finds solace when he meets Choi Nari there.\n\n**Original Webtoon:**  \nBomtoon, Lezhin",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0MjE5LmpwZw",
+  "description": "*Note: The eighth and final story in Kidari Studio's Dongtteokdongnang Danpyeonseon (동떡동락 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzAvNi81L2UvYS81LzUvYmVmMC80NmQ5L2IyMzIvYTVkMGUxYTY4ZTEz",
   "total_chapters": null,
-  "status": "unknown",
-  "content_rating": "safe",
+  "status": "upcoming",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-23",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-28T00:42:28.025Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-08T21:51:42.165Z",
+  "last_updated_at": "2026-12-09T22:20:27.642Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Suri (수리)"
+    "Suri"
   ],
   "artists": [
-    "Suri (수리)"
+    "Suri"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612254",
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220804,
+      "rating": null,
+      "url": "https://anilist.co/manga/220804"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "1l94rue",
@@ -75,17 +90,32 @@
     }
   },
   "tag_ids": [
-    16
+    180,
+    16,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6814,
+    "popularityPercentile": 0.1976,
+    "fanFavouriteDiscoveryScore": 5.2644,
+    "fanFavouriteDiscoveryPercentile": 0.1976
   }
 }

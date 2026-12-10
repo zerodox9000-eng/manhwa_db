@@ -2,11 +2,20 @@
   "id": 602309,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Slave's Come True",
-  "mangabaka_title": "Slave's Come True",
-  "native_title": "[성로단] 노예's COME TRUE",
-  "romanized_title": "Noye's COME TRUE",
+  "display_title": "Slave's COME TRUE",
+  "mangabaka_title": "Noya's COME TRUE",
+  "native_title": "노예's COME TRUE",
+  "romanized_title": "Noya's COME TRUE",
   "titles": [
+    {
+      "language": "ko-Latn",
+      "title": "Noya's COME TRUE",
+      "traits": [
+        "native"
+      ],
+      "is_primary": false,
+      "note": null
+    },
     {
       "language": "ko-Latn",
       "title": "Noye's COME TRUE",
@@ -43,13 +52,13 @@
     },
     {
       "language": "en",
-      "title": "Slave's Come True",
+      "title": "Slave's COME TRUE",
       "traits": [],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "[Original Webtoon](https://www.mrblue.com/webtoon/wt_000079942)",
+  "description": "“Princess” Gong Ji-U, who was adored by everyone for her cute looks and sweet personality. However, she carried a bitter wound from her childhood: her feelings had been unilaterally rejected (!) by No Hae-Jun, who had once been her “slave” and “childhood friend.” Then, one day, she began having a mysterious dream with the message “Fulfill your desires,” and in her dreams, she realized she could manipulate things however she pleased...\n\nSo, does that mean I can torment No Hae-Jun however I want, too?!\n\n *“Come here and give me a hug♡”*\n\n(Source: MrBlue, translated)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84L2UvNC82L2UvOS9iL2YvM2FmNy80MjI5LzgzYjAvOTY4MmQ1MWI1Mzhm",
   "total_chapters": "5",
   "status": "completed",
@@ -57,21 +66,21 @@
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-08-31",
+    "end_date": "2026-08-31",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-09T05:10:57.373Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-07T03:04:40.989Z",
+  "last_updated_at": "2026-12-09T02:46:18.588Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "22P"
+    "22p"
   ],
   "artists": [
-    "22P"
+    "22p"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/602309",
@@ -79,7 +88,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220752,
+      "rating": null,
+      "url": "https://anilist.co/manga/220752"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "xjcqpvy",
@@ -89,22 +102,37 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
+    6,
     9,
     93,
     57,
     428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "unweighted",
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 70
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6814,
+    "popularityPercentile": 1.9421,
+    "fanFavouriteDiscoveryScore": 5.9384,
+    "fanFavouriteDiscoveryPercentile": 1.8194
   }
 }

@@ -2,21 +2,30 @@
   "id": 611866,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Pizangpazang Romance",
-  "mangabaka_title": "Pizangpazang Romance",
-  "native_title": "[동떡동락 단편선] 피장파장 로맨스",
+  "display_title": "Blood-Soaked Romance",
+  "mangabaka_title": "Pijangpajang Romance",
+  "native_title": "피장파장 로맨스",
   "romanized_title": "[Dongtteokdongnak Danpyeonseon] Pizangpazang Romance",
   "titles": [
     {
       "language": "ko",
       "title": "피장파장 로맨스",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[동떡동락 단편선] 피장파장 로맨스",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Blood-Soaked Romance",
       "traits": [],
       "is_primary": true,
       "note": null
@@ -30,28 +39,44 @@
     },
     {
       "language": "ko-Latn",
+      "title": "[Dongtteokdongnang Danpyeonseon] Pijangpajang Romance",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Pijangpajang Romance",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
       "title": "Pizangpazang Romance",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     }
   ],
-  "description": "For the two of them, positions during sex didn't really matter. The only thing they paid extra special attention to-more than anyone else-was that since they were both alphas, they couldn't have a child, until...\n\n**Original Webtoon:**  \nBomtoon, [Lezhin](https://www.lezhin.com/ko/comic/pizangpazang)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80LzEvNC82LzUvNy9mLzEvZmY4OC80NmQ1L2I4MmEvOTA1MmYxYjg0Mjk5",
+  "description": "*Note: The fifth story in Kidari Studio's Dongtteokdongnang Danpyeonseon (동떡동락 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi81LzQvYS9kLzkvZC9lL2EvMDA5Mi80ZTA1LzhjYjgvNmNjMTlmM2NkNDFh",
   "total_chapters": null,
-  "status": "unknown",
-  "content_rating": "safe",
+  "status": "upcoming",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-13",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-24T01:50:16.439Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-08T19:09:32.166Z",
+  "last_updated_at": "2026-12-10T00:31:50.997Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +91,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220800,
+      "rating": null,
+      "url": "https://anilist.co/manga/220800"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "m6lbzib",
@@ -75,17 +104,34 @@
     }
   },
   "tag_ids": [
-    16
+    180,
+    16,
+    365,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "365": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 4,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6814,
+    "popularityPercentile": 1.3833,
+    "fanFavouriteDiscoveryScore": 5.7155,
+    "fanFavouriteDiscoveryPercentile": 1.3015
   }
 }

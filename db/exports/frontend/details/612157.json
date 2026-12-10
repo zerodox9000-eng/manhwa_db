@@ -2,23 +2,25 @@
   "id": 612157,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Nakha",
-  "mangabaka_title": "Nakha",
-  "native_title": "[동떡동락 단편선] 낙하",
+  "display_title": "Naka",
+  "mangabaka_title": "Naka",
+  "native_title": "낙하",
   "romanized_title": "[Dongtteokdongnak Danpyeonseon] Nakha",
   "titles": [
     {
       "language": "ko",
       "title": "낙하",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[동떡동락 단편선] 낙하",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -30,28 +32,44 @@
     },
     {
       "language": "ko-Latn",
+      "title": "[Dongtteokdongnang Danpyeonseon] Naka",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Naka",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
       "title": "Nakha",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     }
   ],
-  "description": "The demon Erebus appears before Eros, who has lost all of his divine powers—and slowly begins to corrupt him...\n\n**Original Webtoon:**  \n[Lezhin](https://www.lezhin.com/ko/comic/nakha), Bomtoon",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNjc0LmpwZw",
+  "description": "*Note: The sixth story in Kidari Studio's Dongtteokdongnang Danpyeonseon (동떡동락 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xL2YvMy9kLzAvOS9hLzAvNzRjZi80NGE3Lzg1NTgvNDIxNmNjYzExMDYz",
   "total_chapters": null,
-  "status": "unknown",
-  "content_rating": "safe",
+  "status": "upcoming",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-16",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-27T00:42:29.884Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-08T19:04:18.461Z",
+  "last_updated_at": "2026-12-10T00:37:49.683Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +84,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220802,
+      "rating": null,
+      "url": "https://anilist.co/manga/220802"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "duykenv",
@@ -76,18 +98,35 @@
   },
   "tag_ids": [
     36,
+    180,
     16,
-    45
+    9,
+    45,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "36": "defining",
+    "45": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6814,
+    "popularityPercentile": 0.1976,
+    "fanFavouriteDiscoveryScore": 5.2644,
+    "fanFavouriteDiscoveryPercentile": 0.1976
   }
 }

@@ -3,22 +3,24 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Collusion Between a Prosecutor and a Police",
-  "mangabaka_title": "The Collusion Between a Prosecutor and a Police",
-  "native_title": "[제복 단편선] 검경유착",
-  "romanized_title": null,
+  "mangabaka_title": "Geomgyeongyuchak",
+  "native_title": "검경유착",
+  "romanized_title": "Geomgyeongyuchak",
   "titles": [
     {
       "language": "ko",
       "title": "검경유착",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[제복 단편선] 검경유착",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -31,6 +33,22 @@
     {
       "language": "en",
       "title": "Cops' Collusion",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Geomgyeongyuchak",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Jebong Danpyeonseon] Geomgyeongyuchak",
       "traits": [],
       "is_primary": false,
       "note": null
@@ -50,22 +68,22 @@
       "note": null
     }
   ],
-  "description": "Na, a highly capable prosecutor known for his cool and aloof demeanour, appears to have everything under control. But in reality, he's secretly in love with Detective Kim Daengdaeng from the Criminal Investigation Division... Fearing that his pent-up desires might eventually lead him to make a mistake, Na decides to arrange a spontaneous hookup. But the person who shows up is none other than Kim Daengdaeng, the very man he's secretly in love with...?\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/Prosecutor_Police), [Lezhin](https://www.lezhin.com/ko/comic/cops_collusion)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQ0Mjk1LmpwZw",
+  "description": "Prosecutor Na, a capable prosecutor with a cool and aloof demeanor. He actually has a secret crush on Detective Kim Dang-Dang from the Criminal Investigation Division... Fearing that his pent-up frustration will lead him to make a mistake if things continue this way, he arranges a spontaneous date. But the person who shows up is none other than Kim Dang-Dang, the object of his affection...? \n\n(Source: Lezhin, translated)\n\n*Note: Part of Jaedam Media's Jebong Danpyeonseon (제복 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzMvMi9mLzIvMC8wLzgvODg1ZS80Mzc1LzliM2IvYWRlZmQ1MDhhNWQw",
   "total_chapters": "8",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-03T00:42:19.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-08T17:52:54.843Z",
+  "last_updated_at": "2026-12-10T00:06:20.648Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -80,7 +98,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220795,
+      "rating": null,
+      "url": "https://anilist.co/manga/220795"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "shefvit",
@@ -90,18 +112,35 @@
   },
   "tag_ids": [
     46,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6814,
+    "popularityPercentile": 0.1976,
+    "fanFavouriteDiscoveryScore": 5.2644,
+    "fanFavouriteDiscoveryPercentile": 0.1976
   }
 }

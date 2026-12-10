@@ -2,23 +2,25 @@
   "id": 611901,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Naeui Micro-shinisiyeo",
-  "mangabaka_title": "Naeui Micro-shinisiyeo",
-  "native_title": "[동떡동락 단편선] 나의 마이크로신이시여",
+  "display_title": "Oh My Micro God",
+  "mangabaka_title": "Naui Micro-sinisiyeo",
+  "native_title": "나의 마이크로신이시여",
   "romanized_title": "[Dongtteokdongnak Danpyeonseon] Naeui Micro-shinisiyeo",
   "titles": [
     {
       "language": "ko",
       "title": "나의 마이크로신이시여",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[동떡동락 단편선] 나의 마이크로신이시여",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -30,35 +32,58 @@
     },
     {
       "language": "ko-Latn",
+      "title": "[Dongtteokdongnang Danpyeonseon] Naui Maikeurosinisiyeo",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
       "title": "Naeui Micro-shinisiyeo",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Naui Micro-sinisiyeo",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Oh My Micro God",
       "traits": [],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "This guy I met on a dating app and even had a one-night stand with... I think he's a devout member of a cult.\n\n**Original Webtoon:**  \nBomtoon, [Lezhin](https://www.lezhin.com/ko/comic/my_mi)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9jZG4ubWFuZ2F1cGRhdGVzLmNvbS9pbWFnZS9pNTQzNDM0LmpwZw",
-  "total_chapters": null,
-  "status": "unknown",
-  "content_rating": "safe",
+  "description": "*Note: The fourth story in Kidari Studio's Dongtteokdongnang Danpyeonseon (동떡동락 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83LzkvMi9lLzEvMC85LzEvZmIzMC80ODYwLzlhNzEvM2QzYjA4NmE5MDQx",
+  "total_chapters": "7",
+  "status": "completed",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-11-25T00:42:24.519Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-08T04:52:36.264Z",
+  "last_updated_at": "2026-12-10T00:26:49.645Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Bakdam"
+    "Sseu-Dam Park"
   ],
   "artists": [
-    "Bakdam"
+    "Sseu-Dam Park"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611901",
@@ -66,7 +91,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220797,
+      "rating": null,
+      "url": "https://anilist.co/manga/220797"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "axa6l82",
@@ -75,17 +104,34 @@
     }
   },
   "tag_ids": [
-    16
+    180,
+    16,
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6814,
+    "popularityPercentile": 0.1976,
+    "fanFavouriteDiscoveryScore": 5.2644,
+    "fanFavouriteDiscoveryPercentile": 0.1976
   }
 }
