@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "She Is the Daughter of the Villainess in a Melodramatic Novel",
-  "mangabaka_title": "She Is the Daughter of the Villainess in a Melodramatic Novel",
+  "mangabaka_title": "Makjangsoseol Song Angnyeoui Ttarimnida",
   "native_title": "막장소설 속 악녀의 딸입니다",
-  "romanized_title": null,
+  "romanized_title": "Makjangsoseol Song Angnyeoui Ttarimnida",
   "titles": [
     {
       "language": "ko",
       "title": "막장소설 속 악녀의 딸입니다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -22,6 +24,15 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "Makjangsoseol Song Angnyeoui Ttarimnida",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "en",
       "title": "She Is the Daughter of the Villainess in a Melodramatic Novel",
       "traits": [],
@@ -30,7 +41,7 @@
     },
     {
       "language": "en",
-      "title": "She Is the Daughter of the Villainess in a Ridiculous Novel",
+      "title": "She is the Daughter of the Villainess in a Ridiculous Novel",
       "traits": [],
       "is_primary": false,
       "note": null
@@ -65,29 +76,29 @@
     }
   ],
   "description": "Reincarnated into a ridiculously melodramatic novel filled with betrayal, deception, and absurd plot twists, a young woman finds herself in the role of a girl destined to become a notorious villainess. \n\nAlthough the duke raises her despite her questionable origins, she is fated to betray him and ultimately cause his death. Worse still, the truth behind her actions will only be revealed after she has already been executed by the vengeful duchess. Knowing that her fate is sealed by her villainous mother's curse, she decides to play the part of a minor villain and escape this twisted world before it's too late. \n\nBut in a story where nothing ever goes according to plan, will she really be able to change her fate and survive?\n\n[Original Webtoon](https://page.kakao.com/content/71315964)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83LzYvNy82LzQvNi9jL2IvZjkxNS80YmNhLzlhM2YvNWEwZWNiNGE0OGZm",
-  "total_chapters": "20",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82L2YvYi8yLzcvMC9kLzAvNTI2ZC80MTJmL2E2M2IvZDExYjk3NDNmOWI2",
+  "total_chapters": "22",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-11",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-12T00:42:26.669Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-08T18:18:42.745Z",
+  "last_updated_at": "2026-12-10T20:06:05.117Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Nokan",
-    "Soro (소로)"
+    "Nogan",
+    "Soro"
   ],
   "artists": [
-    "Daon Webtoon Studio"
+    "Daon Studio"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/610699",
@@ -95,7 +106,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220859,
+      "rating": null,
+      "url": "https://anilist.co/manga/220859"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "ftl1jen",
@@ -105,19 +120,35 @@
   },
   "tag_ids": [
     40,
+    7549,
     36,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6524,
+    "popularityPercentile": 0.1702,
+    "fanFavouriteDiscoveryScore": 5.2497,
+    "fanFavouriteDiscoveryPercentile": 0.1702
   }
 }

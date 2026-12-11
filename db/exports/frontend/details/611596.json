@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "A King Is Born on the Road",
-  "mangabaka_title": "A King Is Born on the Road",
+  "mangabaka_title": "Wangeun Gil Wieseo Taeeonanda",
   "native_title": "왕은 길 위에서 태어난다",
-  "romanized_title": null,
+  "romanized_title": "Wangeun Gil Wieseo Taeeonanda",
   "titles": [
     {
       "language": "ko",
       "title": "왕은 길 위에서 태어난다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -27,29 +29,37 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Wangeun Gil Wieseo Taeeonanda",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "Iris Repos. She was the queen of a fallen kingdom. While even the king had fled, she remained alone on the throne, refusing to abandon her place. It was then that Heier, her husband's younger brother and her first love, came to find her.  \n\n\"Your Majesty, can you find the North Gate as well?\"  \n\nBorn with a map of the entire world etched into her mind, Iris Repos was said to be capable of finding her way even in the middle of a desert. Iris nodded. And the moment she passed through the North Gate after enduring a relentless snowstorm, she realized something extraordinary. She had traveled six years back in time.  \n\n\"If something changes after we cross the North Gate, then please don't fall in love with me.\"  \n\nShe also realized that she had been given the chance to save the man who had died for her sake. A second chance granted by a miracle. Will Iris be able to save the man she loves and walk the path of a sovereign?\n\n[Original Webtoon](https://page.kakao.com/content/71303946/)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85L2QvYS82L2QvMC82LzMvNzI2Yy80OWEwLzljNGIvZTNjZTUxYmFiMWZk",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mL2MvOS9jLzQvNy80L2IvMGU4MC80YTFlLzkzMjMvNjBkNTgzMDU3NjY4",
   "total_chapters": "20",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-20",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-21T00:42:23.621Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-09T18:59:00.704Z",
+  "last_updated_at": "2026-12-10T20:16:05.814Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Lee Bora",
-    "Magamok"
+    "Bo-Ra Lee"
   ],
   "artists": [
     "Ant Studio"
@@ -60,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220860,
+      "rating": null,
+      "url": "https://anilist.co/manga/220860"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "x33ozpb",
@@ -70,18 +84,33 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6524,
+    "popularityPercentile": 0.1702,
+    "fanFavouriteDiscoveryScore": 5.2497,
+    "fanFavouriteDiscoveryPercentile": 0.1702
   }
 }

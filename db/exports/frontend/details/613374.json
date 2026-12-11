@@ -2,10 +2,10 @@
   "id": 613374,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Gwansangboneun Byeonhosa Hantaeju",
-  "mangabaka_title": "Gwansangboneun Byeonhosa Hantaeju",
+  "display_title": "Han Tae-joo: The Face-Reading Lawyer",
+  "mangabaka_title": "Gwansangboneun Byeonhosa Han Tae-Ju",
   "native_title": "관상보는 변호사 한태주",
-  "romanized_title": "Gwansangboneun Byeonhosa Hantaeju",
+  "romanized_title": "Gwansangboneun Byeonhosa Han Tae-Ju",
   "titles": [
     {
       "language": "ko",
@@ -18,15 +18,29 @@
     },
     {
       "language": "ko-Latn",
-      "title": "Gwansangboneun Byeonhosa Hantaeju",
+      "title": "Gwansangboneun Byeonhosa Han Tae-Ju",
       "traits": [
         "native"
       ],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "en",
+      "title": "Han Tae-joo: The Face-Reading Lawyer",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "The Lawyer Who Sees Through Faces",
+      "traits": [],
+      "is_primary": false,
+      "note": null
     }
   ],
-  "description": null,
+  "description": "Han Tae-Ju, a late-blooming lawyer, was barely scraping by with a part-time job at a convenience store, having no clients. The day after he paid 1 million won as a consultation fee to a suspicious old man at a fortune-telling shop he’d walked into while drunk, he found himself able to read people’s facial features. The first face he read belonged to a housewife from Cheongdam-dong who was destined to die that very day. The moment he threw himself in front of her to save her, his life was turned upside down. Now there’s only one thing left to do: bring down the lawyer from the top law firm who ruined his life!\n\n(Source: Naver, translated)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80LzkvYS83LzIvZC9mLzUvNDc4MC80NzVlL2IxYmYvMmVjNTQ3NjA3MmUy",
   "total_chapters": null,
   "status": "releasing",
@@ -41,13 +55,17 @@
   },
   "first_seen_at": "2026-12-10T00:42:51.652Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-09T20:10:50.480Z",
+  "last_updated_at": "2026-12-10T20:11:07.574Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Hae-Nal Lee"
+    "Hae-Nal Lee",
+    "Jin-Won Choi",
+    "Su-Seon"
   ],
-  "artists": [],
+  "artists": [
+    "Yamchyu"
+  ],
   "links": {
     "mangabaka": "https://mangabaka.org/613374",
     "read_en": null,
@@ -63,24 +81,32 @@
     "mangaupdates": null
   },
   "tag_ids": [
+    7550,
     36,
-    31
+    31,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
   "tag_weights": {
     "31": "defining",
-    "36": "defining"
+    "36": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted",
+    "7550": "incidental"
   },
   "stats": {
-    "popularity": null,
+    "popularity": 6,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.6814,
-    "popularityPercentile": 0.1976,
-    "fanFavouriteDiscoveryScore": 5.2644,
-    "fanFavouriteDiscoveryPercentile": 0.1976
+    "fanRatioPercentile": 32.6524,
+    "popularityPercentile": 2.6966,
+    "fanFavouriteDiscoveryScore": 6.2446,
+    "fanFavouriteDiscoveryPercentile": 2.4991
   }
 }

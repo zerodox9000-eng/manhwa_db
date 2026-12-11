@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Silent Night, Wicked Night",
-  "mangabaka_title": "Goyohan Bam, Sa-akhan Bam",
+  "mangabaka_title": "Goyohan Bam, Saakan Bam",
   "native_title": "고요한 밤, 사악한 밤",
-  "romanized_title": "Goyohan Bam, Sa-akhan Bam",
+  "romanized_title": "Goyohan Bam, Saakan Bam",
   "titles": [
     {
       "language": "ko",
       "title": "고요한 밤, 사악한 밤",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Goyohan Bam, Saakan Bam",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -18,7 +29,7 @@
       "language": "ko-Latn",
       "title": "Goyohan Bam, Sa-akhan Bam",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -37,29 +48,29 @@
     }
   ],
   "description": "Jeongwon-ri, Eojeong-eup, Muheung-gun, South Korea. Far removed from the city, Min Seo-bok-the son of the countryside village's sole general store and its mail carrier-is also the youngest and only young adult living there. In a village without even a proper shop, Seo-bok runs a mobile store for the elderly in between his mail deliveries and pitches in with the nearby mountain rescue team on holidays. Seemingly living solely for others, Seo-bok is now setting off on his very first trip abroad.\n\nHis destination: Santa Village.\n\nSince writing his first letter in the third grade, Seo-bok has never once doubted Santa Claus or the magic of Christmas. And now, right on the verge of turning thirty, an invitation from Santa Village has finally arrived for him.\n\nWaiting for him in Santa Village is Wolf Claus-Santa Claus's second son, trapped inside the village for 400 years by a curse. Cursed long ago after confronting the demon Krampus, Wolf Claus is unable to leave the village. Having faithfully granted Seo-bok's wishes for the past 18 years, Seo-bok has finally become an \"Honorary Child\" candidate-making him the only way for Wolf to break free from his curse.\n\nSeo-bok, who has kept his purity for 28 years with a heart devoted only to helping others, and Wolf Claus, who wants to corrupt him to escape the 400-year curse binding him. Will Seo-bok receive his 29th Christmas gift and become an \"Honorary Child\"? *(Source: RIDI, translated)*\n\n[Official PV](https://www.youtube.com/watch?v=v663MAwI5vY)\n\n---\n\n**Original Novel:**  \nVolumes: [RIDI](https://ridibooks.com/books/4450000318), [MrBlue](https://www.mrblue.com/novel/E000126675)  \nChapters: [Bomtoon](https://www.bomtoon.com/detail/wickednight)\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/5163002093)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mL2IvOC9iL2QvOS82LzMvYzA3Yi80ODFmL2IzOTQvNmFiOTVjYmE2MmY1",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzEvYy8xL2MvNC83L2EvOTkxMi80YzA2L2FjMzgvZjA4NzI0NTI4Mzg5",
   "total_chapters": "14",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-30",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-25T00:42:24.519Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-09T19:01:28.134Z",
+  "last_updated_at": "2026-12-10T19:01:31.464Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Jang Mokdan",
-    "JOO (II)"
+    "Mok-Dan Jang",
+    "Samjuil"
   ],
   "artists": [
-    "Miso (VI)"
+    "MISO"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611939",
@@ -67,7 +78,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220831,
+      "rating": null,
+      "url": "https://anilist.co/manga/220831"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "yfz8w90",
@@ -77,18 +92,35 @@
   },
   "tag_ids": [
     36,
+    180,
     16,
-    6
+    6,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "16": "defining",
+    "36": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
-    "favourites": null,
+    "popularity": 4,
+    "favourites": 1,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 25,
+    "fanRatioPercentile": 99.9319,
+    "popularityPercentile": 1.3687,
+    "fanFavouriteDiscoveryScore": 17.4591,
+    "fanFavouriteDiscoveryPercentile": 19.0398
   }
 }
