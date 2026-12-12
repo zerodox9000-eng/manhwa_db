@@ -2,10 +2,10 @@
   "id": 613425,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Jonggeongyodoso",
-  "mangabaka_title": "Jonggeongyodoso",
+  "display_title": "Jong-Geon Gyodoso",
+  "mangabaka_title": "Jong-Geon Gyodoso",
   "native_title": "종건교도소",
-  "romanized_title": "Jonggeongyodoso",
+  "romanized_title": "Jong-Geon Gyodoso",
   "titles": [
     {
       "language": "ko",
@@ -18,10 +18,24 @@
     },
     {
       "language": "ko-Latn",
-      "title": "Jonggeongyodoso",
+      "title": "Jong-Geon Gyodoso",
       "traits": [
         "native"
       ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jonggun Prison",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ja",
+      "title": "白鬼刑務所",
+      "traits": [],
       "is_primary": true,
       "note": null
     }
@@ -41,7 +55,7 @@
   },
   "first_seen_at": "2026-12-11T00:43:41.633Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-10T17:11:49.684Z",
+  "last_updated_at": "2026-12-11T17:12:31.754Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [],
@@ -63,6 +77,7 @@
     "mangaupdates": null
   },
   "tag_ids": [
+    392,
     7550,
     39,
     31,
@@ -76,19 +91,20 @@
     "39": "defining",
     "57": "unweighted",
     "93": "unweighted",
+    "392": "incidental",
     "428": "unweighted",
-    "7550": "incidental"
+    "7550": "defining"
   },
   "stats": {
-    "popularity": null,
-    "favourites": 2,
+    "popularity": 127,
+    "favourites": 3,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.6524,
-    "popularityPercentile": 0.1702,
-    "fanFavouriteDiscoveryScore": 5.2497,
-    "fanFavouriteDiscoveryPercentile": 0.1702
+    "fanFavouriteRaw": 2.3622,
+    "fanRatioPercentile": 84.3763,
+    "popularityPercentile": 41.2393,
+    "fanFavouriteDiscoveryScore": 72.0953,
+    "fanFavouriteDiscoveryPercentile": 79.7511
   }
 }

@@ -2,7 +2,7 @@
   "id": 613420,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda",
+  "display_title": "The Three Genius Siblings Founded the Wudang Sect While Playing Around",
   "mangabaka_title": "Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda",
   "native_title": "천재 삼남매는 놀면서 무당파를 세웠다",
   "romanized_title": "Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda",
@@ -24,9 +24,23 @@
       ],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "en",
+      "title": "The Three Genius Siblings Founded the Wudang Sect While Playing Around",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "The Three Genius Siblings of Wudang",
+      "traits": [],
+      "is_primary": false,
+      "note": null
     }
   ],
-  "description": null,
+  "description": "Jang Jeon-il was born under an ominous star, destined to bring catastrophe upon the world. Relying on instinct alone, he slaughters demonic martial artists to protect his younger twin siblings—until Hyun Gong, a peerless martial master, takes them in and brings them to Mount Wudang. There, Jeon-il hones his martial arts with only one goal in mind: protecting his siblings. Determined to defy a disastrous fate, the three siblings will unite the fractured forces of Mount Wudang and shake the world. Their epic martial arts saga begins!\n\n(Source: Naver, translated)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2YvMy81LzQvZC9kLzUvNmY5YS80MThlL2E3NzkvNzJiNGRiYzY0Y2Jj",
   "total_chapters": null,
   "status": "releasing",
@@ -41,7 +55,7 @@
   },
   "first_seen_at": "2026-12-11T00:43:41.633Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-10T14:16:19.841Z",
+  "last_updated_at": "2026-12-11T18:38:06.493Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,23 +73,33 @@
   "source": {
     "anilist": {
       "id": 220852,
-      "rating": null,
+      "rating": 67,
       "url": "https://anilist.co/manga/220852"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "zhz420x",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/zhz420x"
+    }
   },
   "tag_ids": [
+    38,
     7550,
     36,
     39,
+    37,
+    29,
     93,
     57,
     428
   ],
   "spoiler_tag_ids": [],
   "tag_weights": {
+    "29": "defining",
     "36": "defining",
+    "37": "defining",
+    "38": "defining",
     "39": "defining",
     "57": "unweighted",
     "93": "unweighted",
@@ -83,15 +107,15 @@
     "7550": "incidental"
   },
   "stats": {
-    "popularity": null,
-    "favourites": null,
-    "meanScore": null
+    "popularity": 65,
+    "favourites": 1,
+    "meanScore": 67
   },
   "analytics": {
-    "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.6524,
-    "popularityPercentile": 0.1702,
-    "fanFavouriteDiscoveryScore": 5.2497,
-    "fanFavouriteDiscoveryPercentile": 0.1702
+    "fanFavouriteRaw": 1.5385,
+    "fanRatioPercentile": 67.3446,
+    "popularityPercentile": 29.3566,
+    "fanFavouriteDiscoveryScore": 46.1727,
+    "fanFavouriteDiscoveryPercentile": 53.1832
   }
 }

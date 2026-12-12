@@ -5,19 +5,23 @@
   "display_title": "Azure Night Guest House",
   "mangabaka_title": "Azure Night Guest House",
   "native_title": "푸른 밤 게스트 하우스",
-  "romanized_title": null,
+  "romanized_title": "Pureun Bam Guest House",
   "titles": [
     {
       "language": "ko",
       "title": "푸른 밤 게스트 하우스",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "en",
       "title": "Azure Night Guest House",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -41,31 +45,40 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Pureun Bam Guest House",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": "Shy, diffident Yeonju has always been more comfortable with being the photographer rather than the subject, but things change when she lands square in the sights of Juyeon, a handsome, charming guitarist who's more than he seems. Different as the two may be, what happens next may just lead to them seeing each other bare - in more ways than one.\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=855130), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14732340)  \n\n**Official Translations:**  \n[French](https://www.webtoons.com/fr/romance/azure-night-guest-house/list?title_no=11851), [English](https://www.webtoons.com/en/romance/azure-night-guest-house/list?title_no=11732), [Spanish](https://www.webtoons.com/es/romance/azure-night-guest-house/list?title_no=11790)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzIvOS8yL2YvNi9iLzYvMzgxZS80YjQ2LzllY2IvM2ZiM2RiZGZiN2Jm",
+  "description": "Shy, diffident Yeon-Ju has always been more comfortable with being the photographer rather than the subject, but things change when she lands square in the sights of Ju-Yeon, a handsome, charming guitarist who’s more than he seems. Different as the two may be, what happens next may just lead to them seeing each other bare – in more ways than one.\n\n(Source: WEBTOON, edited)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9hLzgvNC9iLzYvYy83L2EvMWMxZS80ODM5LzkxNTUvZDRkMGQxZWQwOWRi",
   "total_chapters": "22",
   "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-09-18",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-10T16:52:02.019Z",
+  "last_updated_at": "2026-12-11T18:36:30.745Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "JIN Seo-An"
+    "Seo-An Jin"
   ],
   "artists": [
-    "JIN Seo-An"
+    "Seo-An Jin"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604408",
@@ -73,7 +86,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220890,
+      "rating": null,
+      "url": "https://anilist.co/manga/220890"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "8dr9j1h",
@@ -83,20 +100,37 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "41": "unweighted",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.669,
+    "popularityPercentile": 0.1768,
+    "fanFavouriteDiscoveryScore": 5.2548,
+    "fanFavouriteDiscoveryPercentile": 0.1768
   }
 }

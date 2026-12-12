@@ -2,77 +2,68 @@
   "id": 44067,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Bowblade Spirit (old version)",
-  "mangabaka_title": "Bowblade Spirit (HWANG Sung)",
-  "native_title": "弓鬼劍神 (황성)",
-  "romanized_title": "Bowblade Spirit (HWANG Sung)",
+  "display_title": "Bowblade Spirit",
+  "mangabaka_title": "Gunggwigeomsin",
+  "native_title": "궁귀검신",
+  "romanized_title": "Gunggwi Geomsin",
   "titles": [
     {
       "language": "ko",
-      "title": "궁귀검신 (황성)",
-      "traits": [],
-      "is_primary": true,
-      "note": null
-    },
-    {
-      "language": "ko",
-      "title": "궁귀검신 1부 (황성)",
-      "traits": [],
-      "is_primary": false,
-      "note": null
-    },
-    {
-      "language": "ko",
-      "title": "궁귀검신 2부 (황성)",
-      "traits": [],
-      "is_primary": false,
-      "note": null
-    },
-    {
-      "language": "ko-Latn",
-      "title": "Bowblade Spirit (HWANG Sung)",
-      "traits": [],
+      "title": "궁귀검신",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "en",
-      "title": "Bowblade Spirit (old version)",
+      "title": "Bowblade Spirit",
       "traits": [],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "ko",
-      "title": "弓鬼劍神 (황성)",
+      "language": "ko-Latn",
+      "title": "Gunggwi Geomsin",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "zh-Hant",
+      "title": "弓鬼劍神",
       "traits": [],
-      "is_primary": false,
+      "is_primary": true,
       "note": null
     }
   ],
   "description": "Older version of another manhwa Bowblade Spirit\n\n**Original Web Manhwa:**  \n[KakaoPage](https://page.kakao.com/content/49305643), [MrBlue](https://www.mrblue.com/comic/gunggwigs), Mootoon ([S1](https://www.mootoon.co.kr/comic/moo_list.mg?tcode=g9yu), [S2](https://www.mootoon.co.kr/comic/moo_list.mg?tcode=k92z)), [Naver Series](https://series.naver.com/comic/detail.series?productNo=2183174)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lLzUvNy8yL2QvZS83LzAvNjdmZi80ZDI1LzlhYjkvMWE4NDljYzJmNDM1",
-  "total_chapters": "19",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzkvYS9kL2UvNi8xL2UvNWE5Yy80MzBhL2JlZmEvMmRhZDc0NDYzMGZj",
+  "total_chapters": "88",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2016,
   "published": {
-    "start_date": "2016-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2016-03-08",
+    "end_date": "2016-03-22",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:38:39.045Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-01T02:31:14.811Z",
+  "last_updated_at": "2026-12-11T18:36:36.962Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "CHO Don-Hyung"
+    "Don-Hyeong Jo",
+    "Seong Hwang"
   ],
   "artists": [
-    "Hwang Sung"
+    "Seong Hwang"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/44067",
@@ -80,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 151623,
+      "rating": 55,
+      "url": "https://anilist.co/manga/151623"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "rrbaeuq",
@@ -89,21 +84,31 @@
     }
   },
   "tag_ids": [
+    7550,
     36,
     39,
     37,
     29
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "29": "defining",
+    "36": "defining",
+    "37": "defining",
+    "39": "defining",
+    "7550": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 45,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 55
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.669,
+    "popularityPercentile": 23.4118,
+    "fanFavouriteDiscoveryScore": 18.6411,
+    "fanFavouriteDiscoveryPercentile": 20.4054
   },
   "context": {
     "primaryProfile": "modern-korea",

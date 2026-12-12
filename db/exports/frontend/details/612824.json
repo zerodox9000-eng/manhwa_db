@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Villain Went Crazy About Me",
-  "mangabaka_title": "The Villain Went Crazy About Me",
+  "mangabaka_title": "Angnyeogi Naege Michyeobeoryeotda",
   "native_title": "악역이 내게 미쳐버렸다",
-  "romanized_title": null,
+  "romanized_title": "Angnyeogi Naege Michyeobeoryeotda",
   "titles": [
     {
       "language": "ko",
       "title": "악역이 내게 미쳐버렸다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Angnyeogi Naege Michyeobeoryeotda",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -23,25 +34,26 @@
     }
   ],
   "description": "\"Please save me, Villain!\"\n\nI was transmigrated into my favorite R-rated web novel, 'The Saintess, Run Away!,' which was the only dopamine in my busy real life. Of all things, I became an extra whose death is revealed by a single line of dialogue.\n\n\"My friend died!\"\n\n...That friend is me. I ran far, far away from the original setting to escape my fate of death. Just when I thought I could finally live, the mastermind happened to be right there!\n\n\"You can't go anywhere. I've decided to have you.\"  \n\"I'll just hold your hand tonight.\"  \n\"I'll seduce you, so try to hold on.\"\n\nPlease save me. I think you've mistaken me for someone else, Villain!\n\n**Original Novel:**  \nChapters: [Naver Novel](https://novel.naver.com/webnovel/list?novelId=1145138), [Naver Series](https://series.naver.com/novel/detail.series?productNo=10070890)  \nVolumes: [Naver Series](https://series.naver.com/novel/detail.series?productNo=12547946)\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=858017), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15010779)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83L2QvMS82L2IvNC82L2EvNzJmOC80YWE1L2FhMjcvNDNmMWEyZTE5ZDZh",
-  "total_chapters": null,
-  "status": "unknown",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iLzkvOC9lLzQvNS9jLzcvNjBlYy80YzM5L2JiNzYvNGQxNjAwYTg3YjI4",
+  "total_chapters": "20",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-26",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-04T00:42:39.745Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-10T16:27:54.670Z",
+  "last_updated_at": "2026-12-12T00:15:03.477Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Kim Rache"
+    "Rache Kim",
+    "Rache Kim"
   ],
   "artists": [
     "Hia"
@@ -52,7 +64,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220624,
+      "rating": 70,
+      "url": "https://anilist.co/manga/220624"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "l047bcy",
@@ -63,23 +79,42 @@
   "tag_ids": [
     40,
     1600,
+    7549,
     36,
     94,
     3667,
     639,
     893,
     9,
-    57
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "94": "core",
+    "428": "unweighted",
+    "639": "core",
+    "893": "core",
+    "1600": "core",
+    "3667": "core",
+    "7549": "unweighted"
+  },
   "stats": {
-    "popularity": null,
-    "favourites": null,
-    "meanScore": null
+    "popularity": 47,
+    "favourites": 1,
+    "meanScore": 70
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 2.1277,
+    "fanRatioPercentile": 80.6421,
+    "popularityPercentile": 23.9423,
+    "fanFavouriteDiscoveryScore": 46.8854,
+    "fanFavouriteDiscoveryPercentile": 54.5368
   }
 }

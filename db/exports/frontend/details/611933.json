@@ -2,15 +2,17 @@
   "id": 611933,
   "state": "active",
   "type": "manhwa",
-  "display_title": "A Soul Adrift in Dreams",
+  "display_title": "A Wandering Soul in a Dream",
   "mangabaka_title": "Mongjungyuhon",
-  "native_title": "夢中幽魂",
+  "native_title": "몽중유혼",
   "romanized_title": "Mongjungyuhon",
   "titles": [
     {
       "language": "ko",
       "title": "몽중유혼",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -18,20 +20,29 @@
       "language": "en",
       "title": "A Soul Adrift in Dreams",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "A Soul Wandering in Dreams",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
       "language": "en",
       "title": "A Wandering Soul in a Dream",
       "traits": [],
-      "is_primary": false,
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko-Latn",
       "title": "Mongjungyuhon",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -43,6 +54,13 @@
       "note": null
     },
     {
+      "language": "ko",
+      "title": "몽중유혼(夢中幽魂)",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
       "language": "zh",
       "title": "梦中幽魂",
       "traits": [],
@@ -51,21 +69,21 @@
     }
   ],
   "description": "One day, devastating news reaches Cheng. On a morning that began just as peacefully as any other, Jian meets his death.\n\n*\"Jian is dead. Pull yourself together and come to the location I sent you.\"*\n\nNeeding someone to blame for Jian's death, Cheng ends up pinning the responsibility on himself.\n\n*\"You barely ever go out, and the moment you do, this happens? See you later, hyung.\"*\n\nThinking he was following Jian... when Cheng opens his eyes, he is neither in heaven nor in hell, but in a prison!?\n\nEven amidst his confusion over having returned 10 years into the past from the moment of his death, a sudden possibility crosses his mind.\n\n*\"Could there be a way to save hyung in the past...?\"*\n\nDetermined never to lose Jian again, will Cheng be able to change his fate this time around? *(Source: RIDI, translated)*\n\n[Character Profile](https://misc.ridibooks.com/desc.intro/2404040202)\n\n---\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/2404040202)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzIvYi8wLzAvZC81L2YvNDQzNC80YjQzLzk2MjIvYzhhMGEyMjNiMTE3",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84L2MvMi85LzEvYS9mLzIvNWQ2OS80ZjYzLzk2MDgvMzkxYzlmOWE0Njkw",
   "total_chapters": "1",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-09",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-25T00:42:24.519Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-10T19:01:21.310Z",
+  "last_updated_at": "2026-12-11T19:04:03.436Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -80,7 +98,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220871,
+      "rating": null,
+      "url": "https://anilist.co/manga/220871"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "51bxw39",
@@ -90,18 +112,29 @@
   },
   "tag_ids": [
     36,
+    180,
     16,
-    31
+    31,
+    9
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "36": "defining",
+    "180": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 4,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.669,
+    "popularityPercentile": 1.3672,
+    "fanFavouriteDiscoveryScore": 5.707,
+    "fanFavouriteDiscoveryPercentile": 1.2855
   }
 }
