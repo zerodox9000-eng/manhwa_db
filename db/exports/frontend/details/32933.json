@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Way Back to You",
-  "mangabaka_title": "The Way Back to You",
+  "mangabaka_title": "Neoege Doraganeun Gil",
   "native_title": "너에게 돌아가는 길",
-  "romanized_title": null,
+  "romanized_title": "Neoege Doraganeun Gil",
   "titles": [
     {
       "language": "ko",
       "title": "너에게 돌아가는 길",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -19,6 +21,15 @@
       "title": "Back To You (IL)",
       "traits": [],
       "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Neoege Doraganeun Gil",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -36,22 +47,22 @@
       "note": null
     }
   ],
-  "description": "Senior year; a new semester. Bom and Eunseong - who have been feuding since childhood - are reunited for the first time since elementary school. They still growl at each other when their eyes meet, but somehow they've become closer...\n\n**Original Webtoon:**  \n[Bomtoon](https://bomtoon.com/comic/ep_list/onmywaytoU), [Lezhin](https://www.lezhin.com/ko/comic/back_to_you), [MrBlue](https://www.mrblue.com/webtoon/wt_000056067), [Naver Series](https://series.naver.com/comic/detail.series?productNo=9495358)",
+  "description": "Senior year, a new semester. Bom and Eunseong—who have been feuding since childhood—reunite for the first time since elementary school. They still growl at each other the moment their eyes meet, yet somehow the distance between them begins to close... (Source: Bomtoon, translated)\n\n*Note: Includes two extra chapters.*",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lL2EvOC9iLzcvOS83LzgvMzkzNi80MzNlLzg3ZGEvNGUzNjk1YzJkNjkz",
-  "total_chapters": "22",
+  "total_chapters": "23",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2017,
   "published": {
-    "start_date": "2017-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2017-10-27",
+    "end_date": "2018-03-09",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:39:19.584Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-11-09T19:33:30.843Z",
+  "last_updated_at": "2026-12-12T15:15:59.208Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220930,
+      "rating": null,
+      "url": "https://anilist.co/manga/220930"
+    },
     "animeplanet": {
       "id": "the-way-back-to-you",
       "rating": null,
@@ -89,15 +104,27 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "42": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "107": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6148,
+    "popularityPercentile": 0.4216,
+    "fanFavouriteDiscoveryScore": 5.3364,
+    "fanFavouriteDiscoveryPercentile": 0.408
   },
   "context": {
     "primaryProfile": "modern-korea",

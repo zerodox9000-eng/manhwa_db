@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Winning With Drawings",
-  "mangabaka_title": "Winning With Drawings",
+  "mangabaka_title": "Geurimeuro Seungbu",
   "native_title": "그림으로 승부",
-  "romanized_title": null,
+  "romanized_title": "Geurimeuro Seungbu",
   "titles": [
     {
       "language": "ko",
       "title": "그림으로 승부",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Geurimeuro Seungbu",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -29,22 +40,22 @@
       "note": null
     }
   ],
-  "description": "A world invaded by another dimension, and a world where heroes fight back. Kim, a weakling who is only good at drawing, summons 'Martin,' the imaginary hero he has drawn since childhood, into reality. A coming-of-age fantasy action story about a boy who protects the world with creativity and artistic passion, rather than brute force.\n\n**Original Webtoon:**   \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=853095), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14507557)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85L2YvZi81L2UvNS9iLzEvODZjMi80ZDU1LzhjMTgvNmY2MzUzNGZmOTcy",
+  "description": "In a world invaded by beings from another dimension, humanity fights back with the help of heroes.\n\nKim is a seemingly powerless boy whose only remarkable talent is drawing. However, he possesses an extraordinary ability: he can bring his imaginary creations to life. By summoning \"Martin\", the hero he has been drawing since childhood, Kim discovers a way to fight against overwhelming threats.\n\nRather than relying on physical strength, he must use his creativity, imagination, and passion for art to protect the world. Follow Kim's journey as he grows stronger and proves that even a seemingly ordinary talent can become an extraordinary power.",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83L2EvZi9kLzIvYS8yL2YvYzdkOS80NzQxLzk0ZjAvNDk2YmVmNTUwMWE3",
   "total_chapters": "15",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-09-09",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-09-10T05:14:05.367Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-11T22:16:11.048Z",
+  "last_updated_at": "2026-12-12T02:45:03.058Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220931,
+      "rating": null,
+      "url": "https://anilist.co/manga/220931"
+    },
     "animeplanet": {
       "id": "winning-with-drawings",
       "rating": null,
@@ -81,14 +96,25 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "36": "defining",
+    "38": "defining",
+    "39": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
-    "favourites": null,
-    "meanScore": null
+    "popularity": 3,
+    "favourites": 1,
+    "meanScore": 100
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 33.3333,
+    "fanRatioPercentile": 99.9524,
+    "popularityPercentile": 0.782,
+    "fanFavouriteDiscoveryScore": 16.7693,
+    "fanFavouriteDiscoveryPercentile": 18.1979
   }
 }

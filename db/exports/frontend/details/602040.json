@@ -3,7 +3,7 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Unlimited Bacteriomancer",
-  "mangabaka_title": "Mujehanui Segyunsulsa",
+  "mangabaka_title": "The Unlimited Bacteriomancer",
   "native_title": "무제한의 세균술사",
   "romanized_title": "Mujehanui Segyunsulsa",
   "titles": [
@@ -49,7 +49,9 @@
     {
       "language": "en",
       "title": "The Unlimited Bacteriomancer",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -89,12 +91,12 @@
       "note": null
     }
   ],
-  "description": "In a world where awakening makes anyone a hero, one \"trash-tier\" necromancer commands a microscopic undead army that will bring the world to its knees.\n\n(Source: Naver, translated)",
+  "description": "Segyun Kim is an ordinary cleaner who awakened as a useless Necromancer unable to even resurrect an insect. Discouraged, he gives up on his dream of becoming a hunter. A month later, during a late-night job, he accidentally breaks a petri dish of oxygen-sensitive germs and discovers something: he’s able to resurrect microorganisms. With this newfound ability, Segyun retakes the Hunter Evaluation Test. He passes with flying colors, and offers from top guilds soon come flooding in. Could this be his chance to achieve his dream?\n\n(Source: WEBTOON)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mLzYvZi9mLzEvMC85LzkvM2ZkNC80OTgxL2FiMDMvODg5MDczMGQ0YzYx",
-  "total_chapters": "22",
+  "total_chapters": "24",
   "status": "releasing",
   "content_rating": "safe",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-08-25",
@@ -104,7 +106,7 @@
   },
   "first_seen_at": "2026-09-05T02:49:36.776Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-11T23:01:34.701Z",
+  "last_updated_at": "2026-12-12T23:02:31.903Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -116,8 +118,10 @@
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/602040",
-    "read_en": null,
-    "read_en_all": []
+    "read_en": "https://www.webtoons.com/en/-/-/list?title_no=11833",
+    "read_en_all": [
+      "https://www.webtoons.com/en/-/-/list?title_no=11833"
+    ]
   },
   "source": {
     "anilist": {
@@ -162,15 +166,15 @@
     "7550": "incidental"
   },
   "stats": {
-    "popularity": 297,
+    "popularity": 302,
     "favourites": 1,
     "meanScore": 69
   },
   "analytics": {
-    "fanFavouriteRaw": 0.3367,
-    "fanRatioPercentile": 33.7233,
-    "popularityPercentile": 57.2235,
-    "fanFavouriteDiscoveryScore": 32.2723,
-    "fanFavouriteDiscoveryPercentile": 34.3015
+    "fanFavouriteRaw": 0.3311,
+    "fanRatioPercentile": 33.6212,
+    "popularityPercentile": 57.5043,
+    "fanFavouriteDiscoveryScore": 32.2067,
+    "fanFavouriteDiscoveryPercentile": 34.2129
   }
 }

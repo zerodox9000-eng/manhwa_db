@@ -158,7 +158,7 @@
   },
   "first_seen_at": "2026-06-10T15:43:31.408Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-11T18:36:35.175Z",
+  "last_updated_at": "2026-12-12T16:33:34.327Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -207,6 +207,7 @@
     1822,
     172,
     3325,
+    509,
     696,
     36,
     642,
@@ -225,7 +226,9 @@
     7332,
     121
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    509
+  ],
   "tag_weights": {
     "36": "defining",
     "37": "defining",
@@ -248,6 +251,7 @@
     "399": "core",
     "428": "unweighted",
     "500": "core",
+    "509": "incidental",
     "642": "unweighted",
     "696": "core",
     "697": "core",
@@ -260,16 +264,16 @@
     "7550": "core"
   },
   "stats": {
-    "popularity": 27987,
+    "popularity": 28015,
     "favourites": 712,
     "meanScore": 74
   },
   "analytics": {
-    "fanFavouriteRaw": 2.544,
-    "fanRatioPercentile": 86.6685,
-    "popularityPercentile": 99.6327,
-    "fanFavouriteDiscoveryScore": 86.5549,
-    "fanFavouriteDiscoveryPercentile": 91.9399
+    "fanFavouriteRaw": 2.5415,
+    "fanRatioPercentile": 86.678,
+    "popularityPercentile": 99.6328,
+    "fanFavouriteDiscoveryScore": 86.5644,
+    "fanFavouriteDiscoveryPercentile": 91.9687
   },
   "context": {
     "primaryProfile": "game-system",

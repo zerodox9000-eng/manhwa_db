@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "At the End of Jukdo",
-  "mangabaka_title": "At the End of Jukdo",
+  "mangabaka_title": "Jukdo Kkeuteseo",
   "native_title": "죽도 끝에서",
-  "romanized_title": null,
+  "romanized_title": "Jukdo Kkeuteseo",
   "titles": [
     {
       "language": "ko",
       "title": "죽도 끝에서",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,24 +22,33 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jukdo Kkeuteseo",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": "Kang Ji-ho, a boy who had given up kendo. While accidentally saving a friend, his old skills are revealed, and at the urging of a kendo instructor, he picks up his bamboo sword again. Following his departed grandfather's dying wish, \"Kendo of your own,\" he learns how to face rivals and colleagues with sincerity and discovers the meaning of growth.\n\n**Original Webtoon:**    \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=856101), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14852164)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zL2QvZS84LzAvNi8zLzQvMjZhOS80ZTQyL2E0NzYvNzM1MjgyYTRhNzU3",
+  "description": "Kang Ji-Ho, a boy who had given up kendo. After saving a friend by chance, his former skills are revealed, and at the urging of a kendo instructor, he picks up the bamboo sword once again. Following his late grandfather’s dying wish, \"Find your own way in kendo\", he learns how to face his rivals and teammates with sincerity and discovers the true meaning of growth.\n\n(Source: Naver, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2UvYi9hL2UvMy8yL2IvZmFhMy80YTIwL2E1NGYvZTA3NzFjOTIxZTg5",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-09",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-10T00:42:20.123Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-11-16T17:28:26.628Z",
+  "last_updated_at": "2026-12-13T00:06:31.239Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220967,
+      "rating": null,
+      "url": "https://anilist.co/manga/220967"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "kgz8u4j",
@@ -62,20 +77,39 @@
   },
   "tag_ids": [
     38,
+    7550,
     107,
     39,
+    31,
     42,
-    30
+    30,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "30": "defining",
+    "31": "defining",
+    "38": "defining",
+    "39": "defining",
+    "42": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "107": "unweighted",
+    "428": "unweighted",
+    "7550": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6148,
+    "popularityPercentile": 0.1496,
+    "fanFavouriteDiscoveryScore": 5.236,
+    "fanFavouriteDiscoveryPercentile": 0.1496
   }
 }

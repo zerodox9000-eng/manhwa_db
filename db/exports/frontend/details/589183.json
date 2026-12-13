@@ -2,10 +2,10 @@
   "id": 589183,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Blind Devotion",
+  "display_title": "Exhuma: Blind Faith",
   "mangabaka_title": "Exhuma: Blind Faith",
   "native_title": "맹종",
-  "romanized_title": "Exhuma",
+  "romanized_title": "Maengjong",
   "titles": [
     {
       "language": "ko",
@@ -20,7 +20,7 @@
       "language": "en",
       "title": "Blind Devotion",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -33,12 +33,14 @@
     {
       "language": "es",
       "title": "Devoción ciega",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "ko-Latn",
+      "language": "unknown",
       "title": "Exhuma",
       "traits": [],
       "is_primary": false,
@@ -50,12 +52,12 @@
       "traits": [
         "official"
       ],
-      "is_primary": false,
+      "is_primary": true,
       "note": null
     },
     {
-      "language": "ko-Latn",
-      "title": "Maengjeong",
+      "language": "en",
+      "title": "Maengjong",
       "traits": [],
       "is_primary": false,
       "note": null
@@ -72,7 +74,9 @@
     {
       "language": "fr",
       "title": "Obéissance Aveugle",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -86,7 +90,18 @@
     {
       "language": "th",
       "title": "หลุมพรางแห่งศรัทธา",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "zh-Hans",
+      "title": "盲从",
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -100,13 +115,15 @@
     {
       "language": "zh-Hant",
       "title": "盲從",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "As a child, Hwa-Rim accidentally unleashed an ancient serpent spirit that has hunted her ever since. Protected by her late grandmother's shamanic legacy, she spends years in hiding until the spirit possesses a classmate to track her down. Now, with an innocent life at stake and nowhere left to run, Hwa-Rim must confront the evil that has haunted her family before she becomes its next vessel.\n\n(Source: WEBTOON))\n\n*Note: This series serves as a prequel to the 2024 film Exhuma (파묘).*",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85LzAvMi80L2EvNS9iLzUvN2FhOC80ZjJmLzk4MzgvZDBiYWEyNjcyYzhj",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mLzYvOS8wLzUvNS8wL2IvM2ExMi80NDdlL2E1MDAvMGM0Y2QwYjY4NWU0",
   "total_chapters": "21",
   "status": "releasing",
   "content_rating": "safe",
@@ -120,7 +137,7 @@
   },
   "first_seen_at": "2026-06-10T15:50:50.308Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-11T06:22:49.089Z",
+  "last_updated_at": "2026-12-12T20:50:33.340Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -149,7 +166,7 @@
     },
     "mangaupdates": {
       "id": "uumknd5",
-      "rating": 66,
+      "rating": 67,
       "url": "https://www.mangaupdates.com/series/uumknd5"
     }
   },
@@ -166,6 +183,7 @@
     44,
     32,
     616,
+    4392,
     9,
     5,
     235,
@@ -199,20 +217,21 @@
     "428": "unweighted",
     "616": "incidental",
     "890": "unweighted",
+    "4392": "defining",
     "7332": "unweighted",
     "7549": "incidental"
   },
   "stats": {
-    "popularity": 533,
+    "popularity": 535,
     "favourites": 12,
     "meanScore": 72
   },
   "analytics": {
-    "fanFavouriteRaw": 2.2514,
-    "fanRatioPercentile": 82.6486,
-    "popularityPercentile": 68.4669,
-    "fanFavouriteDiscoveryScore": 81.2178,
-    "fanFavouriteDiscoveryPercentile": 87.7636
+    "fanFavouriteRaw": 2.243,
+    "fanRatioPercentile": 82.5638,
+    "popularityPercentile": 68.5073,
+    "fanFavouriteDiscoveryScore": 81.1392,
+    "fanFavouriteDiscoveryPercentile": 87.7389
   },
   "context": {
     "primaryProfile": "horror-survival",

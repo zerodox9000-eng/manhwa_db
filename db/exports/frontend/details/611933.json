@@ -3,17 +3,15 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "A Wandering Soul in a Dream",
-  "mangabaka_title": "Mongjungyuhon",
-  "native_title": "몽중유혼",
-  "romanized_title": "Mongjungyuhon",
+  "mangabaka_title": "Mengzhong Youhun",
+  "native_title": "몽중유혼(夢中幽魂)",
+  "romanized_title": "Mengzhong Youhun",
   "titles": [
     {
       "language": "ko",
       "title": "몽중유혼",
-      "traits": [
-        "native"
-      ],
-      "is_primary": true,
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
@@ -39,6 +37,15 @@
     },
     {
       "language": "ko-Latn",
+      "title": "Mengzhong Youhun",
+      "traits": [
+        "native"
+      ],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
       "title": "Mongjungyuhon",
       "traits": [
         "native"
@@ -56,8 +63,10 @@
     {
       "language": "ko",
       "title": "몽중유혼(夢中幽魂)",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -68,7 +77,7 @@
       "note": null
     }
   ],
-  "description": "One day, devastating news reaches Cheng. On a morning that began just as peacefully as any other, Jian meets his death.\n\n*\"Jian is dead. Pull yourself together and come to the location I sent you.\"*\n\nNeeding someone to blame for Jian's death, Cheng ends up pinning the responsibility on himself.\n\n*\"You barely ever go out, and the moment you do, this happens? See you later, hyung.\"*\n\nThinking he was following Jian... when Cheng opens his eyes, he is neither in heaven nor in hell, but in a prison!?\n\nEven amidst his confusion over having returned 10 years into the past from the moment of his death, a sudden possibility crosses his mind.\n\n*\"Could there be a way to save hyung in the past...?\"*\n\nDetermined never to lose Jian again, will Cheng be able to change his fate this time around? *(Source: RIDI, translated)*\n\n[Character Profile](https://misc.ridibooks.com/desc.intro/2404040202)\n\n---\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/2404040202)",
+  "description": "One day, Cheong receives news that hits him like a bolt from the blue. Ji-An’s death comes on a day when they had woken up together to a peaceful morning, just like any other.\n\n*“Ji-An is dead. Pull yourself together and come to the place I’ll tell you.”*\n\nNeeding someone to blame for Ji-An’s death, Cheong ends up placing the blame on himself.\n\n *“He hardly ever went out, and the moment he did, this happens. See you later, Hyung.”*\n\nHe thought he’d followed Ji-An… but when Cheong opened his eyes, he found himself in a place that was neither heaven nor hell, a prison!? Confused by the fact that he had been transported back ten years to the time of Ji-An’s death, a sudden possibility crossed his mind.\n\n *“Maybe… there’s a way to save my Hyung in the past?”*\n\nCheong, who never wants to lose Ji-An again, will he be able to change his fate this time?\n\n(Source: Ridibooks, translated)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84L2MvMi85LzEvYS9mLzIvNWQ2OS80ZjYzLzk2MDgvMzkxYzlmOWE0Njkw",
   "total_chapters": "1",
   "status": "releasing",
@@ -83,7 +92,7 @@
   },
   "first_seen_at": "2026-11-25T00:42:24.519Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-11T19:04:03.436Z",
+  "last_updated_at": "2026-12-12T19:10:32.717Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -111,11 +120,15 @@
     }
   },
   "tag_ids": [
+    748,
     36,
     180,
     16,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
   "tag_weights": {
@@ -123,18 +136,22 @@
     "16": "defining",
     "31": "defining",
     "36": "defining",
-    "180": "incidental"
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted",
+    "748": "incidental"
   },
   "stats": {
-    "popularity": 4,
+    "popularity": 10,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.669,
-    "popularityPercentile": 1.3672,
-    "fanFavouriteDiscoveryScore": 5.707,
-    "fanFavouriteDiscoveryPercentile": 1.2855
+    "fanRatioPercentile": 32.6148,
+    "popularityPercentile": 5.2499,
+    "fanFavouriteDiscoveryScore": 7.3816,
+    "fanFavouriteDiscoveryPercentile": 4.9371
   }
 }
