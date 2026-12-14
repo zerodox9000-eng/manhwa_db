@@ -3,7 +3,7 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Lovers Walking on a Clockwork",
-  "mangabaka_title": "Taeyeom Wireul Geonneun Yeonin",
+  "mangabaka_title": "Lovers Walking on a Clockwork",
   "native_title": "태엽 위를 걷는 연인",
   "romanized_title": "Taeyeom Wireul Geonneun Yeonin",
   "titles": [
@@ -47,7 +47,9 @@
     {
       "language": "en",
       "title": "Lovers Walking on a Clockwork",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -59,6 +61,22 @@
       "note": null
     },
     {
+      "language": "en",
+      "title": "Lovers Walking on a Winding Clock",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Lovers Walking on Clockwork",
+      "traits": [
+        "official"
+      ],
+      "is_primary": false,
+      "note": null
+    },
+    {
       "language": "ko-Latn",
       "title": "Taeyeom Wireul Geonneun Yeonin",
       "traits": [
@@ -66,14 +84,28 @@
       ],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "th",
+      "title": "กลไกเวลานำพารัก",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "zh-Hant",
+      "title": "發條上的戀人",
+      "traits": [],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": "Three years after the revolution toppled the monarchy, Princess Lien, who had been confined underground, enters into a political marriage with Duke Lishian of Roche-Noire by order of the Emperor. Lien, who had always retreated into the abyss of her own making whenever others’ judgments were directed at her, finally comes face to face with her true self through her love and solidarity with him, and realizes for the first time that promises and trust are stronger than fate, and that they were each other’s most radiant homecoming—having walked side by side while gazing at the same star.\n\n(Source: Naver, translated)",
+  "description": "Princess Rien of the fallen kingdom of Lucidoria has spent the past three years imprisoned for allegedly betraying her faith. When freedom finally seems within reach, it comes in the form of an arranged marriage to the Duke of Roshnaar, proposed by her uncle, Emperor Irazen. Her new husband, Lisean, appears cold and distant at first. Yet his quiet kindness and unwavering devotion gradually earns her trust. As Rien settles into her new life, she must confront the darkness within herself and discover that the bond they share may prove stronger than fate itself.\n\n(Source: WEBTOON)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8wLzEvNy83L2UvNS9mLzEvMDY5OS80NWExL2IxZjYvMmVhNmM1ZWE3Y2Uw",
   "total_chapters": "17",
   "status": "releasing",
   "content_rating": "safe",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-09-12",
@@ -83,7 +115,7 @@
   },
   "first_seen_at": "2026-09-13T05:21:39.137Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-12T19:35:05.018Z",
+  "last_updated_at": "2026-12-13T16:43:14.472Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -94,8 +126,10 @@
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/603601",
-    "read_en": null,
-    "read_en_all": []
+    "read_en": "https://www.webtoons.com/en/-/-/list?title_no=11834",
+    "read_en_all": [
+      "https://www.webtoons.com/en/-/-/list?title_no=11834"
+    ]
   },
   "source": {
     "anilist": {
@@ -116,9 +150,11 @@
   },
   "tag_ids": [
     43,
+    7549,
     108,
     36,
     6,
+    359,
     9,
     45,
     424,
@@ -137,20 +173,22 @@
     "57": "unweighted",
     "93": "unweighted",
     "108": "unweighted",
+    "359": "incidental",
     "424": "incidental",
     "428": "unweighted",
-    "7332": "unweighted"
+    "7332": "unweighted",
+    "7549": "incidental"
   },
   "stats": {
-    "popularity": 196,
+    "popularity": 201,
     "favourites": 2,
     "meanScore": 86
   },
   "analytics": {
-    "fanFavouriteRaw": 1.0204,
-    "fanRatioPercentile": 50.9011,
-    "popularityPercentile": 49.1738,
-    "fanFavouriteDiscoveryScore": 46.7868,
-    "fanFavouriteDiscoveryPercentile": 54.2537
+    "fanFavouriteRaw": 0.995,
+    "fanRatioPercentile": 49.9932,
+    "popularityPercentile": 49.5921,
+    "fanFavouriteDiscoveryScore": 46.0799,
+    "fanFavouriteDiscoveryPercentile": 53.046
   }
 }

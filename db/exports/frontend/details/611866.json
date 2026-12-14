@@ -76,7 +76,7 @@
   },
   "first_seen_at": "2026-11-24T01:50:16.439Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-13T00:34:04.661Z",
+  "last_updated_at": "2026-12-14T00:34:07.493Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -93,22 +93,30 @@
   "source": {
     "anilist": {
       "id": 220800,
-      "rating": null,
+      "rating": 84,
       "url": "https://anilist.co/manga/220800"
     },
     "animeplanet": null,
     "mangaupdates": {
       "id": "m6lbzib",
-      "rating": 63,
+      "rating": 66,
       "url": "https://www.mangaupdates.com/series/m6lbzib"
     }
   },
   "tag_ids": [
+    3007,
+    3148,
+    4347,
+    243,
+    97,
+    118,
+    41,
     180,
     16,
     365,
     9,
     93,
+    1167,
     57,
     428
   ],
@@ -116,22 +124,30 @@
   "tag_weights": {
     "9": "defining",
     "16": "defining",
+    "41": "defining",
     "57": "unweighted",
     "93": "unweighted",
+    "97": "core",
+    "118": "core",
     "180": "defining",
-    "365": "incidental",
-    "428": "unweighted"
+    "243": "core",
+    "365": "core",
+    "428": "unweighted",
+    "1167": "unweighted",
+    "3007": "core",
+    "3148": "core",
+    "4347": "core"
   },
   "stats": {
-    "popularity": 41,
-    "favourites": 2,
-    "meanScore": null
+    "popularity": 240,
+    "favourites": 6,
+    "meanScore": 84
   },
   "analytics": {
-    "fanFavouriteRaw": 4.878,
-    "fanRatioPercentile": 97.5111,
-    "popularityPercentile": 21.7749,
-    "fanFavouriteDiscoveryScore": 52.3547,
-    "fanFavouriteDiscoveryPercentile": 60.374
+    "fanFavouriteRaw": 2.5,
+    "fanRatioPercentile": 86.2932,
+    "popularityPercentile": 53.1819,
+    "fanFavouriteDiscoveryScore": 81.1815,
+    "fanFavouriteDiscoveryPercentile": 87.7686
   }
 }

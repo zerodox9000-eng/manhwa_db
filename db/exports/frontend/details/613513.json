@@ -3,22 +3,47 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "You Can Just Get Penetrated, Right?",
-  "mangabaka_title": "You Can Just Get Penetrated, Right?",
-  "native_title": "[웅!니가 좋아 단편선] 언니가 박히면 되잖아요?",
-  "romanized_title": null,
+  "mangabaka_title": "Eonniga Bakimyeon Doejanayo?",
+  "native_title": "언니가 박히면 되잖아요?",
+  "romanized_title": "Eonniga Bakimyeon Doejanayo?",
   "titles": [
     {
       "language": "ko",
       "title": "언니가 박히면 되잖아요?",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[웅!니가 좋아 단편선] 언니가 박히면 되잖아요?",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Can't You Just Be the One Getting Fucked?",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Eonniga Bakimyeon Doejanayo?",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Ung! Niga Joa Danpyeonseon] Eonniga Bakimyeon Doejanayo?",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
@@ -30,28 +55,28 @@
     }
   ],
   "description": "**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/take_switch), [Lezhin](https://www.lezhin.com/ko/comic/take_switch)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85LzgvZi8yL2UvMi80L2IvZWRlMy80MDJkLzg4YWEvMDFiZDg3YjYwYzkz",
-  "total_chapters": null,
-  "status": "unknown",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84L2MvZi8wL2UvMS9jLzUvZGEwYy80MGZkLzk2NTcvODc0NGE4ZmViZGY5",
+  "total_chapters": "4",
+  "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-12T00:42:25.231Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-12T18:32:33.935Z",
+  "last_updated_at": "2026-12-13T18:36:59.238Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Kim Jun-Hyeok"
+    "Jun-Hyeok Kim"
   ],
   "artists": [
-    "Kim Jun-Hyeok"
+    "Jun-Hyeok Kim"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613513",
@@ -59,7 +84,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220971,
+      "rating": null,
+      "url": "https://anilist.co/manga/220971"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "otum19h",
@@ -70,17 +99,32 @@
   "tag_ids": [
     46,
     41,
-    33
+    33,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "33": "defining",
+    "41": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 6,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6013,
+    "popularityPercentile": 2.57,
+    "fanFavouriteDiscoveryScore": 6.1818,
+    "fanFavouriteDiscoveryPercentile": 2.3797
   }
 }
