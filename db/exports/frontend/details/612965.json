@@ -2,8 +2,8 @@
   "id": 612965,
   "state": "active",
   "type": "manhwa",
-  "display_title": "The Little Daughter-In-Law Is Doing Everything!",
-  "mangabaka_title": "Kkoma Myeoneuriga Da Sallim!",
+  "display_title": "The Little Daughter-in-Law Saves Everyone!",
+  "mangabaka_title": "The Little Daughter-in-Law Saves Everyone!",
   "native_title": "꼬마 며느리가 다 살림!",
   "romanized_title": "Kkoma Myeoneuriga Da Sallim!",
   "titles": [
@@ -29,14 +29,16 @@
       "language": "en",
       "title": "The Little Daughter-In-Law Is Doing Everything!",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
       "language": "en",
       "title": "The Little Daughter-in-Law Saves Everyone!",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -73,7 +75,7 @@
   "total_chapters": "20",
   "status": "releasing",
   "content_rating": "safe",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-12-05",
@@ -83,7 +85,7 @@
   },
   "first_seen_at": "2026-12-06T00:42:14.659Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-13T21:52:06.884Z",
+  "last_updated_at": "2026-12-14T21:52:21.023Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -95,8 +97,10 @@
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612965",
-    "read_en": null,
-    "read_en_all": []
+    "read_en": "https://www.tappytoon.com/en/",
+    "read_en_all": [
+      "https://www.tappytoon.com/en/"
+    ]
   },
   "source": {
     "anilist": {
@@ -139,15 +143,15 @@
     "7549": "incidental"
   },
   "stats": {
-    "popularity": 52,
+    "popularity": 55,
     "favourites": null,
     "meanScore": 83
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.6013,
-    "popularityPercentile": 25.4623,
-    "fanFavouriteDiscoveryScore": 19.9479,
-    "fanFavouriteDiscoveryPercentile": 21.7705
+    "fanRatioPercentile": 32.6311,
+    "popularityPercentile": 26.4746,
+    "fanFavouriteDiscoveryScore": 20.6133,
+    "fanFavouriteDiscoveryPercentile": 22.5741
   }
 }

@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Kadan of the Deep Forest",
-  "mangabaka_title": "Kadan of the Deep Forest",
+  "mangabaka_title": "Gipeun Supui Kadan-ssi",
   "native_title": "깊은 숲의 카단 씨",
-  "romanized_title": null,
+  "romanized_title": "Gipeun Supui Kadan-ssi",
   "titles": [
     {
       "language": "ko",
       "title": "깊은 숲의 카단 씨",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Gipeun Supui Kadan-ssi",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,25 +41,26 @@
     }
   ],
   "description": "Luna, the hidden daughter of Count Deheim, was born with the ancient runic letter symbolizing 'sin' carved into her body. When her family falls due to her father's rebellion, Luna is sold into slavery and abandoned as a sacrifice in a deep forest.\n\nReady to let go of her life and face death, she is fatefully rescued by Kadan, a blunt woodsman with a clumsy way of speaking. Treating her not as a 'cursed one' but simply as a 'human being,' Kadan wins Luna's heart, and the two build a special bond in his cabin.\n\nSoon, their feelings for one another blossom into physical desire as well.\n\n**Original Webtoon:**  \n[Naver Series](https://series.naver.com/comic/detail.series?productNo=14947876), [Ridibooks](https://ridibooks.com/books/845059059), [Bomtoon](https://www.bomtoon.com/detail/deep_forest), [MrBlue](https://www.mrblue.com/webtoon/wt_000084298), [KakaoPage](https://page.kakao.com/content/71604763), [BookCube](https://www.bookcube.com/toon/detail.asp?webtoon_num=260927)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82L2IvZC9kL2MvMy8zLzMvZjVmMy80M2M1Lzg2YWMvMzAyODY3OTdkMmI5",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80LzcvZS9iLzMvMS9jL2QvOTAzMy80N2UxL2E2ZTMvMzNmYjcwZjM0ZTJk",
   "total_chapters": "10",
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-10",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-11T00:42:19.612Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-13T15:24:50.405Z",
+  "last_updated_at": "2026-12-14T15:26:16.620Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "L'eau Pure"
+    "Geumyeo",
+    "Ropure"
   ],
   "artists": [
     "Geumyeo"
@@ -59,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221001,
+      "rating": null,
+      "url": "https://anilist.co/manga/221001"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "pmb6ekf",
@@ -69,19 +85,35 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 3,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6311,
+    "popularityPercentile": 0.7407,
+    "fanFavouriteDiscoveryScore": 5.4589,
+    "fanFavouriteDiscoveryPercentile": 0.6999
   }
 }

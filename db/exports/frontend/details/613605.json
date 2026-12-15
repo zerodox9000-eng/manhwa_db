@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Thank You for Purchasing the Villainess",
-  "mangabaka_title": "Thank You for Purchasing the Villainess",
+  "mangabaka_title": "Angnyeoreul Gumaehae Jusyeoseo Gamsahamnida",
   "native_title": "악녀를 구매해 주셔서 감사합니다",
-  "romanized_title": null,
+  "romanized_title": "Angnyeoreul Gumaehae Jusyeoseo Gamsahamnida",
   "titles": [
     {
       "language": "ko",
       "title": "악녀를 구매해 주셔서 감사합니다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Angnyeoreul Gumaehae Jusyeoseo Gamsahamnida",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -23,28 +34,29 @@
     }
   ],
   "description": "After her family's downfall, Velakshina, a notorious villainess, loses her noble status and is sold into slavery. Determined to make her new master despise her, she deliberately behaves rudely and causes trouble. However, instead of being punished or hated, her sharp tongue and thorny personality unexpectedly win everyone's affection, especially in the North. Will she ever get the terrible ending she desires, or will everything turn out differently than she planned?\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=857026), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14952473)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82LzQvMC80LzIvMS9mL2EvZmM0Yy80Mzk3LzhmZTgvYWI4MWE4ZWI3ZTg5",
-  "total_chapters": null,
-  "status": "unknown",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzEvNy83L2MvYi9mL2UvOGEyNy80OTgzLzg5YmEvZDI2NjAxOGE1ZTUy",
+  "total_chapters": "5",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-12",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-13T00:42:18.311Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-13T18:09:17.607Z",
+  "last_updated_at": "2026-12-14T17:44:13.960Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Dan Su Ryeon"
+    "Dansuryeon",
+    "Gyeon-I"
   ],
   "artists": [
-    "Gyeoni"
+    "Gyeon-I"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613605",
@@ -52,7 +64,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220958,
+      "rating": null,
+      "url": "https://anilist.co/manga/220958"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "604wy38",
@@ -62,18 +78,35 @@
   },
   "tag_ids": [
     43,
+    7549,
+    108,
     36,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 8,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6311,
+    "popularityPercentile": 3.6967,
+    "fanFavouriteDiscoveryScore": 6.672,
+    "fanFavouriteDiscoveryPercentile": 3.4452
   }
 }

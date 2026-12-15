@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "I Married My Husband's Younger Brother",
-  "mangabaka_title": "I Married My Husband's Younger Brother",
+  "mangabaka_title": "Nampyeonui Dongsaenggwa Gyeolhonhaetda",
   "native_title": "남편의 동생과 결혼했다",
-  "romanized_title": null,
+  "romanized_title": "Nampyeonui Dongsaenggwa Gyeolhonhaetda",
   "titles": [
     {
       "language": "ko",
       "title": "남편의 동생과 결혼했다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,29 +22,38 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Nampyeonui Dongsaenggwa Gyeolhonhaetda",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "When I opened my eyes to the chilling sensation of a blade across my throat, I had returned to the time before my wedding to the Crown Prince. I will not repeat this. I must not miss this miracle.\n\n\"Please marry me, Grand Duke. I will make sure you get everything you want.\"\n\nThe only man who can overturn the engagement to the Crown Prince is him.\n\n\"You've truly lost your mind. You'd better be prepared. Because I'm going to suck you dry down to the bone.\"\n\n\n**Original Webtoon :**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=858584), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15130638)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2EvNi8xL2YvNC9iL2EvZjRiZC80MDgwLzg1NWYvYmRjMzVlZDg3NzRl",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kLzQvMy80LzgvMy85LzYvYTU4Ny80ZWQ5Lzk5MDcvZDU3MzZjMzRiOTA3",
   "total_chapters": "6",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-07",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-08T00:42:17.827Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-13T00:54:01.214Z",
+  "last_updated_at": "2026-12-14T17:55:14.339Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Round and Plump",
-    "Sparrow Proxy"
+    "Chamsaedaeri",
+    "Dunggeuldaenggeul"
   ],
   "artists": [
     "Yena"
@@ -53,7 +64,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220748,
+      "rating": null,
+      "url": "https://anilist.co/manga/220748"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "84mf3ic",
@@ -63,18 +78,35 @@
   },
   "tag_ids": [
     43,
+    7549,
+    108,
     36,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 25,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6311,
+    "popularityPercentile": 14.542,
+    "fanFavouriteDiscoveryScore": 12.6678,
+    "fanFavouriteDiscoveryPercentile": 13.312
   }
 }

@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Dream Job Is in the Villain's House",
-  "mangabaka_title": "The Dream Job Is in the Villain's House",
+  "mangabaka_title": "Heungmakgaga Hwanggeum Jikjangida",
   "native_title": "흑막가가 황금 직장이다",
-  "romanized_title": null,
+  "romanized_title": "Heungmakgaga Hwanggeum Jikjangida",
   "titles": [
     {
       "language": "ko",
       "title": "흑막가가 황금 직장이다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Heungmakgaga Hwanggeum Jikjangida",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -50,6 +61,13 @@
       "note": null
     },
     {
+      "language": "en",
+      "title": "The Villain's Household Is a Dream Workplace",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
       "language": "th",
       "title": "งานในฝันของตระกูลตัวร้าย",
       "traits": [],
@@ -71,30 +89,30 @@
       "note": null
     }
   ],
-  "description": "Remain a slave to a third-rate villainous family, working from 6 a.m. to 9 p.m. with no days off or paid vacation.\n\nVS.\n\nDevote my entire career to the mastermind's household, where the pay is generous, the food is delicious, and the employee benefits are incredible.\n\nHuh? Obviously, the second...\n\n[Original Webtoon](https://page.kakao.com/content/71538413)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lL2MvYS84LzQvOC83L2IvOTFjYi80NjdmLzhkYjIvNTMwZGE3OTM5YjI2",
+  "description": "Staying a slave to a third-rate villainous family with no holidays or paid time off, working 6 to 9 vs Laying down my life for a shadowy organization that pays well, serves delicious meals, and offers amazing benefits.\n\n*Huh? Isn’t the latter the obvious choice?*\n\nI absolutely cannot let this dream job slip away. Even if I have to deal with a devil-possessed young master—the final boss himself!\n\n(Source: KakaoPage, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85L2QvNi80L2MvNy9hLzQvMzgxYi80ODBkL2I1N2MvNWQ2ZWM1NjIwYjVk",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-11",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-13T00:42:18.311Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-13T02:52:48.146Z",
+  "last_updated_at": "2026-12-14T17:55:14.348Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Ganggreen",
-    "Kangk"
+    "Bosal",
+    "Green Kang"
   ],
   "artists": [
-    "Bosal"
+    "K Kang"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613566",
@@ -102,7 +120,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220970,
+      "rating": 70,
+      "url": "https://anilist.co/manga/220970"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "cki8yqo",
@@ -112,18 +134,37 @@
   },
   "tag_ids": [
     40,
+    7549,
+    108,
     36,
-    9
+    6,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 11,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 70
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.6311,
+    "popularityPercentile": 5.7692,
+    "fanFavouriteDiscoveryScore": 7.6355,
+    "fanFavouriteDiscoveryPercentile": 5.4227
   }
 }
