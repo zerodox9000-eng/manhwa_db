@@ -176,7 +176,7 @@
   },
   "first_seen_at": "2026-06-10T15:48:24.821Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-14T13:04:22.485Z",
+  "last_updated_at": "2026-12-15T05:44:56.237Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -212,7 +212,9 @@
   "tag_ids": [
     8,
     2060,
+    679,
     292,
+    3090,
     36,
     259,
     22,
@@ -233,6 +235,8 @@
     7332
   ],
   "spoiler_tag_ids": [
+    679,
+    3090,
     309
   ],
   "tag_weights": {
@@ -249,26 +253,28 @@
     "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
-    "109": "incidental",
+    "109": "defining",
     "259": "unweighted",
-    "292": "incidental",
+    "292": "defining",
     "309": "defining",
     "428": "unweighted",
+    "679": "incidental",
     "1090": "unweighted",
-    "2060": "incidental",
+    "2060": "defining",
+    "3090": "incidental",
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 976,
+    "popularity": 980,
     "favourites": 11,
     "meanScore": 75
   },
   "analytics": {
-    "fanFavouriteRaw": 1.127,
-    "fanRatioPercentile": 54.7024,
-    "popularityPercentile": 78.7646,
-    "fanFavouriteDiscoveryScore": 54.2968,
-    "fanFavouriteDiscoveryPercentile": 62.0549
+    "fanFavouriteRaw": 1.1224,
+    "fanRatioPercentile": 54.501,
+    "popularityPercentile": 78.8097,
+    "fanFavouriteDiscoveryScore": 54.0985,
+    "fanFavouriteDiscoveryPercentile": 61.8996
   },
   "context": {
     "primaryProfile": "horror-survival",

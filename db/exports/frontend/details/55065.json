@@ -2,10 +2,10 @@
   "id": 55065,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Cage on the Water",
-  "mangabaka_title": "Cage on the Water",
+  "display_title": "Murwi-ui Uri",
+  "mangabaka_title": "Murwiui Uri",
   "native_title": "물위의 우리",
-  "romanized_title": null,
+  "romanized_title": "Murwiui Uri",
   "titles": [
     {
       "language": "ko",
@@ -20,7 +20,7 @@
       "language": "en",
       "title": "Cage on the Water",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -48,7 +48,16 @@
       "language": "en",
       "title": "Murwi-ui Uri",
       "traits": [],
-      "is_primary": false,
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Murwiui Uri",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -87,7 +96,7 @@
       "note": null
     }
   ],
-  "description": "After experiencing multiple diastrophisms, the Earth’s sea level rose exponentially.\n\nHoju wants to show his daughter, Han Byeol, the world and heads toward his hometown. There are multiple strange marks in the town he hasn't visited for 20 years… Will the two be able to survive safely?\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=780404), [Naver Series](https://series.naver.com/comic/detail.series?productNo=6612961)\n\n**Official Translations:**  \n[Japanese](https://manga.line.me/product/periodic?id=Z0002733), [T.Chinese](https://www.webtoons.com/zh-hant/mystery/cage-on-the-water/list?title_no=5485), [French](https://www.webtoons.com/fr/drama/enclos-sur-leau/list?title_no=5700)",
+  "description": "After experiencing multiple diastrophisms, the Earth’s sea level rose exponentially. \n\nHo-Ju wants to show his daughter Han Byeol, the world, and heads toward his hometown. There are multiple strange marks in the town he hasn't visited for 20 years… Will the two be able to survive safely? \n\n(Source: Naver, translated)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8wLzMvYy9hL2YvOS9kLzQvZTVhMy80ZjEyL2ExMTgvZmY1ZDQ0YjcyOWZm",
   "total_chapters": "114",
   "status": "releasing",
@@ -102,11 +111,11 @@
   },
   "first_seen_at": "2026-06-10T15:43:31.412Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-10T00:19:13.047Z",
+  "last_updated_at": "2026-12-15T19:11:08.688Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Baebsae"
+    "Baepsae"
   ],
   "artists": [
     "Walpae"
@@ -117,7 +126,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 169016,
+      "rating": 91,
+      "url": "https://anilist.co/manga/169016"
+    },
     "animeplanet": {
       "id": "cage-on-the-water",
       "rating": null,
@@ -131,6 +144,7 @@
   },
   "tag_ids": [
     38,
+    390,
     1,
     37,
     31,
@@ -141,15 +155,29 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "1": "defining",
+    "31": "defining",
+    "32": "defining",
+    "37": "defining",
+    "38": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "390": "incidental",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
-    "favourites": null,
-    "meanScore": null
+    "popularity": 87,
+    "favourites": 4,
+    "meanScore": 91
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 4.5977,
+    "fanRatioPercentile": 97.0039,
+    "popularityPercentile": 33.9221,
+    "fanFavouriteDiscoveryScore": 73.8554,
+    "fanFavouriteDiscoveryPercentile": 81.5612
   },
   "context": {
     "primaryProfile": "modern-korea",

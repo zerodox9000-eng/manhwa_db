@@ -3,13 +3,29 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Big Deal",
-  "mangabaka_title": "Big Deal",
+  "mangabaka_title": "Lookism: Big Deal",
   "native_title": "빅딜",
   "romanized_title": "Big Deal",
   "titles": [
     {
       "language": "ko",
       "title": "빅딜",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "es",
+      "title": "APARI3NCIAS: Big Deal",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Big Deal",
       "traits": [
         "native"
       ],
@@ -26,11 +42,18 @@
       "note": null
     },
     {
-      "language": "ko-Latn",
-      "title": "Big Deal",
+      "language": "en",
+      "title": "Lookism: Big Deal",
       "traits": [
-        "native"
+        "official"
       ],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "th",
+      "title": "Lookism: บิ๊กดีล",
+      "traits": [],
       "is_primary": true,
       "note": null
     },
@@ -40,11 +63,18 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "zh-Hant",
+      "title": "看臉時代：惡狼交易",
+      "traits": [],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": null,
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi81LzcvYi81LzYvYi9hLzEvY2RlNS80YjczLzlhNDgvMzk1YzRkNGExYWNm",
-  "total_chapters": null,
+  "description": "**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=858573), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15116385)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8wL2IvMC9jLzMvYy9kL2QvYzFiMC80NTg3Lzg4OTkvMDdiMTJjN2Q5ZWNi",
+  "total_chapters": "6",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": true,
@@ -57,16 +87,22 @@
   },
   "first_seen_at": "2026-12-11T00:43:41.630Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-14T17:08:13.167Z",
+  "last_updated_at": "2026-12-15T19:08:08.362Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
-  "authors": [],
-  "artists": [],
+  "authors": [
+    "Tae-Jun Park",
+    "Toy"
+  ],
+  "artists": [
+    "Man-Sa Park"
+  ],
   "links": {
     "mangabaka": "https://mangabaka.org/613424",
     "read_en": "https://www.webtoons.com/en",
     "read_en_all": [
-      "https://www.webtoons.com/en"
+      "https://www.webtoons.com/en",
+      "https://www.webtoons.com/en/-/-/list?title_no=12019"
     ]
   },
   "source": {
@@ -76,9 +112,14 @@
       "url": "https://anilist.co/manga/220857"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "zx6fc6q",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/zx6fc6q"
+    }
   },
   "tag_ids": [
+    38,
     7550,
     39,
     31,
@@ -89,6 +130,7 @@
   "spoiler_tag_ids": [],
   "tag_weights": {
     "31": "defining",
+    "38": "defining",
     "39": "defining",
     "57": "unweighted",
     "93": "unweighted",
@@ -96,15 +138,15 @@
     "7550": "incidental"
   },
   "stats": {
-    "popularity": 211,
-    "favourites": 2,
+    "popularity": 220,
+    "favourites": 4,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": 0.9479,
-    "fanRatioPercentile": 48.4643,
-    "popularityPercentile": 50.4689,
-    "fanFavouriteDiscoveryScore": 44.9184,
-    "fanFavouriteDiscoveryPercentile": 51.2775
+    "fanFavouriteRaw": 1.8182,
+    "fanRatioPercentile": 74.5091,
+    "popularityPercentile": 51.2875,
+    "fanFavouriteDiscoveryScore": 69.3925,
+    "fanFavouriteDiscoveryPercentile": 77.315
   }
 }
