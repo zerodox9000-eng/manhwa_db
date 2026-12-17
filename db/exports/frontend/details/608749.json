@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "A Childhood Frenemy",
-  "mangabaka_title": "A Childhood Frenemy",
+  "mangabaka_title": "Wonsu Gateun Sokkupchingu",
   "native_title": "원수 같은 소꿉친구",
-  "romanized_title": null,
+  "romanized_title": "Wonsu Gateun Sokkupchingu",
   "titles": [
     {
       "language": "ko",
       "title": "원수 같은 소꿉친구",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -36,6 +38,15 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "Wonsu Gateun Sokkupchingu",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "ru",
       "title": "Маленький друг, похожий на врага",
       "traits": [],
@@ -44,21 +55,21 @@
     }
   ],
   "description": "\"I told you, didn't I? I'm not letting you go.\"\n\nKang Jia's life is divided into two parts: before she met Lee Chan and after. Ugh, even his name gets on her nerves. Their long history goes all the way back to when they were seven. Chan came crashing into the house next door like a comet, and one by one, he took everything Jia held dear. The food she wanted to eat. The brand-new toys from her favorite anime. Even her dad, who used to play house with her every weekend. Chan took it all.\n\nAnd now... of all things, he's set his sights on her virginity, too.\n\n**Original Webtoon:**  \nR19: [Naver Series](https://series.naver.com/comic/detail.series?productNo=14819042), [RIDI](https://ridibooks.com/books/5285003370)  \nR15: [Naver Series](https://series.naver.com/comic/detail.series?productNo=14819052), [RIDI](https://ridibooks.com/books/5285003371)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzAvZS9kL2MvYS85LzgvODZiYi80M2ViL2JlMjcvOGEzZjIwNjI5ZTk3",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzgvNi82LzQvOS8zLzIvZTUzZi80YjQ4LzhhMDQvNDczNzE5NTNiNDc0",
   "total_chapters": "10",
   "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-10-30",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-10-31T00:42:12.077Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-13T04:41:17.402Z",
+  "last_updated_at": "2026-12-16T20:06:49.975Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +77,6 @@
     "Goreuk"
   ],
   "artists": [
-    "Lee Woo-Yi",
     "Metatoon"
   ],
   "links": {
@@ -75,7 +85,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221191,
+      "rating": null,
+      "url": "https://anilist.co/manga/221191"
+    },
     "animeplanet": {
       "id": "a-childhood-frenemy",
       "rating": null,
@@ -90,6 +104,7 @@
   "tag_ids": [
     43,
     74,
+    108,
     46,
     41,
     31,
@@ -100,14 +115,29 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "74": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7088,
+    "popularityPercentile": 0.2037,
+    "fanFavouriteDiscoveryScore": 5.271,
+    "fanFavouriteDiscoveryPercentile": 0.2037
   }
 }

@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "We Were Roughly in a Relationship",
-  "mangabaka_title": "We Were Roughly in a Relationship",
+  "mangabaka_title": "Daechung Yeonaehadaga",
   "native_title": "대충 연애하다가",
-  "romanized_title": null,
+  "romanized_title": "Daechung Yeonaehadaga",
   "titles": [
     {
       "language": "ko",
       "title": "대충 연애하다가",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Daechung Yeonaehadaga",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,25 +41,25 @@
     }
   ],
   "description": "It gives additional points for college entrance to students who have been dating for more than a year in high school and have been recognized for their relationship.\" ' 20XX, Republic of Korea. The \"Policy to Encourage High School Love\" will be implemented. Han Ye-ri, who is a sophomore at Dajeong High School, an excellent school for love management. Although additional points for dating are urgently needed to go to college, she has a hidden reason why she cannot date. \"Let's just meet and not get along with each other from now on.\" However, as soon as I heard the first greeting of Min Ga-ram, a transfer student who always wears gloves, Ye-ri thought. \"... If it's a hanger, Sa Yeonga Goli can be a hanger. ' Garam's roughly love romance, tired of the emotion-lost keenness. \"We, let's have a relationship roughly!\" '\n\n**Original Webtoon:**  \n[KakaoPage](https://page.kakao.com/content/60383351), [Daum](https://webtoon.kakao.com/content/%EB%8C%80%EC%B6%A9-%EC%97%B0%EC%95%A0%ED%95%98%EB%8B%A4%EA%B0%80/4027), [Ridibooks](https://ridibooks.com/books/1483043963), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14903314), [Lezhin](https://www.lezhin.com/ko/comic/casual_dating), [MrBlue](https://www.mrblue.com/webtoon/wt_000082714)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2UvMy85LzQvYi8yLzIvNzI5NC80NzVkL2I2OGMvZjc2NDhmOGVkOTBl",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzYvNS82LzUvMy9hL2QvMmNjNC80ZjdlL2EzYzEvYzRkYzYyMjA5Mjdh",
   "total_chapters": "50",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2022,
   "published": {
-    "start_date": "2022-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2022-10-28",
+    "end_date": "2023-08-18",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:45:01.177Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-04T01:28:11.003Z",
+  "last_updated_at": "2026-12-16T04:16:02.791Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Deodeok"
+    "Deodeogi"
   ],
   "artists": [
     "Juba"
@@ -59,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221148,
+      "rating": null,
+      "url": "https://anilist.co/manga/221148"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "z79mtos",
@@ -70,20 +85,37 @@
   "tag_ids": [
     40,
     107,
+    108,
     31,
     9,
-    42
+    42,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "40": "defining",
+    "42": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "107": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7088,
+    "popularityPercentile": 0.2037,
+    "fanFavouriteDiscoveryScore": 5.271,
+    "fanFavouriteDiscoveryPercentile": 0.2037
   },
   "context": {
     "primaryProfile": "modern-korea",

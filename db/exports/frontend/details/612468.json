@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Fake Handmaiden",
-  "mangabaka_title": "Fake Handmaiden",
+  "mangabaka_title": "Gajja Sinyeo",
   "native_title": "가짜 시녀",
-  "romanized_title": null,
+  "romanized_title": "Gajja Sinyeo",
   "titles": [
     {
       "language": "ko",
       "title": "가짜 시녀",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -27,32 +29,41 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Gajja Sinyeo",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "Mali, the maid of Princess Leila, switches roles with the princess, who is forced to marry the King of Beldam. As the fake princess, Mali is tormented every night by the king, who wears a mask due to a divine curse... Then one day, Mali notices something strange about Princess Leila. Leila, who had promised to play the maid for just one year and then run away with a man, has somehow grown much taller than Mali. And Mali comes to a chilling realization: Leila, the fact is... A story of a princess and a maid who, while hating each other, are all the other has left.\n\n**Original Webtoon:**  \n[Ridibooks](https://ridibooks.com/books/1811281676)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8wLzEvYy84LzUvNS8yLzAvZDI0Zi80YzA2L2E3ZGIvNmVlNTU3MjBiOGMx",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8yL2UvOS8zL2UvMS85L2UvYzU0MC80YjViL2FmMTgvNmM1YTE1NTY1OGE2",
   "total_chapters": "9",
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-06",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-01T00:42:33.906Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-15T18:59:39.595Z",
+  "last_updated_at": "2026-12-16T20:16:50.502Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Jagyum",
-    "Somin"
+    "Jaegyeom",
+    "So-Min"
   ],
   "artists": [
-    "Ryock"
+    "Ryok"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612468",
@@ -60,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221193,
+      "rating": null,
+      "url": "https://anilist.co/manga/221193"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "ftjl69n",
@@ -71,19 +86,38 @@
   "tag_ids": [
     43,
     12,
+    108,
     36,
     41,
-    9
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "12": "defining",
+    "31": "unweighted",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7088,
+    "popularityPercentile": 0.2037,
+    "fanFavouriteDiscoveryScore": 5.271,
+    "fanFavouriteDiscoveryPercentile": 0.2037
   }
 }

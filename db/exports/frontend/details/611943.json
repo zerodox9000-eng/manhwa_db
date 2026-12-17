@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Point of No Return (Ppyong)",
-  "mangabaka_title": "Gwihwan Bulneung Jijeom",
+  "mangabaka_title": "Gwihwan Bulleung Jijeom",
   "native_title": "귀환 불능 지점",
-  "romanized_title": "Gwihwan Bulneung Jijeom",
+  "romanized_title": "Gwihwan Bulleung Jijeom",
   "titles": [
     {
       "language": "ko",
       "title": "귀환 불능 지점",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Gwihwan Bulleung Jijeom",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -18,7 +29,14 @@
       "language": "ko-Latn",
       "title": "Gwihwan Bulneung Jijeom",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Point of No Return",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
@@ -30,28 +48,28 @@
     }
   ],
   "description": "In the briefing room, Woo Sung-won comes face-to-face for the first time with his newly joined partner, Jay Joon. Sung-won finds Joon—who throws bold flirts right from their first meeting—nothing short of annoying. However, after they are deployed into real combat, Sung-won witnesses Joon's true capabilities beneath his seemingly lighthearted demeanor, and his feelings toward him gradually begin to shift...\n\nA man who locked himself away on the battlefield, Woo Sung-won. And a man who appeared before him staking his entire life solely to find Sung-won, Jay Joon.\n\n*\"I staked my whole life just to find you.\"* *(Source: RIDI, translated)*\n\n[Official PV](https://www.youtube.com/watch?v=6ZmeGOG8IAw) | [Character Profile](https://misc.ridibooks.com/desc.intro/6425000001)\n\n---\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/6425000001)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9hLzYvOS9mL2EvOC9iLzYvNzAwMy80NGFlL2E1ZDMvYjE3N2ExMzlkNTFk",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi81LzUvMy8yLzUvMS85L2UvMTFkYy80YTE1L2IzMjYvOTFhZDQ3NjI5Zjdm",
   "total_chapters": "1",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-14",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-25T00:42:24.519Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-15T19:13:35.729Z",
+  "last_updated_at": "2026-12-16T19:16:22.256Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Ppyong"
+    "Pyon"
   ],
   "artists": [
-    "Ppyong"
+    "Pyon"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611943",
@@ -59,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221145,
+      "rating": null,
+      "url": "https://anilist.co/manga/221145"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "e7r1382",
@@ -68,18 +90,34 @@
     }
   },
   "tag_ids": [
+    180,
     16,
-    9
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7088,
+    "popularityPercentile": 0.2037,
+    "fanFavouriteDiscoveryScore": 5.271,
+    "fanFavouriteDiscoveryPercentile": 0.2037
   }
 }
