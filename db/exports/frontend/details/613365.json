@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Finish Your Military Service First",
-  "mangabaka_title": "Finish Your Military Service First",
+  "mangabaka_title": "Jeonyeokbuteo Hago Oseyo",
   "native_title": "전역부터 하고 오세요",
-  "romanized_title": null,
+  "romanized_title": "Jeonyeokbuteo Hago Oseyo",
   "titles": [
     {
       "language": "ko",
       "title": "전역부터 하고 오세요",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -26,6 +28,15 @@
       "title": "Get Discharged First",
       "traits": [],
       "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jeonyeokbuteo Hago Oseyo",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -58,28 +69,28 @@
     }
   ],
   "description": "Jian has plenty of dating experience, but zero actual sexual experience. That's because her standards for her 'first time' are impossibly high... Constantly postponing sex always ends up getting her dumped. But did she really just sleep with her younger brother's friend-and a soldier, of no less-while drunk?\n\n\"I learn anything really fast.\"  \n\"I'll make you forget every sex you've had before.\"\n\nJian's heart starts to waver at the charm of this 'jealous, younger soldier' charging straight toward her.\n\nBut shouldn't he finish his military service first before all this?\n\n[Original Webtoon](https://ridibooks.com/books/6420000001)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85LzEvZS9kLzIvZi84LzMvZGQzMi80ZmViLzk2YmMvMTYxYmY4MTQ4N2I2",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zLzUvMS83LzYvYy81LzkvOTg3Ni80NWRmLzgyNTEvZTA4YTZmMWFjNTEy",
   "total_chapters": "10",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-10T00:42:51.652Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-16T17:50:34.503Z",
+  "last_updated_at": "2026-12-17T01:36:23.840Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Jeong Ragyo"
+    "Ra-Gyo Jeong"
   ],
   "artists": [
-    "Jeong Ragyo"
+    "Ra-Gyo Jeong"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613365",
@@ -87,7 +98,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221217,
+      "rating": null,
+      "url": "https://anilist.co/manga/221217"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "43dqlq3",
@@ -97,20 +112,37 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
     6,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7342,
+    "popularityPercentile": 0.2035,
+    "fanFavouriteDiscoveryScore": 5.2751,
+    "fanFavouriteDiscoveryPercentile": 0.2035
   }
 }

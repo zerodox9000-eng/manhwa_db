@@ -5,46 +5,50 @@
   "display_title": "New Turn",
   "mangabaka_title": "New Turn",
   "native_title": "뉴 턴",
-  "romanized_title": null,
+  "romanized_title": "New Turn",
   "titles": [
     {
       "language": "ko",
       "title": "뉴 턴",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "en",
+      "language": "ko-Latn",
       "title": "New Turn",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Lee Sak plays bass for an unknown band. Unfortunately, right before the preliminary round of a band competition, their guitarist gets injured. Just as he's about to give up on performing, Sak finds out that the guy who just moved in next door is a former member of a famous band. Seeing it as a heaven-sent opportunity, Sak asks his next-door neighbor to temporarily play guitar... only for the man he has long admired to demand a one-night stand in return. *(Source: Bomtoon, translated)*\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/newturn)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80L2QvYi9hLzIvZC83L2MvNmE5ZC80MjQ4LzhlYTcvYWFiZmM0MmU2NjVj",
+  "description": "Lee Sak plays bass for an unknown band. Unfortunately, right before the preliminary round of a band competition, their guitarist gets injured. Just as he's about to give up on performing, Sak finds out that the guy who just moved in next door is a former member of a famous band. Seeing it as a heaven-sent opportunity, Sak asks his next-door neighbor to temporarily play guitar... only for the man he has long admired to demand a one-night stand in return.",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzMvMy8yLzgvMi83L2MvMWRhMi80ZTNkL2E4ZjUvNjZlYmQ3OTExZDE2",
   "total_chapters": "4",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-08",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-09T00:42:07.760Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-16T18:07:29.309Z",
+  "last_updated_at": "2026-12-17T21:02:59.329Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Ogwang"
+    "Gwang O"
   ],
   "artists": [
-    "Ogwang"
+    "Gwang O"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613298",
@@ -52,7 +56,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221243,
+      "rating": null,
+      "url": "https://anilist.co/manga/221243"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "1gpdtw1",
@@ -63,18 +71,38 @@
   "tag_ids": [
     1381,
     1391,
+    180,
     16,
-    31
+    31,
+    27,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "27": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted",
+    "1381": "core",
+    "1391": "core"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7342,
+    "popularityPercentile": 0.2035,
+    "fanFavouriteDiscoveryScore": 5.2751,
+    "fanFavouriteDiscoveryPercentile": 0.2035
   }
 }

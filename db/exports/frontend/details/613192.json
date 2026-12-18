@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Nutty Pop Flavor",
-  "mangabaka_title": "Nutty Pop Flavor",
+  "mangabaka_title": "Naughty Pop Flavor",
   "native_title": "너티 팝 플레이버",
-  "romanized_title": null,
+  "romanized_title": "Naughty Pop Flavor",
   "titles": [
     {
       "language": "ko",
       "title": "너티 팝 플레이버",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Naughty Pop Flavor",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -22,30 +33,30 @@
       "note": null
     }
   ],
-  "description": null,
-  "cover": null,
+  "description": "**Original Webtoon :**  \n[Ridibooks](https://ridibooks.com/books/3498027251)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82LzkvOC83L2YvZS8xLzUvODFmOC80OGZiLzlmZTgvNTMzMDA2NmRlNzBj",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-12",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-08T00:42:17.827Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-16T17:33:39.204Z",
+  "last_updated_at": "2026-12-17T17:46:24.902Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Humpback Whale",
-    "Kim Salgu"
+    "Hokdeunggorae",
+    "Sal-Gu Kim"
   ],
   "artists": [
-    "2 Bap"
+    "2Bab"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613192",
@@ -53,7 +64,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221221,
+      "rating": null,
+      "url": "https://anilist.co/manga/221221"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "o1qpodx",
@@ -63,18 +78,33 @@
   },
   "tag_ids": [
     43,
+    108,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7342,
+    "popularityPercentile": 0.5019,
+    "fanFavouriteDiscoveryScore": 5.386,
+    "fanFavouriteDiscoveryPercentile": 0.4884
   }
 }

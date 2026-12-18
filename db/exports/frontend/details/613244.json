@@ -3,10 +3,26 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "I Don't Care About Faces, I Only Care About XX",
-  "mangabaka_title": "I Don't Care About Faces, I Only Care About XX",
-  "native_title": "[계략 단편선] 얼굴 안 봅니다, XX만 봅니다",
-  "romanized_title": null,
+  "mangabaka_title": "Eolgul An Bomnida, XX-man Bomnida",
+  "native_title": "얼굴 안 봅니다, XX만 봅니다",
+  "romanized_title": "Eolgul An Bomnida, XX-man Bomnida",
   "titles": [
+    {
+      "language": "ko-Latn",
+      "title": "Eolgul An Bomnida, XX-man Bomnida",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Gyeryak Danpyeonseon] Eolgul An Bomnida, XX-man Bomnida",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
     {
       "language": "en",
       "title": "I Don't Care About Faces, I Only Care About XX",
@@ -15,44 +31,52 @@
       "note": null
     },
     {
-      "language": "ko",
-      "title": "얼굴 안 봅니다, XX만 봅니다",
+      "language": "en",
+      "title": "I Don't Care About Faces, Only XX",
       "traits": [],
       "is_primary": false,
       "note": null
     },
     {
       "language": "ko",
+      "title": "얼굴 안 봅니다, XX만 봅니다",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko",
       "title": "[계략 단편선] 얼굴 안 봅니다, XX만 봅니다",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     }
   ],
-  "description": "[I don't care about your face. I only care about 'that place']\n\nEvery day at work, Marketing Team 1 Leader Han Ji-hyuk and Team 2 Leader Lee Seo-a tear each other apart as rivals. On a night when her stress reaches its boiling point, Seo-a rewrites her dating app profile. Right away, a VVIP match arrives! The man, whose face is hidden behind a mask, knows precisely the conditions Seo-a desires. For the first time, Seo-a completely loses control to a man whose face she doesn't even know, and unable to forget his body after that night, she sets up another meeting. However, there is something Seo-a does not know. The man who had been watching her secret tastes from a long time ago. And the man who wanted to conquer her more than anyone else, is smiling right beside her in the closest place possible.\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/5285003428)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lL2EvMy9hLzAvNC82L2EvMmNmNS80ZGNmL2I2ZTEvZTFlYTA2Y2RlN2Q1",
+  "description": "*Note: Part of Metatoon's Gyeryak Danpyeonseon (계략 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85LzEvNC82L2YvYy8xLzMvMDdjZC80ZjBmLzgzNmEvNWU0ZmEwMjAyMjA3",
   "total_chapters": "4",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-09T00:42:07.760Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-16T03:41:17.076Z",
+  "last_updated_at": "2026-12-17T03:44:18.174Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Kim Eol-ssu",
+    "Eol-Ssu Kim",
     "Mogege"
   ],
   "artists": [
-    "Metatoon",
     "Mungi"
   ],
   "links": {
@@ -61,7 +85,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221215,
+      "rating": null,
+      "url": "https://anilist.co/manga/221215"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "pnyss7z",
@@ -71,20 +99,37 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7342,
+    "popularityPercentile": 0.2035,
+    "fanFavouriteDiscoveryScore": 5.2751,
+    "fanFavouriteDiscoveryPercentile": 0.2035
   }
 }

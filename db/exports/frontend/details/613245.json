@@ -3,15 +3,24 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Recharging Yang Energy?!",
-  "mangabaka_title": "Recharging Yang Energy?!",
+  "mangabaka_title": "Yanggi Chungjeonhamnida?!",
   "native_title": "양기 충전합니다?!",
-  "romanized_title": null,
+  "romanized_title": "Yanggi Chungjeonhamnida?!",
   "titles": [
     {
       "language": "ko",
       "title": "양기 충전합니다?!",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Recharging My Yang Energy?!",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
@@ -20,31 +29,47 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "en",
+      "title": "Refilling My Yang Energy?!",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Yanggi Chungjeonhamnida?!",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "Seoyoung's entire family has gone missing. It has already been 5 years since she started searching for them. Never giving up on finding her family, she steps foot into Taejun's detective agency, where she has a bizarre experience.\n\n\"Why am I feeling so drawn to you?\"\n\nWhat kind of destiny is pulling these two toward each other?\n\n[Original Webtoon](https://ridibooks.com/books/2404040144)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2UvZC9iLzUvZC9hLzcvNWViMC80MmU1Lzk1YjMvZmMzYjRjODk2M2Iw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xLzkvZi84LzcvYS8yL2UvNDg4Ny80Y2Q0L2I0MDYvZmM1MTUyYjk1NTU0",
   "total_chapters": "15",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-09T00:42:07.760Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-15T03:40:48.447Z",
+  "last_updated_at": "2026-12-17T01:16:53.778Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Yeon Yoo"
+    "Yeon Yu"
   ],
   "artists": [
-    "Yeon Yoo"
+    "Yeon Yu"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613245",
@@ -52,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221216,
+      "rating": null,
+      "url": "https://anilist.co/manga/221216"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "gslpx6x",
@@ -62,19 +91,35 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7342,
+    "popularityPercentile": 0.2035,
+    "fanFavouriteDiscoveryScore": 5.2751,
+    "fanFavouriteDiscoveryPercentile": 0.2035
   }
 }

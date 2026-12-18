@@ -3,20 +3,29 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Man Next Door's Creepy Observation Log",
-  "mangabaka_title": "The Man Next Door's Creepy Observation Log",
-  "native_title": "[비밀 단편선] 옆집 남자의 음침한 관측기록",
-  "romanized_title": null,
+  "mangabaka_title": "Yeopjim Namjaui Eumchimhan Gwancheukgirok",
+  "native_title": "옆집 남자의 음침한 관측기록",
+  "romanized_title": "[Bimil Danpyeonseon] Yeopjim Namjaui Eumchimhan Gwancheukgirok",
   "titles": [
     {
       "language": "ko",
       "title": "옆집 남자의 음침한 관측기록",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[비밀 단편선] 옆집 남자의 음침한 관측기록",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Bimil Danpyeonseon] Yeopjim Namjaui Eumchimhan Gwancheukgirok",
       "traits": [],
       "is_primary": false,
       "note": null
@@ -43,6 +52,15 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "Yeopjim Namjaui Eumchimhan Gwancheukgirok",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "th",
       "title": "ความลับหลังหน้าต่างของคนข้างห้อง",
       "traits": [],
@@ -50,31 +68,30 @@
       "note": null
     }
   ],
-  "description": "\"I told you not to touch her because she's mine.\"\n\nThat night, Stella finds out.\nThat Killian had been watching her from beyond the window for a long time.\n\n\"I watched you through this window every night.\"\n\nEvery time his calloused fingertips scraped roughly against her sensitive skin, Stella's back arched, and she gasped in pleasure.\n\n\"I know you're sensitive here. I watched you through the window while you were masturbating.\"\n\nThe creepy observation was over.\nNow, it was Stella's turn to be broken within his darkness.\n\n**Original Novel:**  \n[Volume](https://ridibooks.com/books/6232000067)\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/5285003464)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83L2IvMy8xLzUvMi9iL2QvNmU0ZS80NGRkL2E3YTMvMzY4NWMwZDhiM2Yy",
+  "description": "*Note: Part of Metatoon's Bimil Danpyeonseon (비밀 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iLzUvZi9mLzUvYS84L2MvNTQ0Yi80OTVmL2FhYjQvNmFmODgwNThjNDg2",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-12T00:42:25.231Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-16T05:46:51.811Z",
+  "last_updated_at": "2026-12-17T05:47:14.529Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Coriander Jjang",
-    "Gamji Tteokji"
+    "Coriander Zzang",
+    "Gamjitteokji"
   ],
   "artists": [
-    "Jeondeung",
-    "Metatoon"
+    "Jeon-Deung"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613465",
@@ -82,7 +99,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221220,
+      "rating": null,
+      "url": "https://anilist.co/manga/221220"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "sllh190",
@@ -92,20 +113,37 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "unweighted",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7342,
+    "popularityPercentile": 0.2035,
+    "fanFavouriteDiscoveryScore": 5.2751,
+    "fanFavouriteDiscoveryPercentile": 0.2035
   }
 }
