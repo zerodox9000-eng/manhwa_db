@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Unless You Are In a Dress, I Won't Like It?!",
-  "mangabaka_title": "Unless You Are In a Dress, I Won't Like It?!",
+  "mangabaka_title": "Deureseuga Animyeon Sireo?!",
   "native_title": "드레스가 아니면 싫어?!",
-  "romanized_title": null,
+  "romanized_title": "Deureseuga Animyeon Sireo?!",
   "titles": [
     {
       "language": "ko",
       "title": "드레스가 아니면 싫어?!",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Deureseuga Animyeon Sireo?!",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -36,7 +47,7 @@
       "note": null
     }
   ],
-  "description": "“I want to see a man in a dress!”\n\nRockmi, a BL webtoon writer specializing in cross-dressing, has been drawing only men in dresses for 10 years.\nYeongrang, a neighbor, goes straight to Rokmi without hesitation.\n\n**Original Webtoon:**  \n[Bomtoon](https://bomtoon.com/comic/ep_list/nodress_no), [Lezhin](https://www.lezhin.com/ko/comic/nodress_no), [MrBlue](https://www.mrblue.com/webtoon/wt_000068898), [Naver Series](https://series.naver.com/comic/detail.series?productNo=12350135), [BookCube](https://www.bookcube.com/toon/detail.asp?webtoon_num=260373), [KakaoPage](https://page.kakao.com/content/71337128)",
+  "description": "*“I want to see a man in a dress!”* \n\nRockmi, a BL webtoon writer specializing in cross-dressing, has been drawing only men in dresses for 10 years. Yeongrang, a neighbor, goes straight to Rokmi without hesitation.",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mLzMvMy9iLzUvZC85L2YvYTJiMC80ZDRkLzgwNjkvYjVjOGM4YWRjYmE4",
   "total_chapters": "39",
   "status": "completed",
@@ -44,14 +55,14 @@
   "is_licensed": false,
   "year": 2023,
   "published": {
-    "start_date": "2023-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2023-11-01",
+    "end_date": "2024-06-16",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:46:39.153Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-11-24T03:37:42.005Z",
+  "last_updated_at": "2026-12-18T20:47:43.884Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -66,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221295,
+      "rating": null,
+      "url": "https://anilist.co/manga/221295"
+    },
     "animeplanet": {
       "id": "unless-you-are-in-a-dress-i-wont-like-it",
       "rating": null,
@@ -89,15 +104,27 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7231,
+    "popularityPercentile": 0.156,
+    "fanFavouriteDiscoveryScore": 5.2558,
+    "fanFavouriteDiscoveryPercentile": 0.156
   },
   "context": {
     "primaryProfile": "modern-korea",

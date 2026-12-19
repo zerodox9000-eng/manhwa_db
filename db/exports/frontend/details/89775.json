@@ -2,49 +2,53 @@
   "id": 89775,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Gonggam.jpg",
+  "display_title": "Empathy.jpg",
   "mangabaka_title": "Gonggam.jpg",
   "native_title": "공감.jpg",
-  "romanized_title": null,
+  "romanized_title": "Gonggam.jpg",
   "titles": [
     {
       "language": "en",
       "title": "Empathy.jpg",
       "traits": [],
-      "is_primary": false,
+      "is_primary": true,
       "note": null
     },
     {
-      "language": "en",
+      "language": "ko-Latn",
       "title": "Gonggam.jpg",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "공감.jpg",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=686911), [Naver Series](https://series.naver.com/comic/detail.series?productNo=10936869)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2IvMy81LzAvYy9lLzgvN2ExZi80NWVjL2EzNzEvOGEyYTQyOTU2Yjdl",
-  "total_chapters": null,
-  "status": "unknown",
+  "total_chapters": "108",
+  "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2016,
   "published": {
-    "start_date": "2016-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2016-10-17",
+    "end_date": "2017-10-27",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:38:39.046Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-06-10T21:38:34.772Z",
+  "last_updated_at": "2026-12-18T20:57:32.439Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221275,
+      "rating": null,
+      "url": "https://anilist.co/manga/221275"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "n040skl",
@@ -69,18 +77,26 @@
   },
   "tag_ids": [
     38,
+    6,
     31
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "31": "defining",
+    "38": "defining"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7231,
+    "popularityPercentile": 0.156,
+    "fanFavouriteDiscoveryScore": 5.2558,
+    "fanFavouriteDiscoveryPercentile": 0.156
   },
   "context": {
     "primaryProfile": "modern-korea",
