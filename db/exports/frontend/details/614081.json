@@ -3,15 +3,31 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "A Nonchalant Lie",
-  "mangabaka_title": "A Nonchalant Lie",
-  "native_title": null,
-  "romanized_title": null,
+  "mangabaka_title": "Taeyeonhan Geojinmal",
+  "native_title": "태연한 거짓말",
+  "romanized_title": "Taeyeonhan Geojinmal",
   "titles": [
     {
       "language": "ko",
       "title": "태연한 거짓말",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "A Calm Lie",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "A Casual Lie",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
@@ -23,32 +39,49 @@
     },
     {
       "language": "en",
+      "title": "An Unperturbed Lie",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
       "title": "Calm Lies",
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Taeyeonhan Geojinmal",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": "Original Webtoon:  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=858749), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14944421)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kLzMvOC9kLzkvMy85LzMvZWFhZi80YjE5L2JhNDgvZDg5MTcxOTc0MzI4",
+  "description": "*(This story is part of TK Group universum and chronologically happens before [\"Iseop's Romance\"](https://www.mangaupdates.com/series/defd516/iseop-s-romance))*\n\n**Original Novel:**  \n**R15:** [Chapters](https://series.naver.com/novel/detail.series?productNo=4475820)  \n**R19:** [Volumes](https://series.naver.com/novel/detail.series?productNo=4488443), [Volumes (Re-Cover Edition)](https://series.naver.com/novel/detail.series?productNo=12997640), [Side Story](https://series.naver.com/novel/detail.series?productNo=6460423)\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=858749), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14944421)\n\n*The manhwa covers R15 version of the novel.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lLzcvOC8wLzMvNy9lLzYvNTM0MC80ZDc0LzhhYzAvNzAyZWE3NjdmOGMw",
   "total_chapters": "6",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-18",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-19T00:42:52.418Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-18T22:21:32.567Z",
+  "last_updated_at": "2026-12-19T22:22:21.429Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Kim Un-hee"
+    "Eon-Hee Kim",
+    "Eon-Hee Kim"
   ],
   "artists": [
     "RR"
@@ -59,7 +92,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221289,
+      "rating": null,
+      "url": "https://anilist.co/manga/221289"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "6x70egh",
@@ -69,18 +106,35 @@
   },
   "tag_ids": [
     43,
+    7549,
+    108,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
-    "popularity": null,
-    "favourites": null,
+    "popularity": 17,
+    "favourites": 1,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 5.8824,
+    "fanRatioPercentile": 98.5901,
+    "popularityPercentile": 9.815,
+    "fanFavouriteDiscoveryScore": 29.5469,
+    "fanFavouriteDiscoveryPercentile": 31.8918
   }
 }

@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "A Crocodile Lives in the Swamp",
-  "mangabaka_title": "A Crocodile Lives in the Swamp",
+  "mangabaka_title": "Neupeneun Ageoga Sanda",
   "native_title": "늪에는 악어가 산다",
-  "romanized_title": null,
+  "romanized_title": "Neupeneun Ageoga Sanda",
   "titles": [
     {
       "language": "ko",
       "title": "늪에는 악어가 산다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,32 +22,48 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "en",
+      "title": "Crocodiles Live in the Swamp",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Neupeneun Ageoga Sanda",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "**Original Webtoon :**  \n[Ridibooks](https://ridibooks.com/books/297094130)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzMvYy8yL2QvNC9hLzYvMTdlOC80NjZlL2FkMzkvMTgyNDM3MWIwMjYy",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lL2MvZC9lLzMvYy83LzkvMzZjYS80N2Q3LzgwZGEvZmM4NTc4NzRjY2Q2",
   "total_chapters": null,
   "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-16",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-01T00:42:33.906Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-18T19:09:55.430Z",
+  "last_updated_at": "2026-12-19T19:13:54.819Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "ANJI (ii)",
+    "ANJI",
     "Hamchorong"
   ],
   "artists": [
-    "Io (이오)"
+    "O Lee"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612488",
@@ -53,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221310,
+      "rating": null,
+      "url": "https://anilist.co/manga/221310"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "ah2tyv0",
@@ -63,20 +85,37 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7323,
+    "popularityPercentile": 0.1695,
+    "fanFavouriteDiscoveryScore": 5.2622,
+    "fanFavouriteDiscoveryPercentile": 0.1695
   }
 }

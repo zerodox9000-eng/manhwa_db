@@ -11,6 +11,55 @@
       "language": "ko",
       "title": "전지적 1인칭 시점",
       "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "tr",
+      "title": "Bilge Anlatıcının Bakış Açısı",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "vi",
+      "title": "Góc Nhìn Ngôi Thứ Nhất Toàn Tri",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "vi",
+      "title": "Góc Nhìn Thứ Nhất Toàn Tri",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "tr",
+      "title": "Her Şeyi Bilen Birinci Şahıs Bakış Açısı",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Omniscient 1st Person's Viewpoint",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Omniscient First-Person's Perspective",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Omniscient First-Person's Point of View",
+      "traits": [],
       "is_primary": false,
       "note": null
     },
@@ -22,7 +71,42 @@
       "note": null
     },
     {
-      "language": "ko-Latn",
+      "language": "en",
+      "title": "Omniscient First Person View",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "pt-br",
+      "title": "Ponto de Vista Omnisciente em Primeira Pessoa",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "pt-br",
+      "title": "Ponto de Vista Onisciente em Primeira Pessoa",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "es",
+      "title": "Punto de Vista en Primera Persona Omnisciente",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "id",
+      "title": "Sudut Pandang Orang Pertama Mahatahu",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ja-Latn",
       "title": "Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou",
       "traits": [
         "native"
@@ -31,11 +115,60 @@
       "note": null
     },
     {
-      "language": "ko",
+      "language": "ru",
+      "title": "Всеведущий вид от первого лица",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ru",
+      "title": "Как выживает всеведущий телепат",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ru",
+      "title": "Точка зрения всеведущего от первого лица",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ar",
+      "title": "وجهة نظر المتكلم العليم",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "th",
+      "title": "วิธีเอาตัวรอดของนักอ่านใจผู้รอบรู้",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ja",
       "title": "全知的な読心術師が生き残る方法",
       "traits": [
         "native"
       ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ja",
+      "title": "全知的一人称視点",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "zh",
+      "title": "全知第一人称视角",
+      "traits": [],
       "is_primary": true,
       "note": null
     }
@@ -55,7 +188,7 @@
   },
   "first_seen_at": "2026-12-18T00:42:26.403Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-17T17:26:25.286Z",
+  "last_updated_at": "2026-12-19T18:36:15.228Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -73,23 +206,39 @@
   "source": {
     "anilist": {
       "id": 221242,
-      "rating": null,
+      "rating": 68,
       "url": "https://anilist.co/manga/221242"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "9ghy2ir",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/9ghy2ir"
+    }
   },
   "tag_ids": [
+    38,
     7550,
     36,
     94,
+    22,
+    39,
+    37,
+    6,
+    32,
     93,
     57,
     428
   ],
   "spoiler_tag_ids": [],
   "tag_weights": {
+    "6": "defining",
+    "22": "defining",
+    "32": "defining",
     "36": "defining",
+    "37": "defining",
+    "38": "defining",
+    "39": "defining",
     "57": "unweighted",
     "93": "unweighted",
     "94": "incidental",
@@ -97,15 +246,15 @@
     "7550": "incidental"
   },
   "stats": {
-    "popularity": 52,
-    "favourites": null,
-    "meanScore": null
+    "popularity": 119,
+    "favourites": 1,
+    "meanScore": 68
   },
   "analytics": {
-    "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.7231,
-    "popularityPercentile": 25.3051,
-    "fanFavouriteDiscoveryScore": 19.9204,
-    "fanFavouriteDiscoveryPercentile": 21.6707
+    "fanFavouriteRaw": 0.8403,
+    "fanRatioPercentile": 45.4823,
+    "popularityPercentile": 39.6394,
+    "fanFavouriteDiscoveryScore": 38.072,
+    "fanFavouriteDiscoveryPercentile": 42.5337
   }
 }

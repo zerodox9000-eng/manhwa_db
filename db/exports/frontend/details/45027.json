@@ -34,13 +34,6 @@
     },
     {
       "language": "en",
-      "title": "Dahaeng Inji Bulhaeng Inji",
-      "traits": [],
-      "is_primary": false,
-      "note": null
-    },
-    {
-      "language": "en",
       "title": "For Better and For Worse",
       "traits": [],
       "is_primary": false,
@@ -59,7 +52,7 @@
       "language": "es",
       "title": "Fortuna o aflicción?",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -72,7 +65,9 @@
     {
       "language": "de",
       "title": "Glück und Glas",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -107,14 +102,18 @@
     {
       "language": "es",
       "title": "Para bien o para mal",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "fr",
-      "title": "Quitte ou double ?",
-      "traits": [],
+      "title": "Quitte ou Double ?",
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -127,8 +126,19 @@
     },
     {
       "language": "ru",
-      "title": "К худу или к добру?",
-      "traits": [],
+      "title": "К добру или к худу",
+      "traits": [
+        "official"
+      ],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ru",
+      "title": "К худу или к добру",
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -154,28 +164,34 @@
       "note": null
     },
     {
-      "language": "zh",
+      "language": "zh-Hans",
       "title": "幸运还是不幸",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "zh-Hant",
       "title": "是幸運，還是不幸",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ja",
       "title": "脇役の私が妻になりました",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "The spunky Lady Dillion didn't realize she was the villain of a romance novel until she encounters Marquess Cedric. Seeing him jogs a dormant memory of the novel's plot, in which her beloved younger sister dies in childbirth after marrying Cedric. Determined to prevent this, Dillion marries him herself, but what fate awaits her when she knows he's meant to fall in love with the real female lead later? In this marriage of convenience, it seems nothing turns out quite how either of them expects...\n\n(Source: Tapas)\n\n*Note: Includes 19 extra chapters.*",
+  "description": "The spunky Lady Dillon didn't realize she was the villain of a romance novel until she encounters Marquess Cedric. Seeing him jogs a dormant memory of the novel's plot, in which her beloved younger sister dies in childbirth after marrying Cedric. Determined to prevent this, Dillon marries him herself, but what fate awaits her when she knows he's meant to fall in love with the real female lead later? In this marriage of convenience, it seems nothing turns out quite how either of them expects...\n\n_Source: Tapas_\n\n## Notes\n\nChapter count includes a prologue and 18 side stories.",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83LzAvMS9lLzAvYS9jLzMvZTNkMy80NDU2L2FjNmIvNjI3MWRhZDA5NDkx",
   "total_chapters": "134",
   "status": "completed",
@@ -190,7 +206,7 @@
   },
   "first_seen_at": "2026-06-10T15:42:16.185Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-18T04:53:54.798Z",
+  "last_updated_at": "2026-12-19T07:14:30.645Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -337,16 +353,16 @@
     "7549": "core"
   },
   "stats": {
-    "popularity": 8283,
+    "popularity": 8286,
     "favourites": 313,
     "meanScore": 79
   },
   "analytics": {
-    "fanFavouriteRaw": 3.7788,
-    "fanRatioPercentile": 94.901,
-    "popularityPercentile": 97.4369,
-    "fanFavouriteDiscoveryScore": 94.7517,
-    "fanFavouriteDiscoveryPercentile": 97.3352
+    "fanFavouriteRaw": 3.7775,
+    "fanRatioPercentile": 94.896,
+    "popularityPercentile": 97.431,
+    "fanFavouriteDiscoveryScore": 94.7466,
+    "fanFavouriteDiscoveryPercentile": 97.3226
   },
   "context": {
     "primaryProfile": "euro-fantasy",

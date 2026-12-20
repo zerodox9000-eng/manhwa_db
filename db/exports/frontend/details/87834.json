@@ -85,7 +85,7 @@
   },
   "first_seen_at": "2026-06-10T15:42:16.185Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-18T16:04:35.589Z",
+  "last_updated_at": "2026-12-19T08:47:05.991Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -185,7 +185,10 @@
     1,
     14,
     41,
+    100,
+    665,
     1550,
+    99,
     547,
     180,
     16,
@@ -201,6 +204,7 @@
     9,
     619,
     830,
+    262,
     132,
     93,
     57,
@@ -210,7 +214,9 @@
   "spoiler_tag_ids": [
     732,
     3018,
-    509
+    509,
+    665,
+    99
   ],
   "tag_weights": {
     "1": "unweighted",
@@ -223,6 +229,8 @@
     "57": "unweighted",
     "58": "unweighted",
     "93": "unweighted",
+    "99": "incidental",
+    "100": "incidental",
     "106": "recurrent",
     "117": "unweighted",
     "132": "recurrent",
@@ -230,6 +238,7 @@
     "180": "core",
     "228": "defining",
     "246": "defining",
+    "262": "incidental",
     "285": "core",
     "313": "defining",
     "326": "recurrent",
@@ -242,6 +251,7 @@
     "619": "recurrent",
     "654": "defining",
     "663": "defining",
+    "665": "incidental",
     "676": "unweighted",
     "732": "recurrent",
     "776": "unweighted",
@@ -300,16 +310,16 @@
     "7550": "recurrent"
   },
   "stats": {
-    "popularity": 1572,
+    "popularity": 1575,
     "favourites": 42,
     "meanScore": 77
   },
   "analytics": {
-    "fanFavouriteRaw": 2.6718,
-    "fanRatioPercentile": 88.3103,
-    "popularityPercentile": 85.3607,
-    "fanFavouriteDiscoveryScore": 87.9313,
-    "fanFavouriteDiscoveryPercentile": 92.9007
+    "fanFavouriteRaw": 2.6667,
+    "fanRatioPercentile": 88.2871,
+    "popularityPercentile": 85.3792,
+    "fanFavouriteDiscoveryScore": 87.9088,
+    "fanFavouriteDiscoveryPercentile": 92.9031
   },
   "context": {
     "primaryProfile": "sci-fi-business-regression",
