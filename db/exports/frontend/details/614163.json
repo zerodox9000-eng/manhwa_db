@@ -2,15 +2,26 @@
   "id": 614163,
   "state": "active",
   "type": "manhwa",
-  "display_title": "The Troublemaker Daughter of the Grand Duke Wants to Live Alone",
-  "mangabaka_title": "The Troublemaker Daughter of the Grand Duke Wants to Live Alone",
+  "display_title": "The Grand Duke’s Troublesome Daughter Wants to Live Alone",
+  "mangabaka_title": "Daegongga Minpye Yeongaeneun Honja Salgo Sipseumnida",
   "native_title": "대공가 민폐 영애는 혼자 살고 싶습니다",
-  "romanized_title": null,
+  "romanized_title": "Daegongga Minpye Yeongaeneun Honja Salgo Sipseumnida",
   "titles": [
     {
       "language": "ko",
       "title": "대공가 민폐 영애는 혼자 살고 싶습니다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Daegongga Minpye Yeongaeneun Honja Salgo Sipseumnida",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -18,14 +29,14 @@
       "language": "en",
       "title": "The Grand Duke’s Troublesome Daughter Wants to Live Alone",
       "traits": [],
-      "is_primary": false,
+      "is_primary": true,
       "note": null
     },
     {
       "language": "en",
-      "title": "The Troublemaker Daughter of the Grand Duke Wants to Live Alone",
+      "title": "The Troublemaker Daughter of the Grand Duke Wants To Live Alone",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     }
   ],
@@ -44,15 +55,15 @@
   },
   "first_seen_at": "2026-12-20T00:43:09.903Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-20T19:57:21.304Z",
+  "last_updated_at": "2026-12-21T20:02:03.811Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "seseo",
-    "Yoon Roche"
+    "Ro-Che Yun",
+    "Seseo"
   ],
   "artists": [
-    "Helpmming"
+    "Hemmi"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/614163",
@@ -60,34 +71,65 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221376,
+      "rating": null,
+      "url": "https://anilist.co/manga/221376"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "gi9qzvd",
-      "rating": null,
+      "rating": 63,
       "url": "https://www.mangaupdates.com/series/gi9qzvd"
     }
   },
   "tag_ids": [
     40,
+    7549,
     2097,
+    108,
     36,
     642,
     6,
     31,
+    742,
     9,
     7239,
-    3845
+    282,
+    3845,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "unweighted",
+    "9": "defining",
+    "31": "unweighted",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "282": "unweighted",
+    "428": "unweighted",
+    "642": "unweighted",
+    "742": "incidental",
+    "2097": "unweighted",
+    "3845": "unweighted",
+    "7239": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 6,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 80
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7439,
+    "popularityPercentile": 2.4458,
+    "fanFavouriteDiscoveryScore": 6.1569,
+    "fanFavouriteDiscoveryPercentile": 2.2629
   }
 }

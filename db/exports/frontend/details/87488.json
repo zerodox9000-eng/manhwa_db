@@ -57,7 +57,7 @@
   },
   "first_seen_at": "2026-06-10T15:48:24.821Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-20T10:17:29.459Z",
+  "last_updated_at": "2026-12-21T23:24:36.821Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -128,6 +128,7 @@
     14,
     665,
     303,
+    369,
     180,
     1947,
     16,
@@ -137,6 +138,7 @@
     1002,
     2014,
     9,
+    226,
     42,
     30,
     470,
@@ -148,7 +150,10 @@
     428,
     7332
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    369,
+    226
+  ],
   "tag_weights": {
     "9": "defining",
     "14": "unweighted",
@@ -164,9 +169,11 @@
     "107": "unweighted",
     "158": "incidental",
     "180": "core",
+    "226": "incidental",
     "257": "core",
     "303": "incidental",
     "326": "defining",
+    "369": "incidental",
     "382": "incidental",
     "428": "unweighted",
     "470": "core",
@@ -207,16 +214,16 @@
     "7550": "defining"
   },
   "stats": {
-    "popularity": 1443,
+    "popularity": 1448,
     "favourites": 33,
     "meanScore": 72
   },
   "analytics": {
-    "fanFavouriteRaw": 2.2869,
-    "fanRatioPercentile": 83.5175,
-    "popularityPercentile": 84.2765,
-    "fanFavouriteDiscoveryScore": 83.1253,
-    "fanFavouriteDiscoveryPercentile": 89.2985
+    "fanFavouriteRaw": 2.279,
+    "fanRatioPercentile": 83.4417,
+    "popularityPercentile": 84.3157,
+    "fanFavouriteDiscoveryScore": 83.0512,
+    "fanFavouriteDiscoveryPercentile": 89.2615
   },
   "context": {
     "primaryProfile": "sports-career",

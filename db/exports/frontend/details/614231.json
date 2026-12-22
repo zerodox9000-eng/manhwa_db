@@ -3,10 +3,26 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Is It Possible for Friends to Do XX?",
-  "mangabaka_title": "Is It Possible for Friends to Do XX?",
-  "native_title": null,
-  "romanized_title": null,
+  "mangabaka_title": "Chingukkiri XX-do Ganeunghalkkayo?",
+  "native_title": "친구끼리 XX도 가능할까요?",
+  "romanized_title": "Chingukkiri XX-do Ganeunghalkkayo?",
   "titles": [
+    {
+      "language": "en",
+      "title": "Can Friends Do XX Too?",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Chingukkiri XX-do Ganeunghalkkayo?",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
     {
       "language": "en",
       "title": "Is It Possible for Friends to Do XX?",
@@ -17,31 +33,34 @@
     {
       "language": "ko",
       "title": "친구끼리 XX도 가능할까요?",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "**Original Webtoon :**  \n[Ridibooks](https://ridibooks.com/books/297094252)",
-  "cover": null,
-  "total_chapters": null,
-  "status": "unknown",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zLzkvZi9lLzEvYi84L2MvZWJiNC80Y2NkLzkzMTUvNzRlMWUxZTI2OWUx",
+  "total_chapters": "8",
+  "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-21T00:42:08.340Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-20T16:36:35.893Z",
+  "last_updated_at": "2026-12-21T16:38:01.191Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Min Yeo-Ro"
+    "xod",
+    "Yeo-Ro Min"
   ],
   "artists": [
     "xod"
@@ -52,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221374,
+      "rating": null,
+      "url": "https://anilist.co/manga/221374"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "zq20fw7",
@@ -66,14 +89,21 @@
     9
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7439,
+    "popularityPercentile": 0.1626,
+    "fanFavouriteDiscoveryScore": 5.2616,
+    "fanFavouriteDiscoveryPercentile": 0.1626
   }
 }

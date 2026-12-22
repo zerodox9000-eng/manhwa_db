@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "For the Gold Medal",
-  "mangabaka_title": "For the Gold Medal",
+  "mangabaka_title": "Geummedareul Wihayeo",
   "native_title": "금메달을 위하여",
-  "romanized_title": null,
+  "romanized_title": "Geummedareul Wihayeo",
   "titles": [
     {
       "language": "ko",
       "title": "금메달을 위하여",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,30 +22,38 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Geummedareul Wihayeo",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "**Original Webtoon :**  \n[Ridibooks](https://ridibooks.com/books/5285003471)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jL2MvYi84L2YvYi81LzgvNjMwZC80ZTQ2LzgxOWQvMzE4NDljY2NmOGQ5",
-  "total_chapters": null,
-  "status": "completed",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zL2EvNy82L2UvMi8yL2YvYTM4Yi80NDc2L2FjNjEvODg4NTRjMjNiMGQ5",
+  "total_chapters": "10",
+  "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-01T00:42:33.906Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-20T19:27:32.242Z",
+  "last_updated_at": "2026-12-21T19:30:32.640Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Ajikbee",
-    "Hanbal",
-    "Metatoon"
+    "Ajikbi",
+    "Bal Han"
   ],
   "artists": [
     "Ogok"
@@ -54,7 +64,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221371,
+      "rating": null,
+      "url": "https://anilist.co/manga/221371"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "fvu6j4l",
@@ -64,20 +78,37 @@
   },
   "tag_ids": [
     43,
+    108,
     41,
     6,
     9,
-    30
+    30,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "30": "defining",
+    "41": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7439,
+    "popularityPercentile": 0.1626,
+    "fanFavouriteDiscoveryScore": 5.2616,
+    "fanFavouriteDiscoveryPercentile": 0.1626
   }
 }
