@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Inheriting the Bride",
-  "mangabaka_title": "Inheriting the Bride",
+  "mangabaka_title": "Sinbureul Mullyeobadatda",
   "native_title": "신부를 물려받았다",
-  "romanized_title": null,
+  "romanized_title": "Sinbureul Mullyeobadatda",
   "titles": [
     {
       "language": "ko",
       "title": "신부를 물려받았다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,24 +22,33 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Sinbureul Mullyeobadatda",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": null,
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9hLzkvOS81LzkvZC80LzUvM2NhNS80YjNmL2EzNjUvNjgxNDFlODU3YjVm",
+  "description": "**Original Webtoon :**  \n[Ridibooks](https://ridibooks.com/books/6431000001)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xL2MvNi9iLzYvOS84LzgvZWFkYS80MDNmL2FhMzkvNjAwZWUxNDlkZDNk",
   "total_chapters": null,
   "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-21",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-01T00:42:33.906Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-21T19:30:29.345Z",
+  "last_updated_at": "2026-12-22T19:32:14.809Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221420,
+      "rating": null,
+      "url": "https://anilist.co/manga/221420"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "qg1ux51",
@@ -62,20 +77,37 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7417,
+    "popularityPercentile": 0.149,
+    "fanFavouriteDiscoveryScore": 5.2562,
+    "fanFavouriteDiscoveryPercentile": 0.149
   }
 }
