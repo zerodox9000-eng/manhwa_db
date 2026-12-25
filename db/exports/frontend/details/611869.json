@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Are You Saying I'm Going to Become the Favorite Daughter-in-Law?",
-  "mangabaka_title": "Are You Saying I'm Going to Become the Favorite Daughter-in-Law?",
+  "mangabaka_title": "Choeaeui Myeoneuriga Doel Yejeongiragoyo?",
   "native_title": "최애의 며느리가 될 예정이라고요?",
-  "romanized_title": null,
+  "romanized_title": "Choeaeui Myeoneuriga Doel Yejeongiragoyo?",
   "titles": [
     {
       "language": "ko",
       "title": "최애의 며느리가 될 예정이라고요?",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -18,6 +20,15 @@
       "language": "en",
       "title": "Are You Saying I'm Going to Become the Favorite Daughter-in-Law?",
       "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Choeaeui Myeoneuriga Doel Yejeongiragoyo?",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,26 +41,26 @@
     }
   ],
   "description": "I found myself reincarnated into a spin-off where my favorite character from the novel dies and her son becomes the male lead.\n\nOf all things, I’ve possessed the villainess who dies a wicked death by execution, the fiancée of the male lead, Lyla Brilston! The only fortunate thing is that it’s still the male lead’s childhood.\n\n“I refuse to die like this! First, I’ll crush my death flag and then try to save the life of my favorite character!”\n\nBy using information from the book, I managed to assist the Northern Alliance and befriended the male lead, who was as icy as a spear.\n\nUnlike the original Lyla, I even gained special abilities and intended to peacefully indulge in fandom….. until suddenly, the male lead starts interfering with my fangirling?!\n\n*\n\nAfter the coming-of-age ceremony and meeting the female lead of the spin-off, it seems it’s my turn to step back, so I offered a divorce decree to Calix. His eyes grew cold at the sight of the divorce decree.\n\n“Divorce? Who decided that?”\n\n“We were engaged, remember?”\n\nCalix ominously froze the divorce decree before burning it again. The divorce decree vanished like an illusion.\n\n“So, you’re just going to leave me and go to someone else? You'd rather fawn over our mother? Go ahead. I have no intention of letting you go.”\n\nThe only thought that came to mind at the sight of Calix’s persistent gaze was one. It seemed that I had twisted the original story too much, causing the male lead to seem subtly insane.\n\n**Original Webtoon:**    \n[KakaoPage](https://page.kakao.com/content/71339579/)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iL2UvNC84LzUvOC81LzgvNjE3YS80MTdlL2I5NzgvZWJhMTFjYjBlNTZm",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82LzcvZC83L2EvNi9iL2UvZGY5NS80MjQxL2FjMzUvYjI3OGRjYjNmYjJk",
   "total_chapters": "23",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-23",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-24T01:50:16.439Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-23T19:45:13.418Z",
+  "last_updated_at": "2026-12-24T19:45:22.715Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Jang Won-Cheon",
-    "Marmelo"
+    "Marmelo",
+    "Won-Cheon Jang"
   ],
   "artists": [
     "Massi"
@@ -60,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221522,
+      "rating": null,
+      "url": "https://anilist.co/manga/221522"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "skusq2a",
@@ -70,18 +85,35 @@
   },
   "tag_ids": [
     40,
+    7549,
+    108,
     36,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7579,
+    "popularityPercentile": 0.176,
+    "fanFavouriteDiscoveryScore": 5.2687,
+    "fanFavouriteDiscoveryPercentile": 0.176
   }
 }

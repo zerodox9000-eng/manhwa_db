@@ -26,17 +26,19 @@
       "note": null
     },
     {
-      "language": "en",
-      "title": "Bukbu Gongjak-nim-eul Yuhok Hagetseumnida",
-      "traits": [],
-      "is_primary": false,
-      "note": null
-    },
-    {
       "language": "ko-Latn",
       "title": "Bukbu Gongjangnimeul Yuhokagetseumnida",
       "traits": [
         "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "id",
+      "title": "Charming the Duke of the North",
+      "traits": [
+        "official"
       ],
       "is_primary": true,
       "note": null
@@ -74,7 +76,9 @@
     {
       "language": "fr",
       "title": "Je vais séduire le Duc du Nord",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -102,7 +106,9 @@
     {
       "language": "de",
       "title": "Wie ich den Herzog des Nordens verführte",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -123,14 +129,18 @@
     {
       "language": "th",
       "title": "ฉันจะจีบท่านดยุกแดนเหนือ",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ja",
       "title": "北部公爵を誘惑します",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -138,7 +148,7 @@
       "language": "zh-Hant",
       "title": "我要誘惑北部公爵！",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -156,17 +166,21 @@
       "note": null
     },
     {
-      "language": "zh",
+      "language": "zh-Hans",
       "title": "诱惑北部公爵",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "zh-Hant",
       "title": "魅惑北方公爵",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     }
   ],
@@ -185,7 +199,7 @@
   },
   "first_seen_at": "2026-06-10T15:45:01.172Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-23T12:39:22.637Z",
+  "last_updated_at": "2026-12-24T03:42:38.881Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -229,7 +243,6 @@
     827,
     313,
     1456,
-    1466,
     1459,
     1379,
     1059,
@@ -237,25 +250,17 @@
     692,
     72,
     68,
-    2993,
     3542,
-    3983,
-    59,
     2180,
-    577,
     1107,
-    2155,
     2169,
-    2139,
     843,
     659,
     2422,
     2409,
     590,
     2484,
-    2026,
     2577,
-    2398,
     67,
     7549,
     902,
@@ -264,19 +269,16 @@
     405,
     336,
     2096,
-    3182,
     3110,
     1825,
     3514,
     260,
     653,
-    3356,
     889,
     998,
     1099,
     855,
     357,
-    2918,
     1680,
     108,
     622,
@@ -284,7 +286,6 @@
     3263,
     3055,
     450,
-    771,
     36,
     94,
     635,
@@ -311,7 +312,6 @@
     121
   ],
   "spoiler_tag_ids": [
-    3356,
     3216,
     3055
   ],
@@ -323,7 +323,6 @@
     "36": "defining",
     "43": "defining",
     "57": "unweighted",
-    "59": "unweighted",
     "67": "defining",
     "68": "core",
     "72": "defining",
@@ -348,7 +347,6 @@
     "428": "unweighted",
     "450": "defining",
     "467": "defining",
-    "577": "unweighted",
     "590": "core",
     "622": "defining",
     "635": "core",
@@ -357,7 +355,6 @@
     "673": "defining",
     "690": "defining",
     "692": "core",
-    "771": "unweighted",
     "827": "unweighted",
     "843": "core",
     "855": "core",
@@ -373,50 +370,40 @@
     "1379": "recurrent",
     "1456": "recurrent",
     "1459": "recurrent",
-    "1466": "unweighted",
     "1680": "defining",
     "1825": "defining",
-    "2026": "unweighted",
     "2096": "defining",
-    "2139": "unweighted",
-    "2155": "unweighted",
     "2169": "core",
     "2180": "core",
-    "2398": "unweighted",
     "2409": "defining",
     "2422": "core",
     "2484": "defining",
     "2577": "core",
-    "2918": "unweighted",
     "2988": "recurrent",
-    "2993": "unweighted",
     "3055": "core",
     "3080": "recurrent",
     "3110": "defining",
-    "3182": "unweighted",
     "3216": "recurrent",
     "3263": "unweighted",
     "3327": "recurrent",
-    "3356": "unweighted",
     "3514": "defining",
     "3542": "defining",
     "3976": "defining",
-    "3983": "unweighted",
     "3985": "recurrent",
     "7332": "unweighted",
     "7549": "defining"
   },
   "stats": {
-    "popularity": 8806,
-    "favourites": 252,
+    "popularity": 8812,
+    "favourites": 253,
     "meanScore": 75
   },
   "analytics": {
-    "fanFavouriteRaw": 2.8617,
-    "fanRatioPercentile": 90.1314,
-    "popularityPercentile": 97.6294,
-    "fanFavouriteDiscoveryScore": 89.9919,
-    "fanFavouriteDiscoveryPercentile": 94.2021
+    "fanFavouriteRaw": 2.8711,
+    "fanRatioPercentile": 90.2247,
+    "popularityPercentile": 97.6307,
+    "fanFavouriteDiscoveryScore": 90.0851,
+    "fanFavouriteDiscoveryPercentile": 94.2459
   },
   "context": {
     "primaryProfile": "business-career-regression",

@@ -2,7 +2,7 @@
   "id": 599461,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Oekjyeo Terrarium",
+  "display_title": "Alien Terrarium",
   "mangabaka_title": "Oekjyeo Terrarium",
   "native_title": "왹져 테라리움",
   "romanized_title": "Oekjyeo Terrarium",
@@ -17,6 +17,13 @@
       "note": null
     },
     {
+      "language": "en",
+      "title": "Alien Terrarium",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "ko-Latn",
       "title": "Oekjyeo Terrarium",
       "traits": [
@@ -27,7 +34,7 @@
     }
   ],
   "description": "**Original Webtoon:**  \nMrBlue",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mL2IvMy9iLzQvMy85LzMvOGFhZS80YjM3LzljOTEvMzBhM2Y1NTZlODg3",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iL2IvYy9lLzcvNC9lLzYvMjhlYi80ZDM2Lzg2NDEvZDY5ZWViNzBmNGQ3",
   "total_chapters": null,
   "status": "releasing",
   "content_rating": "erotica",
@@ -41,7 +48,7 @@
   },
   "first_seen_at": "2026-08-11T02:45:55.739Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-23T23:03:11.928Z",
+  "last_updated_at": "2026-12-24T23:01:05.252Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -69,16 +76,24 @@
     }
   },
   "tag_ids": [
+    36,
     180,
     1947,
     16,
-    57
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
   "tag_weights": {
+    "9": "defining",
     "16": "defining",
+    "36": "defining",
     "57": "unweighted",
+    "93": "unweighted",
     "180": "incidental",
+    "428": "unweighted",
     "1947": "core"
   },
   "stats": {
@@ -88,9 +103,9 @@
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.735,
-    "popularityPercentile": 13.1062,
-    "fanFavouriteDiscoveryScore": 11.7913,
-    "fanFavouriteDiscoveryPercentile": 12.0834
+    "fanRatioPercentile": 32.7579,
+    "popularityPercentile": 12.9096,
+    "fanFavouriteDiscoveryScore": 11.6761,
+    "fanFavouriteDiscoveryPercentile": 11.9212
   }
 }

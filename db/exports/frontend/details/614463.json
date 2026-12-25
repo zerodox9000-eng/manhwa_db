@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "I Didn't Particularly Want to Farm!",
-  "mangabaka_title": "I Didn't Particularly Want to Farm!",
+  "mangabaka_title": "Ttaki Nongsareul Jitgo Sipeun Geon Anieonneundeyo!",
   "native_title": "딱히 농사를 짓고 싶은 건 아니었는데요!",
-  "romanized_title": null,
+  "romanized_title": "Ttaki Nongsareul Jitgo Sipeun Geon Anieonneundeyo!",
   "titles": [
     {
       "language": "ko",
       "title": "딱히 농사를 짓고 싶은 건 아니었는데요!",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -27,32 +29,41 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Ttaki Nongsareul Jitgo Sipeun Geon Anieonneundeyo!",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "Stella, an abandoned princess.\n\nRejected by her family and dragged to the empire as a political hostage, she is left with only an unfamiliar land and a bleak reality. To survive in a place where no one welcomes her, Stella decides to carve out her own path. However, what she somehow ends up starting is farming. At first, it was just a small attempt to survive and put food on the table.\n\nBut her extraordinary abilities yield unexpected results, and the barren land slowly begins to flourish. Along with encounters with mysterious beings such as earth spirits, special bonds start forming at Stella's farm one by one. She just wanted to live quietly, but as crops grow luxuriantly and people gather around, her small farm unexpectedly transforms into a special haven.\n\nFrom an abandoned princess to the protagonist cultivating her own life. Stella's clumsy yet heartwarming farm-pioneering story begins in a strange land! I didn't particularly want to farm, but since I've started, I'll grow it right.\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=858778), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15015647)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xLzMvNS84LzEvNi8xLzcvNTYyNi80MGNmL2EzNGUvMzIwNDFkMDdkZmM1",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zL2QvNy80LzcvMS9hLzAvYTkyMi80ZGExL2IzZmEvYWM1MWQ5ZGMyNjA0",
   "total_chapters": "5",
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-22",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-23T00:42:36.118Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-23T16:58:15.325Z",
+  "last_updated_at": "2026-12-24T16:58:48.126Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Bucket",
+    "Bagazi",
     "Honey Ginger Tea"
   ],
   "artists": [
-    "Yu Ryong"
+    "Yuryeong"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/614463",
@@ -60,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221437,
+      "rating": null,
+      "url": "https://anilist.co/manga/221437"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "llqa1fz",
@@ -70,19 +85,35 @@
   },
   "tag_ids": [
     40,
+    7549,
     36,
     6,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted",
+    "7549": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7579,
+    "popularityPercentile": 1.5705,
+    "fanFavouriteDiscoveryScore": 5.803,
+    "fanFavouriteDiscoveryPercentile": 1.469
   }
 }

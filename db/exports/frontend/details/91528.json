@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Looking for My Fiancé's Lover",
-  "mangabaka_title": "Looking for My Fiancé's Lover",
+  "mangabaka_title": "Nae Yakonjaui Aeineul Chatseumnida",
   "native_title": "내 약혼자의 애인을 찾습니다",
-  "romanized_title": null,
+  "romanized_title": "Nae Yakonjaui Aeineul Chatseumnida",
   "titles": [
     {
       "language": "ko",
       "title": "내 약혼자의 애인을 찾습니다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -41,29 +43,38 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Nae Yakonjaui Aeineul Chatseumnida",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "During my engagement procedure with Nezar, the crown prince of the Caval Empire, I remembered my past life as a seventeen-year-old girl.\n\nI cried and clung to Nezar even though he didn’t like me or wanted the engagement.\n\nSince I do not want to spend my later years with him feeling unloved and left alone, I have no choice but to find a lover for him so that I can break off the engagement!\n\nIt’s the only way!\n\nSo why does it keep going in a weird direction?\n\n“Bring the man you like in front of me. I won’t accept you running away. I’ll go all the way to the end of the continent and find you until my blood runs dry.”\n\n[Original Webtoon](https://page.kakao.com/content/70923730)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iLzYvNi83LzUvMi8zL2EvMzM3Ni80NDBhL2JlNzIvMjA2NjM3MjlkZGU1",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lLzAvOC80LzMvNy83L2YvYTFkMy80ZWJmLzk3NWIvNGI1ZTRkMGNkZmI2",
   "total_chapters": "22",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-25",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-27T00:42:29.883Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-23T15:06:23.127Z",
+  "last_updated_at": "2026-12-24T07:06:38.993Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Park Oat",
-    "woonyang"
+    "Gwi-Ri Park",
+    "Un-Yang"
   ],
   "artists": [
     "Harmonia"
@@ -74,7 +85,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221523,
+      "rating": null,
+      "url": "https://anilist.co/manga/221523"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "4yz5oh1",
@@ -84,22 +99,41 @@
   },
   "tag_ids": [
     40,
+    108,
     36,
     94,
     636,
+    6,
     9,
     127,
-    57
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "94": "core",
+    "108": "unweighted",
+    "127": "core",
+    "428": "unweighted",
+    "636": "core"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7579,
+    "popularityPercentile": 0.176,
+    "fanFavouriteDiscoveryScore": 5.2687,
+    "fanFavouriteDiscoveryPercentile": 0.176
   }
 }

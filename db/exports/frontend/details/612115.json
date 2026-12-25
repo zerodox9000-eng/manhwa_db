@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "My Senior Is the Strange One?",
-  "mangabaka_title": "My Senior Is the Strange One?",
+  "mangabaka_title": "Isanghan Geon Seonbaeindeyo?",
   "native_title": "이상한 건 선배인데요?",
-  "romanized_title": null,
+  "romanized_title": "Isanghan Geon Seonbaeindeyo?",
   "titles": [
     {
       "language": "ko",
       "title": "이상한 건 선배인데요?",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -19,6 +21,15 @@
       "title": "Aren't You the Weird One, Senior?",
       "traits": [],
       "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Isanghan Geon Seonbaeindeyo?",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -79,21 +90,21 @@
     }
   ],
   "description": "Lim Yuju, who had never lost first place in her life.\nAfter entering university, the first person to stand in her way was Kang Doyun, a popular student from the business administration department, who possessed both handsome looks and excellent grades.\n\nUnlike herself, who studies incredibly hard, Senior Kang Doyun seems to play every day but always surpasses her.\n\nYuju steadily builds up inferiority complex and jealousy towards him.\n\nThen one day, she accidentally witnesses an unbelievable scene in the library reading room.\n\nSenior Kang Doyun, sitting in the very seat she always studied in, a spot more familiar to her than anyone else,  \nEngaging in an obscene act by himself.\n\nIt turns out that the perfect senior, loved by everyone,  \nWas actually a total pervert secretly harboring strange desires?!\n\n**Original Webtoon:**   \n[RIDI](https://ridibooks.com/books/2968010998)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84L2MvZS81LzkvNy81LzcvN2YwZC80MWVkL2JiNzIvOTIxNjlmZmEwMjE3",
-  "total_chapters": "7",
-  "status": "unknown",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jL2UvNy9lLzcvZS9jLzUvNWM2ZC80YzM2LzgzZGEvZGQwM2Q3OWYzMWJi",
+  "total_chapters": "8",
+  "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-11-25",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-27T00:42:29.884Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-23T17:24:17.767Z",
+  "last_updated_at": "2026-12-24T09:51:14.975Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -108,7 +119,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220714,
+      "rating": 35,
+      "url": "https://anilist.co/manga/220714"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "9vp30j8",
@@ -118,18 +133,33 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 16,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 35
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7579,
+    "popularityPercentile": 8.8207,
+    "fanFavouriteDiscoveryScore": 9.2574,
+    "fanFavouriteDiscoveryPercentile": 8.2386
   }
 }
