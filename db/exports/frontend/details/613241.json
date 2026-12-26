@@ -3,21 +3,39 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "My One-Night Stand Was My Fiancé",
-  "mangabaka_title": "My One-Night Stand Was My Fiancé",
-  "native_title": "[비밀 단편선] 하룻밤 상대가 내 정혼자였다",
-  "romanized_title": null,
+  "mangabaka_title": "Harutbam Sangdaega Nae Jeonghonjayeotda",
+  "native_title": "하룻밤 상대가 내 정혼자였다",
+  "romanized_title": "[Bimil Danpyeonseon] Harutbam Sangdaega Nae Jeonghonjayeotda",
   "titles": [
     {
       "language": "ko",
       "title": "하룻밤 상대가 내 정혼자였다",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[비밀 단편선] 하룻밤 상대가 내 정혼자였다",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Bimil Danpyeonseon] Harutbam Sangdaega Nae Jeonghonjayeotda",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Harutbam Sangdaega Nae Jeonghonjayeotda",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -27,32 +45,38 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "en",
+      "title": "The Man I Spent the Night With Was My Fiancé",
+      "traits": [],
+      "is_primary": false,
+      "note": null
     }
   ],
-  "description": "\"I prided myself on having considerable self-control... but in front of you, it just doesn't work as I want it to.\"\n\nVivienne, raised with love in the south, rebels upon receiving notice of an arranged marriage with Lucian, the Margrave of the Northern Frontier. After being betrayed by her lover Kyle whom she visited like a runaway, she impulsively spends a night with a man she meets for the first time. However, that man turns out to be none of other than her fiancé, Lucian. With their physical relationship already established, the wedding proceeds, and Vivienne and Lucian quickly grow close. After the wedding, Kyle bursts in and exposes Vivienne's past, causing Lucian to misunderstand and try to push her away...\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/5285003415)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zLzAvZS85LzAvMS9hLzIvODg1ZS80YjY3L2IwYjcvMmJlYzNkYjY3Y2Nh",
+  "description": "*Note: Part of Metatoon's Bimil Danpyeonseon (비밀 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8wLzQvYS9kLzgvYy84LzIvYzJkNi80ZmFmLzhjYzkvMTlhYjQ5NTRiZjk3",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-09T00:42:07.760Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-24T18:11:16.073Z",
+  "last_updated_at": "2026-12-25T16:16:10.058Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Joo Yujin",
-    "Park Raemo"
+    "Rae-Mo Park",
+    "Yu-Jin Ju"
   ],
   "artists": [
-    "Metatoon",
     "Rakgom"
   ],
   "links": {
@@ -61,7 +85,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221214,
+      "rating": null,
+      "url": "https://anilist.co/manga/221214"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "5ysf2mp",
@@ -71,20 +99,37 @@
   },
   "tag_ids": [
     43,
+    108,
     36,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "36": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 7,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7627,
+    "popularityPercentile": 2.8622,
+    "fanFavouriteDiscoveryScore": 6.3359,
+    "fanFavouriteDiscoveryPercentile": 2.6659
   }
 }

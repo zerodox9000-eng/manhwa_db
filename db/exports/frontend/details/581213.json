@@ -20,20 +20,24 @@
       "language": "es",
       "title": "Bosque de Limoneros",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
       "language": "es",
       "title": "El bosque de limoneros",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "fr",
       "title": "La Forêt des Citronniers",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -48,6 +52,15 @@
     },
     {
       "language": "en",
+      "title": "Lemon Tree Forest",
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "id",
       "title": "Lemon Tree Forest",
       "traits": [
         "official"
@@ -72,21 +85,27 @@
     {
       "language": "th",
       "title": "สวนเลม่อนซ่อนรัก",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "ja",
       "title": "レモンの森の中で",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "zh",
+      "language": "zh-Hant",
       "title": "檸檬樹之森",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     }
@@ -106,7 +125,7 @@
   },
   "first_seen_at": "2026-06-10T15:50:50.307Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-24T08:09:37.800Z",
+  "last_updated_at": "2026-12-25T17:18:56.434Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -197,10 +216,10 @@
   },
   "analytics": {
     "fanFavouriteRaw": 1.2346,
-    "fanRatioPercentile": 59.0983,
-    "popularityPercentile": 62.8012,
-    "fanFavouriteDiscoveryScore": 57.4748,
-    "fanFavouriteDiscoveryPercentile": 65.2044
+    "fanRatioPercentile": 59.1583,
+    "popularityPercentile": 62.785,
+    "fanFavouriteDiscoveryScore": 57.531,
+    "fanFavouriteDiscoveryPercentile": 65.2209
   },
   "context": {
     "primaryProfile": "euro-fantasy",

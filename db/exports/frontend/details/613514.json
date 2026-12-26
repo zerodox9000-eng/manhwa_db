@@ -3,22 +3,24 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Absolutely Not Down There!",
-  "mangabaka_title": "Absolutely Not Down There!",
-  "native_title": "[웅!니가 좋아 단편선] 아래는 절대 안 돼!",
-  "romanized_title": null,
+  "mangabaka_title": "Araeneun Jeoldae An Dwae!",
+  "native_title": "아래는 절대 안 돼!",
+  "romanized_title": "Araeneun Jeoldae An Dwae!",
   "titles": [
     {
       "language": "ko",
       "title": "아래는 절대 안 돼!",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "ko",
       "title": "[웅!니가 좋아 단편선] 아래는 절대 안 돼!",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -27,31 +29,61 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Araeneun Jeoldae An Dwae!",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Never on the Bottom!",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "[Ung! Niga Joa Danpyeonseon] Araeneun Jeoldae An Dwae!",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ru",
+      "title": "Только не снизу!",
+      "traits": [],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": "**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/bottom_nono), [Lezhin](https://www.lezhin.com/ko/comic/bottom_nono)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kLzYvNS8xLzQvZi9lL2IvYmY5NS80MmFjLzlhNjkvNTA3MDJmYzVhMTMw",
-  "total_chapters": null,
-  "status": "unknown",
+  "description": "*Note: Part of Bomtoon and Lezhin's Ung! Niga Joa Danpyeonseon (웅!니가 좋아 단편선) Collection.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzMvOC9iLzMvZS8zLzIvZmM0Yy80MDUxL2FhMzAvZTY3ODAzYmM3YmVi",
+  "total_chapters": "5",
+  "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-12T00:42:25.231Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-24T18:49:50.660Z",
+  "last_updated_at": "2026-12-25T18:51:22.341Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Egg (계란)"
+    "Gyeran"
   ],
   "artists": [
-    "Egg (계란)"
+    "Gyeran"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/613514",
@@ -59,7 +91,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221513,
+      "rating": 47,
+      "url": "https://anilist.co/manga/221513"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "qdg8ohk",
@@ -70,17 +106,32 @@
   "tag_ids": [
     46,
     41,
-    33
+    33,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "33": "defining",
+    "41": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 16,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 60
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7627,
+    "popularityPercentile": 8.8369,
+    "fanFavouriteDiscoveryScore": 9.2676,
+    "fanFavouriteDiscoveryPercentile": 8.2482
   }
 }

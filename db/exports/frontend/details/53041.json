@@ -3,9 +3,9 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Mildang's Fairy",
-  "mangabaka_title": "Mildang's Fairy",
-  "native_title": "駆け引きの女神",
-  "romanized_title": null,
+  "mangabaka_title": "Mildangui Yojeong",
+  "native_title": "밀당의 요정",
+  "romanized_title": "Mildangui Yojeong",
   "titles": [
     {
       "language": "ko",
@@ -27,6 +27,15 @@
       "language": "en",
       "title": "Mildang's Fairy",
       "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Mildangui Yojeong",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -53,25 +62,25 @@
     }
   ],
   "description": "Wedding planner \"Sae-ah,\" a pushover that gives me a proxy bride of my ex-husband. One day, Ji-hyuk, a man who goes straight like a bulldozer, appeared to such a new son at first sight. The problem is that he was a love master with fiery push skills!\n\n[Original Novel](https://series.naver.com/novel/detail.series?productNo=5024024)  \n*Translations: [Japanese](https://booklive.jp/product/index/title_id/1274124/) \n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=792725), [Naver Series](https://series.naver.com/comic/detail.series?productNo=8287130), [Ridibooks](https://ridibooks.com/books/1746035975), [Bomtoon](https://www.bomtoon.com/detail/MilldanguiYojung), [Lezhin](https://www.lezhin.com/ko/comic/push_pull_fairy), [MrBlue](https://www.mrblue.com/webtoon/wt_000080681), [KakaoPage](https://page.kakao.com/content/70216724) \n\n**Official Translation:**  \n[Indonesian](https://www.webtoons.com/id/romance/playing-hard-to-get/list?title_no=4553), [Thai](https://www.webtoons.com/th/romance/playing-hard-to-get/list?title_no=5126), [Japanese](https://manga.line.me/product/periodic?id=Z0003009)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8yLzEvYy8zLzYvMi9iL2UvNWEwMS80ZGY5L2FlM2UvNGFiMjU3YjhlMjE0",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zLzUvYi9jL2QvYS80L2EvNTJjYi80ZDk1LzhmNGMvNzZmNTJiZDczMmNh",
   "total_chapters": "60",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2022,
   "published": {
-    "start_date": "2022-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2022-03-24",
+    "end_date": "2023-01-06",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:45:01.176Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-23T14:13:25.659Z",
+  "last_updated_at": "2026-12-25T06:16:15.086Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Cheon Ji Hye",
+    "Ji-Hye Chun",
     "Yoshin"
   ],
   "artists": [
@@ -83,7 +92,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 216660,
+      "rating": null,
+      "url": "https://anilist.co/manga/216660"
+    },
     "animeplanet": {
       "id": "mildangs-fairy",
       "rating": null,
@@ -98,6 +111,7 @@
   "tag_ids": [
     43,
     74,
+    108,
     36,
     31,
     9,
@@ -107,15 +121,29 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "36": "defining",
+    "43": "defining",
+    "57": "unweighted",
+    "74": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 8,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7627,
+    "popularityPercentile": 3.4982,
+    "fanFavouriteDiscoveryScore": 6.6112,
+    "fanFavouriteDiscoveryPercentile": 3.2682
   },
   "context": {
     "primaryProfile": "modern-korea",

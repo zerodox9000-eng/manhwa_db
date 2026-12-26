@@ -3,9 +3,9 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Balanced Knight",
-  "mangabaka_title": "The Balanced Knight",
+  "mangabaka_title": "Kinkou no Kishi",
   "native_title": "均衡の騎士",
-  "romanized_title": null,
+  "romanized_title": "Kinkou no Kishi",
   "titles": [
     {
       "language": "ko",
@@ -19,6 +19,15 @@
       "title": "Equilibrium's Knight",
       "traits": [],
       "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ja-Latn",
+      "title": "Kinkou no Kishi",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -66,34 +75,36 @@
     {
       "language": "ja",
       "title": "均衡の騎士",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "Goddesses, Witches, and Humans. In a chaotic world where the delicate balance between these three existences has collapsed, horrific monsters known as \"Dooms\" now run rampant.\n\nAmos Taylor, a contractor who inherited the powers of a witch, visits a certain village to fulfill the dying wish of the master who raised him to be a knight. There, he meets Evelyn Dale, a young girl possessing the unique ability to visually distinguish between disguised Dooms and ordinary humans.\n\nJoined by Blade Worker, a veteran knight dedicated to fighting the monstrous threat, Amos and Evelyn embark on a perilous journey to gather scattered holy relics. In a dark world swirling with betrayal, death, and conspiracy, they must eradicate the Dooms and restore the world's lost equilibrium.\n\n\"Won't you come on an adventure with us?\"\n\n[Original Webtoon](https://page.kakao.com/content/71375073/)\n\n**Official Translations:**  \n[Japanese](https://manga.line.me/title/S163574)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xLzEvMi9jLzQvNy9kLzAvMTBmNC80YzVkL2JhNDgvZWExNjY3YmIyNjEw",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iL2EvNC9lL2YvNS9jLzkvNGQ2YS80YTRkLzg3NmEvODExZTc2ZWI0YWIx",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-09-18",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-09-22T05:26:20.707Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-24T20:14:58.009Z",
+  "last_updated_at": "2026-12-25T20:07:41.503Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "DaWoo"
+    "Dau"
   ],
   "artists": [
-    "HAGAE"
+    "Hagae"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604671",
@@ -101,7 +112,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221252,
+      "rating": null,
+      "url": "https://anilist.co/manga/221252"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "knnmyl8",
@@ -111,18 +126,33 @@
   },
   "tag_ids": [
     38,
+    7550,
     36,
-    39
+    39,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "36": "defining",
+    "38": "defining",
+    "39": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted",
+    "7550": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 18,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7627,
+    "popularityPercentile": 10.2037,
+    "fanFavouriteDiscoveryScore": 10.043,
+    "fanFavouriteDiscoveryPercentile": 9.4661
   }
 }

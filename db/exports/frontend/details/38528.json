@@ -9,6 +9,15 @@
   "titles": [
     {
       "language": "ko",
+      "title": "타그법",
+      "traits": [
+        "alternative"
+      ],
+      "is_primary": false,
+      "note": "Short title"
+    },
+    {
+      "language": "ko",
       "title": "타원을 그리는 법",
       "traits": [
         "native"
@@ -33,19 +42,21 @@
       "note": null
     },
     {
+      "language": "ko",
+      "title": "Tageubeob",
+      "traits": [
+        "alternative"
+      ],
+      "is_primary": false,
+      "note": "Short title"
+    },
+    {
       "language": "ko-Latn",
       "title": "Tawon-eul Geulineun Beob",
       "traits": [
         "native"
       ],
       "is_primary": true,
-      "note": null
-    },
-    {
-      "language": "en",
-      "title": "Tawon-eul Geurineun Beop",
-      "traits": [],
-      "is_primary": false,
       "note": null
     },
     {
@@ -78,8 +89,8 @@
     }
   ],
   "description": "Before starting a new job at a prestigious company, Yoo Juha happily jets off on a vacation with her girlfriend, Kim Minsung. But when people from Minsung's past show up and reveal that she used to be a genius hacker, Juha realizes she's being used as a pawn in a secret project planned by the company executives. In order to expose the scheme and protect Minsung, Juha joins hands with a mysterious duo who offer their help, but will the power of love be enough to win this battle of deception? \n\n(Source: Tapas)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9hL2YvOS85LzEvYS9kLzIvOTk0Mi80OGQyL2FkNTMvYmY4YjYwMjRkMjhm",
-  "total_chapters": "216",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8wLzAvYS85L2MvOS8xL2IvNDAxOC80YjI1L2FmYzgvYmE3NGI3ZDQxMzJk",
+  "total_chapters": "253",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": true,
@@ -92,7 +103,7 @@
   },
   "first_seen_at": "2026-06-10T15:41:08.377Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-24T08:28:46.749Z",
+  "last_updated_at": "2026-12-25T16:20:12.297Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -128,13 +139,33 @@
   "tag_ids": [
     248,
     158,
-    159,
+    2163,
+    1054,
+    3479,
+    268,
+    3471,
+    3630,
+    3573,
+    3997,
+    5463,
+    3173,
+    3049,
+    449,
+    3171,
+    106,
+    3219,
+    3938,
+    576,
     231,
+    4069,
+    3991,
+    893,
     31,
     4,
     47,
     33,
     416,
+    3652,
     326,
     32,
     403,
@@ -146,28 +177,52 @@
     7332
   ],
   "spoiler_tag_ids": [
+    268,
+    3630,
+    3997,
+    3173,
     231,
-    364
+    4069
   ],
   "tag_weights": {
-    "4": "unweighted",
-    "9": "defining",
-    "31": "defining",
-    "32": "defining",
+    "4": "core",
+    "9": "core",
+    "31": "core",
+    "32": "core",
     "33": "core",
-    "47": "unweighted",
-    "57": "unweighted",
-    "93": "unweighted",
+    "47": "incidental",
+    "57": "incidental",
+    "93": "incidental",
+    "106": "incidental",
     "158": "defining",
-    "159": "unweighted",
     "231": "incidental",
     "248": "defining",
+    "268": "recurrent",
     "326": "incidental",
     "364": "incidental",
-    "403": "unweighted",
+    "403": "recurrent",
     "416": "incidental",
-    "428": "unweighted",
-    "7332": "unweighted"
+    "428": "incidental",
+    "449": "defining",
+    "576": "incidental",
+    "893": "recurrent",
+    "1054": "incidental",
+    "2163": "incidental",
+    "3049": "incidental",
+    "3171": "defining",
+    "3173": "incidental",
+    "3219": "incidental",
+    "3471": "incidental",
+    "3479": "defining",
+    "3573": "defining",
+    "3630": "incidental",
+    "3652": "recurrent",
+    "3938": "recurrent",
+    "3991": "defining",
+    "3997": "recurrent",
+    "4069": "recurrent",
+    "5463": "incidental",
+    "7332": "core"
   },
   "stats": {
     "popularity": 381,
@@ -176,10 +231,10 @@
   },
   "analytics": {
     "fanFavouriteRaw": 1.5748,
-    "fanRatioPercentile": 69.212,
-    "popularityPercentile": 61.7249,
-    "fanFavouriteDiscoveryScore": 67.1376,
-    "fanFavouriteDiscoveryPercentile": 75.1963
+    "fanRatioPercentile": 69.2266,
+    "popularityPercentile": 61.7295,
+    "fanFavouriteDiscoveryScore": 67.1525,
+    "fanFavouriteDiscoveryPercentile": 75.2081
   },
   "context": {
     "primaryProfile": "business-career-regression",

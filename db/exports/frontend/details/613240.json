@@ -3,21 +3,39 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "A Little Weird, but Romantic: I Just Happened to Have That Kind of Dream",
-  "mangabaka_title": "A Little Weird, but Romantic: I Just Happened to Have That Kind of Dream",
+  "mangabaka_title": "Jogeum Isanghajiman, Romantic: Eojjeoda Geureon Kkumeul Kkwosseul Ppuninde",
   "native_title": "조금 이상하지만, 로맨틱 : 어쩌다 그런 꿈을 꿨을 뿐인데",
-  "romanized_title": null,
+  "romanized_title": "Jogeum Isanghajiman, Romantic: Eojjeoda Geureon Kkumeul Kkwosseul Ppuninde",
   "titles": [
     {
       "language": "ko",
       "title": "조금 이상하지만, 로맨틱 : 어쩌다 그런 꿈을 꿨을 뿐인데",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "A Little Strange, but Romantic: I Just Happened to Have That Dream",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
       "language": "en",
       "title": "A Little Weird, but Romantic: I Just Happened to Have That Kind of Dream",
       "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Jogeum Isanghajiman, Romantic: Eojjeoda Geureon Kkumeul Kkwosseul Ppuninde",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -51,26 +69,26 @@
     }
   ],
   "description": "One day, Eunki suddenly has a steamy dream starring Doseok, a coworker from the same office.\n\nHe wasn't a romantic interest or a crush; she had simply thought of him as a junior who followed her around...\n\nAfter waking up with a massive hangover on an unfamiliar hotel bed following a company dinner, Eunki finds herself face-to-face with Doseok once again.\n\nJust as she thinks, 'Am I having that kind of dream again?'  \n\n\"This isn't a dream, Deputy Manager.\"\n\nThat intensely erotic dream has become a reality.\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/4443003636)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zLzQvYi81L2MvOS8zL2QvZjNiOC80MjEwLzk3NzQvNDYwZThlOTc1YWI2",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85LzYvNC81L2QvMS9iLzgvMjcxYi80ODhlL2JiNTYvYmY2M2U5MTM0Njc5",
   "total_chapters": "8",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-09T00:42:07.760Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-24T03:54:47.752Z",
+  "last_updated_at": "2026-12-25T09:06:46.335Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Buja",
-    "Lee Leunbom"
+    "Bu-Ja",
+    "Reun-Bom Lee"
   ],
   "artists": [
     "Ppangji"
@@ -81,7 +99,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221192,
+      "rating": null,
+      "url": "https://anilist.co/manga/221192"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "42u61yb",
@@ -91,19 +113,35 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7627,
+    "popularityPercentile": 1.5495,
+    "fanFavouriteDiscoveryScore": 5.7955,
+    "fanFavouriteDiscoveryPercentile": 1.4412
   }
 }
