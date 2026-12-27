@@ -2,7 +2,7 @@
   "id": 599465,
   "state": "active",
   "type": "manhwa",
-  "display_title": "The Trap of Foam",
+  "display_title": "Foam Trap",
   "mangabaka_title": "Pomarui Deot",
   "native_title": "포말의 덫",
   "romanized_title": "Pomarui Deot",
@@ -17,6 +17,13 @@
       "note": null
     },
     {
+      "language": "en",
+      "title": "Foam Trap",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "ko-Latn",
       "title": "Pomarui Deot",
       "traits": [
@@ -27,7 +34,42 @@
     },
     {
       "language": "en",
+      "title": "The Foam Trap",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
       "title": "The Trap of Foam",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Trap of Foam",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ru",
+      "title": "Ловушка пены",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "th",
+      "title": "ลวงรักใต้ฟองคลื่น",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "zh",
+      "title": "泡沫的陷阱",
       "traits": [],
       "is_primary": true,
       "note": null
@@ -48,7 +90,7 @@
   },
   "first_seen_at": "2026-08-11T02:45:55.739Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-23T03:00:12.004Z",
+  "last_updated_at": "2026-12-26T04:00:01.268Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -69,12 +111,18 @@
       "url": "https://anilist.co/manga/214940"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "l1k1f8o",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/l1k1f8o"
+    }
   },
   "tag_ids": [
     36,
+    46,
     512,
     180,
+    16,
     31,
     32,
     9,
@@ -86,10 +134,12 @@
   "spoiler_tag_ids": [],
   "tag_weights": {
     "9": "defining",
+    "16": "defining",
     "19": "defining",
     "31": "defining",
     "32": "defining",
     "36": "unweighted",
+    "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
     "180": "incidental",
@@ -103,9 +153,9 @@
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.7627,
-    "popularityPercentile": 10.7382,
-    "fanFavouriteDiscoveryScore": 10.3558,
-    "fanFavouriteDiscoveryPercentile": 9.9668
+    "fanRatioPercentile": 32.7992,
+    "popularityPercentile": 10.737,
+    "fanFavouriteDiscoveryScore": 10.3667,
+    "fanFavouriteDiscoveryPercentile": 9.973
   }
 }

@@ -5,47 +5,51 @@
   "display_title": "High School Rendezvous",
   "mangabaka_title": "High School Rendezvous",
   "native_title": "하이스쿨 랑데부",
-  "romanized_title": null,
+  "romanized_title": "High School Rendezvous",
   "titles": [
     {
       "language": "ko",
       "title": "하이스쿨 랑데부",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "en",
+      "language": "ko-Latn",
       "title": "High School Rendezvous",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "Richard Beckett is the most popular guy and quarterback in high school, while Stanley Jameson is the nerd and target of bullying.\n\nNow, their lives have completely reversed. Stanley, having become a successful businessman, returns to his hometown intending to confess to his first love, Nora, only to keep crossing paths with Richard Beckett, who is now a mechanic... *(Source: RIDI, translated)*\n\n**Original Novel:**  \nVolumes: [RIDI](https://ridibooks.com/books/2847001349), [MrBlue](https://www.mrblue.com/novel/peoplestory0545)  \nChapters: [Bomtoon](https://www.bomtoon.com/detail/rendezvous)\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/4921003378)\n\n##### NOTE: Serialized every Saturday.",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi84LzgvZC84L2MvNS8wLzcvZTExZS80MjRmLzg1MmQvMTFlMjNjZjA0MTlj",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8wLzAvZC9kLzcvMi82L2MvYjBkMS80YTgxL2I5NzYvNDRiMzM2MjMzMDYw",
   "total_chapters": "6",
   "status": "releasing",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-25",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-11-25T00:42:24.519Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-25T23:16:30.543Z",
+  "last_updated_at": "2026-12-26T23:16:24.251Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "DolSHA",
+    "Dolsha",
     "Lanciel"
   ],
   "artists": [
-    "Nabi (II)"
+    "Nabi"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611984",
@@ -53,7 +57,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221625,
+      "rating": null,
+      "url": "https://anilist.co/manga/221625"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "cv3dk5y",
@@ -62,18 +70,32 @@
     }
   },
   "tag_ids": [
+    180,
     16,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 4,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.7992,
+    "popularityPercentile": 1.19,
+    "fanFavouriteDiscoveryScore": 5.6603,
+    "fanFavouriteDiscoveryPercentile": 1.1291
   }
 }

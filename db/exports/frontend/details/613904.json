@@ -2,11 +2,25 @@
   "id": 613904,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Hwanhuiroun XX",
+  "display_title": "Blissful XX",
   "mangabaka_title": "Hwanhuiroun XX",
   "native_title": "환희로운 XX",
   "romanized_title": "Hwanhuiroun XX",
   "titles": [
+    {
+      "language": "en",
+      "title": "Blissful XX",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Ecstatic XX",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
     {
       "language": "ko-Latn",
       "title": "Hwanhuiroun XX",
@@ -14,6 +28,27 @@
         "native"
       ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Joyful XX",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Joyous XX",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Rapturous XX",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
@@ -55,7 +90,7 @@
   },
   "first_seen_at": "2026-12-17T00:42:15.578Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-25T15:29:25.568Z",
+  "last_updated_at": "2026-12-26T17:33:55.209Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -76,9 +111,15 @@
       "url": "https://anilist.co/manga/221178"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "uqcrbd6",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/uqcrbd6"
+    }
   },
   "tag_ids": [
+    43,
+    46,
     109,
     31,
     33,
@@ -90,6 +131,8 @@
   "tag_weights": {
     "31": "defining",
     "33": "incidental",
+    "43": "defining",
+    "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
     "109": "incidental",
@@ -102,9 +145,9 @@
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.7627,
-    "popularityPercentile": 23.2424,
-    "fanFavouriteDiscoveryScore": 18.5811,
-    "fanFavouriteDiscoveryPercentile": 20.2043
+    "fanRatioPercentile": 32.7992,
+    "popularityPercentile": 23.2454,
+    "fanFavouriteDiscoveryScore": 18.6038,
+    "fanFavouriteDiscoveryPercentile": 20.1623
   }
 }

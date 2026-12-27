@@ -4,13 +4,15 @@
   "type": "manhwa",
   "display_title": "The Law of Special Relationships",
   "mangabaka_title": "The Law of Special Relationships",
-  "native_title": "特别关系法则",
+  "native_title": "특별한 관계의 법칙",
   "romanized_title": "Tebie Guanxi Faze",
   "titles": [
     {
       "language": "ko",
-      "title": "특별한관계의법칙",
-      "traits": [],
+      "title": "특별한 관계의 법칙",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -52,9 +54,7 @@
     {
       "language": "zh-Latn",
       "title": "Tebie Guanxi Faze",
-      "traits": [
-        "native"
-      ],
+      "traits": [],
       "is_primary": true,
       "note": null
     },
@@ -62,6 +62,15 @@
       "language": "ko-Latn",
       "title": "Teugbyeolhan Gwangyeui Beobchig",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Teukbyeolhan Gwangyeui Beopchik",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -91,36 +100,34 @@
     {
       "language": "zh",
       "title": "特别关系法则",
-      "traits": [
-        "native"
-      ],
+      "traits": [],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "Everyone has their own little secrets. My secret is about a special someone, who isn't like anyone else. \n\n(Source: Toomics)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi81LzAvZC8yLzkvOS9mLzIvNTAyNy80MmQxL2JkMjMvMWYzZDhiMWNjZGJl",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jL2MvYS83L2YvYy8wL2MvN2E2Yi80YjIxLzhjZDIvMjkzZjE1ZjAzODQ1",
   "total_chapters": "70",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": true,
-  "year": 2017,
+  "year": 2016,
   "published": {
-    "start_date": "2017-11-07",
-    "end_date": "2018-07-03",
+    "start_date": "2016-10-14",
+    "end_date": "2018-04-07",
     "start_date_is_estimated": false,
     "end_date_is_estimated": false
   },
-  "first_seen_at": "2026-06-10T15:39:19.582Z",
-  "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-21T13:04:15.732Z",
+  "first_seen_at": "2026-12-27T00:32:20.410Z",
+  "first_seen_at_is_trusted": true,
+  "last_updated_at": "2026-12-26T15:27:18.302Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Ai Lan Bai"
+    "Yumijiro"
   ],
   "artists": [
-    "Ai Lan Bai"
+    "Ppomil"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/28832",
@@ -131,9 +138,9 @@
   },
   "source": {
     "anilist": {
-      "id": 135068,
-      "rating": 50,
-      "url": "https://anilist.co/manga/135068"
+      "id": 161942,
+      "rating": 80,
+      "url": "https://anilist.co/manga/161942"
     },
     "animeplanet": {
       "id": "special-relationship-law",
@@ -147,9 +154,10 @@
     }
   },
   "tag_ids": [
-    125,
     46,
     15,
+    109,
+    100,
     180,
     305,
     23,
@@ -170,7 +178,8 @@
     "31": "defining",
     "46": "defining",
     "57": "unweighted",
-    "125": "incidental",
+    "100": "incidental",
+    "109": "incidental",
     "180": "incidental",
     "305": "unweighted",
     "7333": "unweighted"
@@ -182,10 +191,10 @@
   },
   "analytics": {
     "fanFavouriteRaw": 1.7241,
-    "fanRatioPercentile": 72.9278,
-    "popularityPercentile": 26.788,
-    "fanFavouriteDiscoveryScore": 46.5106,
-    "fanFavouriteDiscoveryPercentile": 54.9158
+    "fanRatioPercentile": 72.9479,
+    "popularityPercentile": 26.741,
+    "fanFavouriteDiscoveryScore": 46.4575,
+    "fanFavouriteDiscoveryPercentile": 54.8276
   },
   "context": {
     "primaryProfile": "romance-core",
