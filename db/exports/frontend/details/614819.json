@@ -69,7 +69,7 @@
   },
   "first_seen_at": "2026-12-26T00:42:06.136Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-26T19:41:09.895Z",
+  "last_updated_at": "2026-12-27T17:36:18.509Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -86,7 +86,7 @@
   "source": {
     "anilist": {
       "id": 221645,
-      "rating": null,
+      "rating": 70,
       "url": "https://anilist.co/manga/221645"
     },
     "animeplanet": null,
@@ -97,6 +97,12 @@
     }
   },
   "tag_ids": [
+    6232,
+    1068,
+    106,
+    97,
+    401,
+    3436,
     46,
     41,
     109,
@@ -112,23 +118,29 @@
     "9": "defining",
     "31": "defining",
     "33": "defining",
-    "41": "defining",
+    "41": "core",
     "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
+    "97": "core",
+    "106": "core",
     "109": "incidental",
-    "428": "unweighted"
+    "401": "core",
+    "428": "unweighted",
+    "1068": "core",
+    "3436": "core",
+    "6232": "core"
   },
   "stats": {
-    "popularity": null,
+    "popularity": 8,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 70
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.7992,
-    "popularityPercentile": 0.1893,
-    "fanFavouriteDiscoveryScore": 5.2803,
-    "fanFavouriteDiscoveryPercentile": 0.1893
+    "fanRatioPercentile": 32.8242,
+    "popularityPercentile": 3.5413,
+    "fanFavouriteDiscoveryScore": 6.6426,
+    "fanFavouriteDiscoveryPercentile": 3.3182
   }
 }

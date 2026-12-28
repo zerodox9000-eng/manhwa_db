@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "How to Date Your Childhood Friend",
-  "mangabaka_title": "How to Date Your Childhood Friend",
+  "mangabaka_title": "Sokkupchinguwa Ieojineun Bangbeop",
   "native_title": "소꿉친구와 이어지는 방법",
-  "romanized_title": null,
+  "romanized_title": "Sokkupchinguwa Ieojineun Bangbeop",
   "titles": [
     {
       "language": "ko",
       "title": "소꿉친구와 이어지는 방법",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -76,32 +78,41 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Sokkupchinguwa Ieojineun Bangbeop",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "Dasom, the protagonist who suffers from ghostly visitations (gwijeb) every night while completely sober, confesses this secret only to her childhood friend, Sunghwa. However, Sunghwa's reaction is strange.\n\n\"Was it good? Was it good, huh?\"\n\n\"Yeah~ It must be so good that I've been living with that evil spirit bastard for a month.\"\n\nUnder the pretext of exorcising the evil spirit, Sunghwa moves into Dasom's studio apartment. Dasom attempts exorcism using her childhood friend's pure Yang energy, while completely oblivious to Sunghwa's feelings, who is even thinking of marriage, and wonders if she should keep this relationship going...\n\n**Original Webtoon:**  \n[MComics](https://www.mcomics.co.kr/webtoonComic/15537/), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15055708), [Ridibooks](https://ridibooks.com/books/845058981), [Bomtoon](https://www.bomtoon.com/detail/howtomake), [MrBlue](https://www.mrblue.com/webtoon/wt_000083955), [BookCube](https://www.bookcube.com/toon/detail.asp?webtoon_num=260912)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mLzgvZS9mLzAvMC8zLzcvYmYyOS80YmI4LzgxNGEvMzg5MDA3NjEzNDhj",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85L2YvYy8xLzYvNy8yLzkvNTA0Ni80NDc2LzhhYzkvNDY4ZjMwMjU2NjM1",
   "total_chapters": "16",
   "status": "releasing",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-01",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-03T00:42:19.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-25T09:52:54.057Z",
+  "last_updated_at": "2026-12-27T12:16:01.349Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
     "Haema",
-    "Sim Yakseom"
+    "Yak-Seom Sim"
   ],
   "artists": [
-    "Chick Kochop"
+    "Chikkochop"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612667",
@@ -109,7 +120,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221147,
+      "rating": 55,
+      "url": "https://anilist.co/manga/221147"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "5ntzh95",
@@ -119,20 +134,37 @@
   },
   "tag_ids": [
     43,
+    108,
     22,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "22": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 7,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 55
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.8242,
+    "popularityPercentile": 2.8857,
+    "fanFavouriteDiscoveryScore": 6.3578,
+    "fanFavouriteDiscoveryPercentile": 2.7033
   }
 }

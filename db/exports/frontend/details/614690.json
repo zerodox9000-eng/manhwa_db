@@ -2,7 +2,7 @@
   "id": 614690,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Key",
+  "display_title": "Key (Langtto)",
   "mangabaka_title": "Key",
   "native_title": "Key",
   "romanized_title": "Key",
@@ -40,6 +40,13 @@
       "note": null
     },
     {
+      "language": "en",
+      "title": "Key (Langtto)",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "ko-Latn",
       "title": "[Ung! Niga Joa Danpyeonseon] Key",
       "traits": [],
@@ -58,7 +65,7 @@
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lLzkvYS82LzEvZi82L2YvMjE0ZS80MzgzLzg1NjMvOWY0YzliMGQ2ODY5",
   "total_chapters": "4",
   "status": "completed",
-  "content_rating": "erotica",
+  "content_rating": "suggestive",
   "is_licensed": false,
   "year": 2026,
   "published": {
@@ -69,7 +76,7 @@
   },
   "first_seen_at": "2026-12-26T00:42:06.136Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-26T02:37:26.417Z",
+  "last_updated_at": "2026-12-27T18:06:23.012Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -86,15 +93,25 @@
   "source": {
     "anilist": {
       "id": 221549,
-      "rating": null,
+      "rating": 75,
       "url": "https://anilist.co/manga/221549"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "oy27s2b",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/oy27s2b"
+    }
   },
   "tag_ids": [
+    107,
+    36,
+    46,
+    109,
+    31,
     33,
     9,
+    42,
     93,
     57,
     428
@@ -102,21 +119,27 @@
   "spoiler_tag_ids": [],
   "tag_weights": {
     "9": "defining",
-    "33": "incidental",
+    "31": "defining",
+    "33": "defining",
+    "36": "defining",
+    "42": "defining",
+    "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
+    "107": "unweighted",
+    "109": "incidental",
     "428": "unweighted"
   },
   "stats": {
-    "popularity": 11,
+    "popularity": 14,
     "favourites": 1,
     "meanScore": 75
   },
   "analytics": {
-    "fanFavouriteRaw": 9.0909,
-    "fanRatioPercentile": 99.574,
-    "popularityPercentile": 5.6187,
-    "fanFavouriteDiscoveryScore": 23.0765,
-    "fanFavouriteDiscoveryPercentile": 24.902
+    "fanFavouriteRaw": 7.1429,
+    "fanRatioPercentile": 99.2634,
+    "popularityPercentile": 7.5623,
+    "fanFavouriteDiscoveryScore": 25.9903,
+    "fanFavouriteDiscoveryPercentile": 28.1138
   }
 }

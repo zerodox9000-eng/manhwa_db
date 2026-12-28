@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Be Kind to Your Neighbor",
-  "mangabaka_title": "Be Kind to Your Neighbor",
+  "mangabaka_title": "Ne Iusege Chinjeolhara",
   "native_title": "네 이웃에게 친절하라",
-  "romanized_title": null,
+  "romanized_title": "Ne Iusege Chinjeolhara",
   "titles": [
     {
       "language": "ko",
       "title": "네 이웃에게 친절하라",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,31 +22,40 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Ne Iusege Chinjeolhara",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "**Original Webtoon:**  \n[Daum](https://webtoon.kakao.com/content/%EB%84%A4-%EC%9D%B4%EC%9B%83%EC%97%90%EA%B2%8C-%EC%B9%9C%EC%A0%88%ED%95%98%EB%9D%BC/3133), [KakaoPage](https://page.kakao.com/content/60238890)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2QvOS9lLzIvYS83LzEvYTY3NS80NDUwLzg1OTAvOTEyMzU3NTFmOTdj",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85L2EvNy9iLzcvZi85L2IvODNiMi80YjRhLzg1M2IvMjFmZmI0ODFhZTVh",
   "total_chapters": "1",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2022,
   "published": {
-    "start_date": "2022-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2022-12-08",
+    "end_date": "2022-12-08",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:45:01.176Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-07-01T16:18:27.974Z",
+  "last_updated_at": "2026-12-27T09:06:49.579Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Baek Hye Kyung"
+    "Hye-Kyung Baek"
   ],
   "artists": [
-    "Baek Hye Kyung"
+    "Hye-Kyung Baek"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/87519",
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221681,
+      "rating": null,
+      "url": "https://anilist.co/manga/221681"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "k1qheja",
@@ -65,18 +80,37 @@
     22,
     31,
     44,
-    7
+    32,
+    7,
+    19,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "7": "defining",
+    "19": "defining",
+    "22": "defining",
+    "31": "defining",
+    "32": "defining",
+    "38": "defining",
+    "44": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 40
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 32.8242,
+    "popularityPercentile": 0.169,
+    "fanFavouriteDiscoveryScore": 5.2768,
+    "fanFavouriteDiscoveryPercentile": 0.169
   },
   "context": {
     "primaryProfile": "horror-survival",
