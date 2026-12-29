@@ -4,13 +4,15 @@
   "type": "manhwa",
   "display_title": "Pas de Deux",
   "mangabaka_title": "Pas de Deux",
-  "native_title": "[금기해방구역 단편선] 파드되(Pas de deux)",
-  "romanized_title": null,
+  "native_title": "파드되",
+  "romanized_title": "Pas de Deux",
   "titles": [
     {
       "language": "ko",
       "title": "파드되",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -22,14 +24,25 @@
       "note": null
     },
     {
-      "language": "fr",
+      "language": "en",
       "title": "Pas de Deux",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Pas de Deux",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Nam Hyungseo was born to dance. Everyone adored the ballet prodigy, so he never noticed the jealous, hungry gaze of his adopted older brother, Jeongseo. When a suspicious fall ends Hyungseo's career, Jeongseo is all too happy to become his only lifeline. Hyungseo finally gets away, but the plane he takes crashes and kills him. Death isn't the end, though. Through a forbidden spirit wedding, Jeongseo binds his brother's soul to his own. Now there's only one way left for Hyungseo to dance: inside his brother's body. Forever. *(Source: Lezhin US)*\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081578)\n\n**Official Translations:**  \n[English](https://www.lezhinus.com/en/comic/pasdedeux)\n\n##### Note: All official translations are uncensored.",
+  "description": "Nam Hyung-Seo was born to dance. Everyone adored the ballet prodigy, so he never noticed the jealous, hungry gaze of his adopted older brother, Jeong-Seo. When a suspicious fall ends Hyung-Seo's career, Jeong-Seo is all too happy to become his only lifeline. Hyung-Seo finally gets away, but the plane he takes crashes and kills him. Death isn't the end, though. Through a forbidden spirit wedding, Jeong-Seo binds his brother's soul to his own. Now there's only one way left for Hyung-Seo to dance: inside his brother's body. Forever.\n\n(Source: Lezhin US)\n\n*Note: Includes one extra chapter.*",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mL2IvMi8wLzkvMy85LzQvMzYyYi80MmU0L2FjOTQvYjVjNDc1ODViYjA3",
   "total_chapters": "8",
   "status": "completed",
@@ -37,21 +50,21 @@
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-24",
+    "end_date": "2026-11-05",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T19:47:59.114Z",
+  "last_updated_at": "2026-12-28T21:16:12.744Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Cabbage Juice"
+    "Yangbae Chujeub"
   ],
   "artists": [
-    "Cabbage Juice"
+    "Yangbae Chujeub"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604393",
@@ -59,7 +72,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221743,
+      "rating": null,
+      "url": "https://anilist.co/manga/221743"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "e6pot0s",
@@ -69,19 +86,39 @@
   },
   "tag_ids": [
     6861,
+    22,
     41,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "22": "defining",
+    "31": "defining",
+    "41": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted",
+    "6861": "core"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.2294,
+    "fanFavouriteDiscoveryScore": 5.3327,
+    "fanFavouriteDiscoveryPercentile": 0.2294
   }
 }

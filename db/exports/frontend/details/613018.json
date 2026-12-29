@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Bride of the Jungle",
-  "mangabaka_title": "The Bride of the Jungle",
+  "mangabaka_title": "Millimui Sinbu",
   "native_title": "밀림의 신부",
-  "romanized_title": null,
+  "romanized_title": "Millimui Sinbu",
   "titles": [
     {
       "language": "ko",
       "title": "밀림의 신부",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Millimui Sinbu",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -30,21 +41,21 @@
     }
   ],
   "description": "Kim Hyeonseung, a video content editor, travels with his team to the Kadehara Jungle to film content. Drawn by rumours of its mysterious and extraordinary flora and fauna, he soon begins to feel an unsettling presence, as though someone-or something-is constantly watching him. When a sudden rainstorm forces the team to evacuate in a hurry, Hyeonseung falls behind while retrieving a camera he dropped. At that moment, a mysterious man emerges from the forest, swiftly overpowers him, and drags him away to an unknown destination... Then, the man whispers into Hyeonseung's ear: \"I am your destined mate.\"\n\n[Original Webtoon](https://www.bomtoon.com/detail/jungle_bride)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zL2MvYS81LzEvNC80L2MvZjE2Ny80MGY0LzhmMjkvOTNjNzlkNTNjN2Q5",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mLzkvMy9iL2EvZC9hL2IvZjZkMS80ZDIxLzkxNzUvMjQ0NjAzZDUxZjk2",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-07T00:42:21.405Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T04:37:56.808Z",
+  "last_updated_at": "2026-12-28T07:16:24.012Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221713,
+      "rating": null,
+      "url": "https://anilist.co/manga/221713"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "vfdc8qh",
@@ -70,18 +85,36 @@
   "tag_ids": [
     36,
     46,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "36": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.4994,
+    "fanFavouriteDiscoveryScore": 5.4341,
+    "fanFavouriteDiscoveryPercentile": 0.4859
   }
 }

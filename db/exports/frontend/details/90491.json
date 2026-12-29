@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "I Am Reporting a Fraudulent Partnership",
-  "mangabaka_title": "I Am Reporting a Fraudulent Partnership",
+  "mangabaka_title": "Sagi Gyeoryeon Singohamnida",
   "native_title": "사기 결연 신고합니다",
-  "romanized_title": null,
+  "romanized_title": "Sagi Gyeoryeon Singohamnida",
   "titles": [
     {
       "language": "ko",
       "title": "사기 결연 신고합니다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -27,32 +29,41 @@
       "traits": [],
       "is_primary": false,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Sagi Gyeoryeon Singohamnida",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
   "description": "\"Windy Sky\" is a number 1 MMORPG game in Korea, the story of this work follows a player of this virtual reality game who gets involved in a hidden mission and ends up forming a bond with another player. It ends up that the two characters discover that the mission they completed together was actually a wedding ceremony, and that they became the game's first couple.\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/fraud_), [Lezhin](https://www.lezhin.com/ko/comic/sagigyeolyeon), [RIDI](https://ridibooks.com/books/1434019206), [Naver Series](https://series.naver.com/comic/detail.series?productNo=11282112), [MrBlue](https://www.mrblue.com/webtoon/wt_000063979), [KakaoPage](https://page.kakao.com/content/64540621/)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zL2IvNy82LzQvZS82L2EvOWQ3NC80NGNjLzlkMWYvNjI0YzVkODYzZjcy",
-  "total_chapters": "58",
-  "status": "releasing",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lLzcvMy8zLzUvNi9iLzIvMmRmNS80NWEwL2FkMDEvYTNhNzI4YjFiMzQz",
+  "total_chapters": "59",
+  "status": "completed",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2024,
   "published": {
-    "start_date": "2024-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2024-01-04",
+    "end_date": "2026-11-12",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:48:24.827Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-27T04:34:14.762Z",
+  "last_updated_at": "2026-12-28T05:16:53.555Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
     "Jerak",
-    "Tan So Geum"
+    "Tansogeum"
   ],
   "artists": [
-    "Tan So Geum"
+    "Tansogeum"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/90491",
@@ -60,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 220502,
+      "rating": null,
+      "url": "https://anilist.co/manga/220502"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "tbctudm",
@@ -71,20 +86,37 @@
   "tag_ids": [
     36,
     39,
+    180,
     23,
     6,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "23": "defining",
+    "36": "defining",
+    "39": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 1.633,
+    "fanFavouriteDiscoveryScore": 5.8767,
+    "fanFavouriteDiscoveryPercentile": 1.5318
   },
   "context": {
     "primaryProfile": "game-system",

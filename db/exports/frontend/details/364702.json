@@ -76,7 +76,7 @@
   },
   "first_seen_at": "2026-06-10T15:50:08.739Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-27T22:33:36.483Z",
+  "last_updated_at": "2026-12-28T19:35:12.928Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -96,7 +96,11 @@
       "rating": 80,
       "url": "https://anilist.co/manga/200360"
     },
-    "animeplanet": null,
+    "animeplanet": {
+      "id": "umbilical",
+      "rating": null,
+      "url": "https://www.anime-planet.com/manga/umbilical"
+    },
     "mangaupdates": {
       "id": "o5a252k",
       "rating": 64,
@@ -104,15 +108,53 @@
     }
   },
   "tag_ids": [
+    288,
     8,
+    758,
+    884,
+    848,
+    6205,
     15,
-    31
+    1037,
+    1079,
+    31,
+    3769,
+    237,
+    458,
+    4236,
+    3509,
+    18,
+    6643,
+    5,
+    262,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
   "tag_weights": {
+    "5": "core",
     "8": "defining",
     "15": "defining",
-    "31": "defining"
+    "18": "core",
+    "31": "defining",
+    "57": "defining",
+    "93": "unweighted",
+    "237": "recurrent",
+    "262": "defining",
+    "288": "defining",
+    "428": "unweighted",
+    "458": "core",
+    "758": "recurrent",
+    "848": "unweighted",
+    "884": "recurrent",
+    "1037": "recurrent",
+    "1079": "recurrent",
+    "3509": "core",
+    "3769": "defining",
+    "4236": "core",
+    "6205": "incidental",
+    "6643": "defining"
   },
   "stats": {
     "popularity": 213,
@@ -121,10 +163,10 @@
   },
   "analytics": {
     "fanFavouriteRaw": 1.4085,
-    "fanRatioPercentile": 64.6618,
-    "popularityPercentile": 50.294,
-    "fanFavouriteDiscoveryScore": 59.8665,
-    "fanFavouriteDiscoveryPercentile": 67.5813
+    "fanRatioPercentile": 65.6522,
+    "popularityPercentile": 50.3475,
+    "fanFavouriteDiscoveryScore": 60.8036,
+    "fanFavouriteDiscoveryPercentile": 68.5471
   },
   "context": {
     "primaryProfile": "corporate-workplace",

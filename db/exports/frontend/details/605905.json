@@ -2,7 +2,7 @@
   "id": 605905,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Evil Deeds",
+  "display_title": "Evil Deed",
   "mangabaka_title": "Nappeun Jit",
   "native_title": "나쁜 짓",
   "romanized_title": "Nabbeun Jit",
@@ -33,15 +33,17 @@
     {
       "language": "en",
       "title": "Evil Deed",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
       "language": "en",
       "title": "Evil Deeds",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -87,7 +89,7 @@
   "total_chapters": "4",
   "status": "releasing",
   "content_rating": "erotica",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-09-29",
@@ -97,7 +99,7 @@
   },
   "first_seen_at": "2026-10-02T06:10:43.087Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T20:08:44.811Z",
+  "last_updated_at": "2026-12-28T19:27:12.819Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -163,15 +165,15 @@
     "1719": "core"
   },
   "stats": {
-    "popularity": 74,
+    "popularity": 75,
     "favourites": null,
     "meanScore": 65
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.8242,
-    "popularityPercentile": 30.8306,
-    "fanFavouriteDiscoveryScore": 23.3535,
-    "fanFavouriteDiscoveryPercentile": 25.343
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 31.1694,
+    "fanFavouriteDiscoveryScore": 23.6916,
+    "fanFavouriteDiscoveryPercentile": 25.6023
   }
 }

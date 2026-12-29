@@ -57,7 +57,7 @@
   },
   "first_seen_at": "2026-11-19T00:42:36.998Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T19:25:02.798Z",
+  "last_updated_at": "2026-12-28T19:25:51.895Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -77,7 +77,7 @@
   "source": {
     "anilist": {
       "id": 220463,
-      "rating": 53,
+      "rating": 54,
       "url": "https://anilist.co/manga/220463"
     },
     "animeplanet": null,
@@ -88,20 +88,37 @@
     }
   },
   "tag_ids": [
+    172,
+    106,
     987,
+    755,
     46,
     15,
     41,
+    171,
+    510,
     4849,
     180,
     16,
     31,
+    701,
+    499,
+    740,
+    365,
     9,
+    226,
     93,
     57,
     428
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    172,
+    171,
+    510,
+    701,
+    740,
+    365
+  ],
   "tag_weights": {
     "9": "defining",
     "15": "defining",
@@ -111,21 +128,31 @@
     "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
+    "106": "incidental",
+    "171": "incidental",
+    "172": "incidental",
     "180": "incidental",
+    "226": "incidental",
+    "365": "incidental",
     "428": "unweighted",
+    "499": "incidental",
+    "510": "incidental",
+    "701": "incidental",
+    "740": "incidental",
+    "755": "incidental",
     "987": "core",
     "4849": "core"
   },
   "stats": {
-    "popularity": 92,
+    "popularity": 107,
     "favourites": null,
-    "meanScore": 53
+    "meanScore": 54
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.8242,
-    "popularityPercentile": 34.534,
-    "fanFavouriteDiscoveryScore": 25.2912,
-    "fanFavouriteDiscoveryPercentile": 27.3974
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 37.2292,
+    "fanFavouriteDiscoveryScore": 26.6831,
+    "fanFavouriteDiscoveryPercentile": 28.7604
   }
 }

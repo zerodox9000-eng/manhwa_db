@@ -2,8 +2,8 @@
   "id": 602375,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Survival Instinct",
-  "mangabaka_title": "Saengjonyok",
+  "display_title": "Desire to Survive",
+  "mangabaka_title": "Desire to Survive",
   "native_title": "생존욕",
   "romanized_title": "Saengjonyok",
   "titles": [
@@ -12,6 +12,15 @@
       "title": "생존욕",
       "traits": [
         "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Desire to Survive",
+      "traits": [
+        "official"
       ],
       "is_primary": true,
       "note": null
@@ -36,7 +45,7 @@
       "language": "en",
       "title": "Survival Instinct",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -52,7 +61,7 @@
   "total_chapters": "18",
   "status": "releasing",
   "content_rating": "erotica",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-09-10",
@@ -62,7 +71,7 @@
   },
   "first_seen_at": "2026-09-11T05:10:53.099Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T18:02:25.297Z",
+  "last_updated_at": "2026-12-28T18:03:12.820Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -130,15 +139,15 @@
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 56,
+    "popularity": 60,
     "favourites": null,
     "meanScore": 65
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.8242,
-    "popularityPercentile": 26.1066,
-    "fanFavouriteDiscoveryScore": 20.5002,
-    "fanFavouriteDiscoveryPercentile": 22.2613
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 27.3703,
+    "fanFavouriteDiscoveryScore": 21.4343,
+    "fanFavouriteDiscoveryPercentile": 23.2202
   }
 }

@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "When I Opened My Eyes, I Found Myself in a Bed",
-  "mangabaka_title": "When I Opened My Eyes, I Found Myself in a Bed",
+  "mangabaka_title": "Nun Tteoboni Chimdae",
   "native_title": "눈 떠보니 침대",
-  "romanized_title": null,
+  "romanized_title": "Nun Tteoboni Chimdae",
   "titles": [
     {
       "language": "ko",
       "title": "눈 떠보니 침대",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Nun Tteoboni Chimdae",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -29,29 +40,29 @@
       "note": null
     }
   ],
-  "description": "Park Jong-hwa (pen name: Vish), author of the romance fantasy novel Beyond the Hours of Dawn, gets into a bus accident on the way to an event at his own fan café. Expecting to wake up badly injured, Jong-hwa instead opens his eyes to find himself not in a hospital—but in a strange bed inside the very world of his novel. What's worse, he hasn't become the main character or even a supporting role, but an utter background extra. In order to somehow return to reality, he starts plotting toward the one ironclad rule of \"transmigration stories\": reaching the ending. But wait... why is the second male lead, Ronen, acting so strange?\n\nA tear-jerking, laugh-out-loud transmigration escape story about a writer trapped inside his own novel—ranked No. 1 in \"must-escape\" scenarios!\n\n**Original Webtoon:**  \n[Bomtoon](https://bomtoon.com/detail/eye_open), [Lezhin](https://www.lezhin.com/ko/comic/eye_open), [MrBlue](https://www.mrblue.com/webtoon/wt_000084589), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15010531), [BookCube](https://www.bookcube.com/toon/detail.asp?webtoon_num=260976)",
+  "description": "*Note: Includes six extra chapters.*",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83LzAvZi82L2YvOS8xL2EvOGRlYS80ZjNlLzhiNjYvYmJjN2ZhZjM0NTg0",
-  "total_chapters": "44",
+  "total_chapters": "50",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2023,
   "published": {
-    "start_date": "2023-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2023-10-25",
+    "end_date": "2025-02-15",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:46:39.152Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-27T14:13:26.928Z",
+  "last_updated_at": "2026-12-28T18:26:32.199Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Diaphragm"
+    "Hoenggyeongmak"
   ],
   "artists": [
-    "Diaphragm"
+    "Hoenggyeongmak"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/330289",
@@ -59,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221704,
+      "rating": null,
+      "url": "https://anilist.co/manga/221704"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "93gh5wz",
@@ -70,21 +85,39 @@
   "tag_ids": [
     36,
     46,
+    180,
     16,
     6,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "36": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.2294,
+    "fanFavouriteDiscoveryScore": 5.3327,
+    "fanFavouriteDiscoveryPercentile": 0.2294
   },
   "context": {
     "primaryProfile": "medical-career",

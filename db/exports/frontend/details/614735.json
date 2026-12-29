@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Last Place Hero's Return",
-  "mangabaka_title": "The Last Place Hero's Return",
+  "mangabaka_title": "Malseok Yeongungi Hoegwihaetda",
   "native_title": "말석 영웅이 회귀했다",
-  "romanized_title": null,
+  "romanized_title": "Malseok Yeongungi Hoegwihaetda",
   "titles": [
     {
       "language": "ko",
       "title": "말석 영웅이 회귀했다",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Malseok Yeongungi Hoegwihaetda",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -43,35 +54,42 @@
       "note": null
     }
   ],
-  "description": "The first time I realized I couldn't die was during my third year as a hero cadet, in the middle of a field training exercise. A demonic monster suddenly burst out of the underbrush and sank its jaws into my neck, crunching down hard.\n\nYet...\n\nHow... did I come back to life again?\n\nI came back, and I didn't die. Since then, hundreds, thousands of years have passed. Through it all, I survived, albeit alone.\n\n\"Now... It finally ends.\"\n\nAfter wandering for several millennia, I truly believed I had finally reached the end of this endless life...\n\n\"Dale! Dale Han! You've got some nerve, sleeping in my class!?\"\n\n\"Huh?\"\n\nBut what awaited me at the end of my long, long life wasn't a final full stop. It was a reset.",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xL2IvOS9hLzcvOC81LzgvY2IwYi80NWEyL2E4ZDUvMDM1YzU0YmE3NWQ1",
+  "description": "The first time I realized I couldn’t die was during my third year as a hero cadet, in the middle of a field training exercise. A demonic monster suddenly burst out of the underbrush and sank its jaws into my neck, crunching down hard. Yet… How… did I come back to life again? I came back and I didn’t die. Since then, hundreds, thousands of years have passed. Through it all, I survived, albeit alone.\n\n*“Now… It finally ends.”*\n\nAfter wandering for several millennia, I truly believed I had finally reached the end of this endless life…\n\n*“Dale! Dale Han! You’ve got some nerve, sleeping in my class!?”\n\n“Huh…?”*\n\nBut what awaited me at the end of my long, long life wasn’t a final full stop. It was a reset.\n\n(Source: KakaoPage, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lLzgvNC80L2YvMy9mLzEvNTdjOC80Yzc4LzhkZGUvZmMxZDY3YjhhMmUx",
   "total_chapters": "1",
-  "status": "unknown",
+  "status": "upcoming",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-31",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-25T00:42:12.776Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T18:35:10.743Z",
+  "last_updated_at": "2026-12-28T18:36:38.098Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "ButterflyValley"
+    "Ha Timjang",
+    "Nabigyegok"
   ],
-  "artists": [],
+  "artists": [
+    "Dan"
+  ],
   "links": {
     "mangabaka": "https://mangabaka.org/614735",
     "read_en": null,
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221684,
+      "rating": null,
+      "url": "https://anilist.co/manga/221684"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "ym3z730",
@@ -81,21 +99,39 @@
   },
   "tag_ids": [
     38,
+    7550,
     107,
     36,
     39,
     42,
-    5
+    5,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "5": "defining",
+    "36": "defining",
+    "38": "defining",
+    "39": "defining",
+    "42": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "107": "unweighted",
+    "428": "unweighted",
+    "7550": "incidental"
+  },
   "stats": {
-    "popularity": null,
-    "favourites": null,
+    "popularity": 41,
+    "favourites": 1,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 2.439,
+    "fanRatioPercentile": 86.9694,
+    "popularityPercentile": 21.1553,
+    "fanFavouriteDiscoveryScore": 45.5763,
+    "fanFavouriteDiscoveryPercentile": 52.0615
   }
 }

@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Welcome to Heaven, Death During Sex!",
-  "mangabaka_title": "Welcome to Heaven, Death During Sex!",
+  "mangabaka_title": "Boksangsa Cheonguge Eoseo Oseyo!",
   "native_title": "복상사 천국에 어서 오세요!",
-  "romanized_title": null,
+  "romanized_title": "Boksangsa Cheonguge Eoseo Oseyo!",
   "titles": [
     {
       "language": "ko",
       "title": "복상사 천국에 어서 오세요!",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Boksangsa Cheonguge Eoseo Oseyo!",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -27,31 +38,38 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "en",
+      "title": "Welcome to the Ejaculation Paradise!",
+      "traits": [],
+      "is_primary": false,
+      "note": null
     }
   ],
   "description": "Prideful and obsessed with his image as the ultimate dominant top, a famous influencer accepts a daring challenge from a one-night stand only to die of ecstasy the moment he bottoms for the very first time. He awakens in a bizarre, fetish-filled afterlife for those who perished in pleasure. Guided by a phallic fairy and forced to team up with a stranded lifeguard who somehow ended up there by mistake, the two men navigate decadent temptations in a desperate bid to escape back to the living world. There's just one catch: only one of them can actually survive.\n\n[Original Webtoon](https://www.mrblue.com/webtoon/wt_000083953)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82L2MvZi83LzgvNC8yL2YvYzQzYy80NDViLzlmMTMvZTYzOGI3ODIwMDZk",
-  "total_chapters": null,
-  "status": "unknown",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iLzYvYS85LzQvZC9kL2EvZDg3ZC80MDcwL2I0OTEvODhhYjlkNzUwZGZl",
+  "total_chapters": "10",
+  "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-26T00:42:06.136Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T17:36:24.739Z",
+  "last_updated_at": "2026-12-28T18:31:20.502Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Jiseo"
+    "Ji-Seo"
   ],
   "artists": [
-    "Jiseo"
+    "Ji-Seo"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/614809",
@@ -59,7 +77,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221708,
+      "rating": null,
+      "url": "https://anilist.co/manga/221708"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "0jwg93f",
@@ -71,19 +93,39 @@
     36,
     46,
     41,
+    180,
     16,
     6,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "36": "defining",
+    "41": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.4994,
+    "fanFavouriteDiscoveryScore": 5.4341,
+    "fanFavouriteDiscoveryPercentile": 0.4859
   }
 }

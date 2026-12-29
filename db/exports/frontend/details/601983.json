@@ -2,7 +2,7 @@
   "id": 601983,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Brother-in-Law (Kunzoman)",
+  "display_title": "Father of the Rite",
   "mangabaka_title": "Jebu",
   "native_title": "제부",
   "romanized_title": "Jebu",
@@ -25,8 +25,17 @@
     },
     {
       "language": "en",
-      "title": "Brother-in-Law (Kunzoman)",
+      "title": "Brother-in-Law",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Father of the Rite",
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -69,7 +78,7 @@
   },
   "first_seen_at": "2026-09-04T05:11:37.104Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T06:19:03.417Z",
+  "last_updated_at": "2026-12-28T19:22:13.399Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -132,9 +141,9 @@
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.8242,
-    "popularityPercentile": 30.8306,
-    "fanFavouriteDiscoveryScore": 23.3535,
-    "fanFavouriteDiscoveryPercentile": 25.343
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 30.8793,
+    "fanFavouriteDiscoveryScore": 23.5288,
+    "fanFavouriteDiscoveryPercentile": 25.4336
   }
 }

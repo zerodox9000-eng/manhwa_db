@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Even if I'm Trapped in a Birdcage",
-  "mangabaka_title": "Even if I'm Trapped in a Birdcage",
+  "mangabaka_title": "Saejange Gatyeodo Joeuni",
   "native_title": "새장에 갇혀도 좋으니",
-  "romanized_title": null,
+  "romanized_title": "Saejange Gatyeodo Joeuni",
   "titles": [
     {
       "language": "ko",
       "title": "새장에 갇혀도 좋으니",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -36,6 +38,15 @@
       "note": null
     },
     {
+      "language": "ko-Latn",
+      "title": "Saejange Gatyeodo Joeuni",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "ru",
       "title": "Я не против оказаться в птичьей клетке",
       "traits": [],
@@ -51,21 +62,21 @@
     }
   ],
   "description": "[I didn't know before that there was a basement in that house.]\n\nSong Se-ah, exhausted in both body and mind from juggling various part-time jobs, becomes a housekeeper at the suggestion of her close friend, Kwon Ja-woon. As the time they spend together increases, the two gradually grow closer, and Ja-woon confesses his feelings to Se-ah. However, not wanting to lose her relationship with Ja-woon, Se-ah forces herself to reject him. While drinking together afterward, a blacked-out Se-ah wakes up in an unfamiliar basement...\n\n\"Se-ah. You don't have anything to do outside anyway.\"\n\n[Original Webtoon](https://www.lezhin.com/ko/comic/caged_bird)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80LzYvZi9iL2MvNS8xLzcvYWU3MC80MGI1Lzg4MzcvODZhMTkyNjJjMTUz",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82L2EvYi84LzAvOC83L2YvZGUyNC80N2MyLzhhYTMvNDQyNmEzM2JlZTJl",
   "total_chapters": "10",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-26T00:42:06.136Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T17:36:15.222Z",
+  "last_updated_at": "2026-12-28T17:36:48.645Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -80,7 +91,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221716,
+      "rating": null,
+      "url": "https://anilist.co/manga/221716"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "u4lkhug",
@@ -90,21 +105,39 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     15,
     41,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "15": "defining",
+    "31": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.4994,
+    "fanFavouriteDiscoveryScore": 5.4341,
+    "fanFavouriteDiscoveryPercentile": 0.4859
   }
 }

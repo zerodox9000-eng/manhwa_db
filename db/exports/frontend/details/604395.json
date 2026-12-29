@@ -4,13 +4,15 @@
   "type": "manhwa",
   "display_title": "The Abyss Beneath Dreams",
   "mangabaka_title": "The Abyss Beneath Dreams",
-  "native_title": "[금기해방구역 단편선] 심연의 꿈에",
+  "native_title": "심연의 꿈에",
   "romanized_title": "Shimyeon-eui Kkum-ae",
   "titles": [
     {
       "language": "ko",
       "title": "심연의 꿈에",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -32,18 +34,29 @@
       "language": "ko-Latn",
       "title": "Shimyeon-eui Kkum-ae",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Simyeonui Kkume",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "en",
       "title": "The Abyss Beneath Dreams",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Hangyeol thought cutting off contact and running away would finally free him from the strange, suffocating fixation of his stepbrother, Hajun, whom he first met ten years ago. Though Hangyeol puts up a tough, hot-tempered front, he has never been entirely immune to Hajun's eerie allure. Now, with their parents overseas and Hajun suddenly hospitalized in a coma, family obligation forces Hangyeol to step in as his sole guardian at the hospital. Alone in the quiet hospital room, Hangyeol realizes that even asleep, Hajun's bold obsession hasn't faded, it's only pulling him deeper into the abyss. *(Source: Lezhin US)*\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081577)\n\n**Official Translations:**  \n[English](https://www.lezhinus.com/en/comic/abyssbeneath)\n\n##### Note: All official translations are uncensored.",
+  "description": "Han-Gyeol thought cutting off contact and running away would finally free him from the strange, suffocating fixation of his stepbrother, Ha-Jun, whom he first met ten years ago. Though Han-Gyeol puts up a tough, hot-tempered front, he has never been entirely immune to Ha-Jun’s eerie allure. Now, with their parents overseas and Ha-Jun suddenly hospitalized in a coma, family obligation forces Han-Gyeol to step in as his sole guardian at the hospital. Alone in the quiet hospital room, Han-Gyeol realizes that even asleep, Ha-Jun’s bold obsession hasn't faded, it’s only pulling him deeper into the abyss.\n\n(Source: Lezhin US)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kLzQvMS9iLzEvZS80LzcvYTNjYy80Njc1L2FlYjIvNjM2ZDc0NWY4MDUw",
   "total_chapters": "7",
   "status": "completed",
@@ -51,21 +64,21 @@
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-24",
+    "end_date": "2026-11-05",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T16:18:04.541Z",
+  "last_updated_at": "2026-12-28T20:46:13.066Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Cho Sangduck"
+    "Sang-Deok Jo"
   ],
   "artists": [
-    "Cho Sangduck"
+    "Sang-Deok Jo"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604395",
@@ -73,7 +86,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221741,
+      "rating": null,
+      "url": "https://anilist.co/manga/221741"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "pc3w9zx",
@@ -82,19 +99,36 @@
     }
   },
   "tag_ids": [
+    755,
     41,
+    180,
     16,
-    31
+    31,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted",
+    "755": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.2294,
+    "fanFavouriteDiscoveryScore": 5.3327,
+    "fanFavouriteDiscoveryPercentile": 0.2294
   }
 }

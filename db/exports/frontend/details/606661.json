@@ -2,22 +2,26 @@
   "id": 606661,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Ex-Friend",
+  "display_title": "X-Friend",
   "mangabaka_title": "Ex-Friend",
   "native_title": "엑스 프렌드",
-  "romanized_title": null,
+  "romanized_title": "Ex-Friend",
   "titles": [
     {
       "language": "ko",
       "title": "엑스 프렌드",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "en",
+      "language": "ko-Latn",
       "title": "Ex-Friend",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -25,26 +29,26 @@
       "language": "en",
       "title": "X-Friend",
       "traits": [],
-      "is_primary": false,
+      "is_primary": true,
       "note": null
     }
   ],
-  "description": "\"Hey, Kwon Lee-heon. Want to sleep with me?\"\n\nPanicking, he reached out and muffled Haran's mouth.  \nBending his upper body awkwardly, Lee-heon glanced around.  \nSome people, intrigued by the conversation that kept leading back to sleeping together, were glancing their way.\n\n\"It's not like that. We're friends. Childhood friends. We live next door.\"\n\nBreaking free from Lee-heon's hand, she suddenly shrieked, \"Ah, I said let's sleep together!\"\n\n**Original Webtoon:**   \nR19: [Naver Series](https://series.naver.com/comic/detail.series?productNo=14802870), [KakaoPage](https://page.kakao.com/content/71158336), [Ridibooks](https://ridibooks.com/books/4343003836), [Bomtoon](https://www.bomtoon.com/detail/ex_friend), [Lezhin](https://www.lezhin.com/ko/comic/x_freind), [MrBlue](https://www.mrblue.com/webtoon/wt_000082954)  \nR15: [Naver Series](https://series.naver.com/comic/detail.series?productNo=14803438), [Ridibooks](https://ridibooks.com/books/4343003846), [Bomtoon](https://www.bomtoon.com/detail/ex_friend15), [Lezhin](https://www.lezhin.com/ko/comic/x_friend_15), [MrBlue](https://www.mrblue.com/webtoon/wt_000082960)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9hLzcvYy9lL2MvNC9mL2UvZDYyZi80ZjZiL2I0ZWUvYmE0OTdhNDNjZGE5",
+  "description": "*“Hey, Kwon I-Heon. Do you want to sleep with me?”*\n\nHe reached out urgently and covered Ha-Ran’s mouth. I-Heon, hunched over awkwardly, glanced around. A few people who had been intrigued by the conversation, which had been building up to this moment, were now casting sidelong glances their way.\n\n *“It’s not like that. We’re friends. Childhood friends. We live next door to each other.”*\n\nShe suddenly broke free from Lee-heon’s grip and shouted, “Ah, you want to sleep with me!”\n\n(Source: Naver, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85LzkvMy9lL2EvZC82LzQvZWY5Ny80ZDlmLzkwMzgvNGI5ZGE2NjczYTg0",
   "total_chapters": "9",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-09",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-10-10T00:42:01.357Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-12T18:04:02.418Z",
+  "last_updated_at": "2026-12-28T20:16:11.967Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -60,7 +64,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 219843,
+      "rating": null,
+      "url": "https://anilist.co/manga/219843"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "okd6ifp",
@@ -70,19 +78,35 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 12,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 6.3432,
+    "fanFavouriteDiscoveryScore": 8.016,
+    "fanFavouriteDiscoveryPercentile": 5.9518
   }
 }

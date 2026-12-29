@@ -3,21 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Revenge Time",
-  "mangabaka_title": "Ribenji Taim",
+  "mangabaka_title": "Revenge Time",
   "native_title": "리벤지 타임",
-  "romanized_title": "Ribenji Taim",
+  "romanized_title": "Revenge Time",
   "titles": [
     {
       "language": "ko",
       "title": "리벤지 타임",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "en",
+      "language": "ko-Latn",
       "title": "Revenge Time",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -29,22 +33,22 @@
       "note": null
     }
   ],
-  "description": "**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000083430)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi85LzYvYS9iLzMvYS80L2YvMzViYS80ZGM5Lzg4MmEvOTg5OTIwYjZhMmE5",
+  "description": "At his new job, Kang Se-Won finds himself working under Kwon U-Jin, the very same guy he used to make run errands for him back in school. Just as Kang Se-Won had feared, Kwon U-Jin, true to form, stacks him with last-minute tasks before the end of the workday: buying coffee for the team, moving boxes, fetching documents from the warehouse... He makes him do every single errand imaginable...\n\nIt’s clearly revenge! He’s getting right back at her for their school days! But...why is he getting closer and closer?\n\n *“Stay still.”\n“Uh... Kang Se-Won. It's standing up.”\n“Did you notice?”*\n\nNo way...is this some kind of harassment too...?\n\n(Source: MrBlue, translated)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi83L2IvYi85LzAvMy84LzAvNDQyMi80Y2NlLzhiNjYvOTNhZjI2NTAwY2Nh",
   "total_chapters": "8",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-12-22T00:42:29.906Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T00:33:05.474Z",
+  "last_updated_at": "2026-12-29T00:35:24.936Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -59,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221703,
+      "rating": null,
+      "url": "https://anilist.co/manga/221703"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "hpga5sm",
@@ -68,23 +76,46 @@
     }
   },
   "tag_ids": [
+    158,
+    429,
     46,
     41,
+    180,
     1947,
     16,
     31,
+    9,
+    93,
     1167,
-    57
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "158": "incidental",
+    "180": "incidental",
+    "428": "unweighted",
+    "429": "incidental",
+    "1167": "unweighted",
+    "1947": "core"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.4994,
+    "fanFavouriteDiscoveryScore": 5.4341,
+    "fanFavouriteDiscoveryPercentile": 0.4859
   }
 }

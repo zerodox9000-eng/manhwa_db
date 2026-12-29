@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Trash in the Trash Bin",
-  "mangabaka_title": "Trash in the Trash Bin",
+  "mangabaka_title": "Sseuregineun Sseuregitonge",
   "native_title": "쓰레기는 쓰레기통에",
-  "romanized_title": null,
+  "romanized_title": "Sseuregineun Sseuregitonge",
   "titles": [
     {
       "language": "ko",
       "title": "쓰레기는 쓰레기통에",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Sseuregineun Sseuregitonge",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -23,28 +34,28 @@
     }
   ],
   "description": "Joon-woo hates anything burdensome and just wants to enjoy a variety of pleasures. His line has always been: “As long as you’re okay with me seeing other people, I’ll date you.” But every time, that’s led to being dumped with a “trash” label and another relationship cut short. One day, he matches with Seok-min on an app and has an incredibly satisfying night with him. The next day, Joon-woo discovers that Seok-min is actually a TA in his department. From then on, he finds himself being pulled along by Seok-min—slowly losing the free-spirited lifestyle he thought he’d never give up.\n\n**Original Webtoon:**  \n[Bomtoon](https://www.bomtoon.com/detail/trashinbin), [Lezhin](https://www.lezhin.com/ko/comic/trashinbin)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi81L2QvNS81LzMvNC8yL2QvYjk0Yi80N2JhLzk2OWQvMjk0YWE2ZDI4NDRj",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82L2MvYy9kLzYvNS9kLzIvMTQ4Yy80ZmI1Lzk3NDMvNTIzMzg3OWEwNmU3",
   "total_chapters": "5",
   "status": "completed",
-  "content_rating": "safe",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2022,
   "published": {
-    "start_date": "2022-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2022-08-31",
+    "end_date": "2022-09-01",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:45:01.176Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-23T21:17:22.151Z",
+  "last_updated_at": "2026-12-28T03:46:22.206Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Hoeng Gyeok Mak"
+    "Hoenggyeongmak"
   ],
   "artists": [
-    "Hoeng Gyeok Mak"
+    "Hoenggyeongmak"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/326280",
@@ -52,7 +63,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221705,
+      "rating": null,
+      "url": "https://anilist.co/manga/221705"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "b7hxo8f",
@@ -61,20 +76,37 @@
     }
   },
   "tag_ids": [
+    257,
+    180,
     16,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "257": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.2294,
+    "fanFavouriteDiscoveryScore": 5.3327,
+    "fanFavouriteDiscoveryPercentile": 0.2294
   },
   "context": {
     "primaryProfile": "modern-korea",

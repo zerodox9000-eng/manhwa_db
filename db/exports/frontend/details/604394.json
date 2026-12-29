@@ -4,13 +4,15 @@
   "type": "manhwa",
   "display_title": "Bound by Blood",
   "mangabaka_title": "Bound by Blood",
-  "native_title": "[금기해방구역 단편선] 피는 속일 수 없듯이",
+  "native_title": "피는 속일 수 없듯이",
   "romanized_title": "Pi-neun Sogil Su Eobdeushi",
   "titles": [
     {
       "language": "ko",
       "title": "피는 속일 수 없듯이",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -24,41 +26,59 @@
     {
       "language": "en",
       "title": "Bound by Blood",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Just as Blood Cannot Be Deceived",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
       "language": "ko-Latn",
       "title": "Pi-neun Sogil Su Eobdeushi",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Pineun Sogil Su Eopdeusi",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Prince So Jin has lost the war, and now he's losing his little sister, too. To spare her from her wedding night with Ha Seo, the brutal enemy general known as the Blood-Eyed Demon, Jin drugs the groom. But one look at the man's scarred face stops him cold. Ha Seo is Jin's older brother, the rightful heir Jin left for dead years ago. Now he's back to collect, and Jin will pay for it with everything he has. *(Source: Lezhin US)*\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081580)\n\n**Official Translations:**  \n[English](https://www.lezhinus.com/en/comic/boundbyblood)\n\n##### Note: All official tranlsations are uncensored.",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9kL2MvZi9hLzgvNC8wLzMvOWI0OS80MjljLzk2ZmUvMGVhZWE5ZTU1MDlm",
+  "description": "Prince So Jin has lost the war, and now he's losing his little sister, too. To spare her from her wedding night with Ha Seo, the brutal enemy general known as the Blood-Eyed Demon, Jin drugs the groom. But one look at the man's scarred face stops him cold. Ha Seo is Jin's older brother, the rightful heir Jin left for dead years ago. Now he's back to collect, and Jin will pay for it with everything he has.\n\n(Source: Lezhin US)\n\n*Note: Includes one extra chapter.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jLzMvZC8xLzkvMi9hL2QvMzI1YS80ZTE5LzkxY2UvMWE1NDM5NzE3NWYw",
   "total_chapters": "9",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-24",
+    "end_date": "2026-11-05",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-27T22:00:32.556Z",
+  "last_updated_at": "2026-12-28T22:03:14.404Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Face Park"
+    "Mi-Nam Park"
   ],
   "artists": [
-    "Face Park"
+    "Mi-Nam Park"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604394",
@@ -66,7 +86,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221742,
+      "rating": null,
+      "url": "https://anilist.co/manga/221742"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "11sfh2f",
@@ -76,19 +100,37 @@
   },
   "tag_ids": [
     41,
+    180,
     16,
     31,
-    45
+    9,
+    45,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "45": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 0.2294,
+    "fanFavouriteDiscoveryScore": 5.3327,
+    "fanFavouriteDiscoveryPercentile": 0.2294
   }
 }

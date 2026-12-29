@@ -2,7 +2,7 @@
   "id": 604356,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Star Moving Straight Ahead",
+  "display_title": "Guiding Star",
   "mangabaka_title": "Jikjinui Byeol",
   "native_title": "직진의 별",
   "romanized_title": "Jikjin-eui Byeol",
@@ -12,6 +12,15 @@
       "title": "직진의 별",
       "traits": [
         "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Guiding Star",
+      "traits": [
+        "official"
       ],
       "is_primary": true,
       "note": null
@@ -36,7 +45,7 @@
       "language": "en",
       "title": "Star Moving Straight Ahead",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -66,7 +75,7 @@
   "total_chapters": "6",
   "status": "completed",
   "content_rating": "safe",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-09-16",
@@ -76,7 +85,7 @@
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-26T10:23:00.242Z",
+  "last_updated_at": "2026-12-28T19:23:13.516Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -135,9 +144,9 @@
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 32.8242,
-    "popularityPercentile": 8.1165,
-    "fanFavouriteDiscoveryScore": 8.8906,
-    "fanFavouriteDiscoveryPercentile": 7.6164
+    "fanRatioPercentile": 33.0319,
+    "popularityPercentile": 8.2124,
+    "fanFavouriteDiscoveryScore": 8.9991,
+    "fanFavouriteDiscoveryPercentile": 7.7063
   }
 }
