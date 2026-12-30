@@ -76,7 +76,7 @@
   },
   "first_seen_at": "2026-06-10T15:38:39.044Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-28T05:49:42.927Z",
+  "last_updated_at": "2026-12-29T11:43:10.008Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -138,12 +138,14 @@
     31,
     776,
     3205,
+    360,
     673,
     18,
     9,
     1151,
     128,
     5,
+    227,
     45,
     4139,
     26,
@@ -152,7 +154,9 @@
     428,
     7332
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    227
+  ],
   "tag_weights": {
     "5": "defining",
     "9": "defining",
@@ -165,7 +169,9 @@
     "93": "unweighted",
     "108": "unweighted",
     "128": "core",
+    "227": "incidental",
     "260": "core",
+    "360": "incidental",
     "428": "unweighted",
     "449": "core",
     "587": "core",
@@ -199,16 +205,16 @@
     "7549": "defining"
   },
   "stats": {
-    "popularity": 288,
+    "popularity": 291,
     "favourites": 4,
     "meanScore": 74
   },
   "analytics": {
-    "fanFavouriteRaw": 1.3889,
-    "fanRatioPercentile": 65.0246,
-    "popularityPercentile": 56.3128,
-    "fanFavouriteDiscoveryScore": 62.0165,
-    "fanFavouriteDiscoveryPercentile": 69.8563
+    "fanFavouriteRaw": 1.3746,
+    "fanRatioPercentile": 64.8432,
+    "popularityPercentile": 56.3845,
+    "fanFavouriteDiscoveryScore": 61.8604,
+    "fanFavouriteDiscoveryPercentile": 69.6526
   },
   "context": {
     "primaryProfile": "euro-fantasy",

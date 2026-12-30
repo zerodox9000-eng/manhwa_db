@@ -2,10 +2,10 @@
   "id": 604392,
   "state": "active",
   "type": "manhwa",
-  "display_title": "PPP (Bakdam)",
-  "mangabaka_title": "PPP (Bakdam)",
-  "native_title": "[BL 단편선] 포포포",
-  "romanized_title": "PPP (Bakdam)",
+  "display_title": "PPP",
+  "mangabaka_title": "PPP",
+  "native_title": "ㅍㅍㅍ",
+  "romanized_title": "Ppp",
   "titles": [
     {
       "language": "ko",
@@ -23,9 +23,27 @@
     },
     {
       "language": "ko-Latn",
+      "title": "Ppp",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "PPP",
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
       "title": "PPP (Bakdam)",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -38,12 +56,14 @@
     {
       "language": "ko",
       "title": "ㅍㅍㅍ",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Two months into college, freshman Cheongjeong loses his virginity to his roommate, Hari. The twist? Hari and his best friend Papi are already together, and they want a third. Soon the trio is living by strict rules: no secrets, no pairing off, and the three of them always come first. But when Papi quietly leaves to study abroad, Cheongjeong finds out he was part of a plan all along. Was he ever really one of them, or just the one keeping the seat warm? *(Source: Lezhin US)*\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081575)\n\n**Official Translations:**  \n[English](https://www.lezhinus.com/en/comic/ppp)\n\n##### Note: All official translations are uncensored.",
+  "description": "Two months into college, freshman Cheong-Jeong loses his virginity to his roommate, Ha-Ri. The twist? Hari and his best friend Papi are already together, and they want a third. Soon the trio is living by strict rules: no secrets, no pairing off, and the three of them always come first. But when Papi quietly leaves to study abroad, Cheong-Jeong finds out he was part of a plan all along. Was he ever really one of them, or just the one keeping the seat warm?\n\n(Source: Lezhin US)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mL2QvMi83L2MvZS8wL2UvODQ0MS80ZGUwLzg2ZmEvZTNmMGJmNjM3NzUy",
   "total_chapters": "9",
   "status": "completed",
@@ -51,21 +71,21 @@
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-24",
+    "end_date": "2026-11-05",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T16:11:44.600Z",
+  "last_updated_at": "2026-12-29T16:12:53.030Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Bakdam"
+    "Sseu-Dam Park"
   ],
   "artists": [
-    "Bakdam"
+    "Sseu-Dam Park"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604392",
@@ -73,7 +93,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221759,
+      "rating": null,
+      "url": "https://anilist.co/manga/221759"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "7ffopt8",
@@ -87,17 +111,39 @@
     671,
     41,
     173,
-    16
+    180,
+    16,
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "173": "core",
+    "180": "incidental",
+    "257": "core",
+    "428": "unweighted",
+    "671": "core",
+    "1163": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 5,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 59
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0253,
+    "popularityPercentile": 1.5919,
+    "fanFavouriteDiscoveryScore": 5.859,
+    "fanFavouriteDiscoveryPercentile": 1.4907
   }
 }

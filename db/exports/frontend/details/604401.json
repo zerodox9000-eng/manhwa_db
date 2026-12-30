@@ -4,13 +4,15 @@
   "type": "manhwa",
   "display_title": "Strangers by Blood",
   "mangabaka_title": "Strangers by Blood",
-  "native_title": "[금기해방구역 단편선] 우애 깊은 형제",
-  "romanized_title": "Wooae Kipeun Hyungje",
+  "native_title": "우애 깊은 형제",
+  "romanized_title": "Uae Gipeun Hyeongje",
   "titles": [
     {
       "language": "ko",
       "title": "우애 깊은 형제",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -31,7 +33,18 @@
     {
       "language": "en",
       "title": "Strangers by Blood",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Uae Gipeun Hyeongje",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -39,26 +52,26 @@
       "language": "ko-Latn",
       "title": "Wooae Kipeun Hyungje",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     }
   ],
-  "description": "At fourteen, Kim Minjun's life changes when his father remarries, bringing Lim Jeongwu into the family. Though they start out as awkward strangers, the two gradually become inseparable. To Minjun, Jeongwu is simply a shy, innocent stepbrother who needs someone to look after him.\n\nBut as the years pass, Jeongwu begins crossing boundaries Minjun never expected. What starts as harmless affection slowly becomes something far more possessive. When Minjun realizes their relationship has gone too far, he decides it's time to put an end to Jeongwu's increasingly troubling behavior.\n\nThere's just one problem: Jeongwu has no intention of letting him go.\n\nBehind that sweet, awkward smile lies an obsession Minjun never saw coming. *(Source: Lezhin US)*\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081573)\n\n**Official Translations:**  \n[English](https://www.lezhinus.com/en/comic/strangers_blood)\n\n##### Note: All official translations are uncensored.",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mL2MvMC9mLzcvZi81LzAvNjg1OC80Mzc0Lzk0YjUvOWE0N2FiNGI0MTJm",
+  "description": "At fourteen, Kim Min-Jun's life changes when his father remarries, bringing Lim Jeong-Wu into the family. Though they start out as awkward strangers, the two gradually become inseparable. To Min-Jun, Jeong-Wu is simply a shy, innocent stepbrother who needs someone to look after him. But as the years pass, Jeong-Wu begins crossing boundaries Min-Jun never expected. What starts as harmless affection slowly becomes something far more possessive. When Min-Jun realizes their relationship has gone too far, he decides it's time to put an end to Jeong-Wu's increasingly troubling behavior. There's just one problem: Jeong-Wu has no intention of letting him go. Behind that sweet, awkward smile lies an obsession Min-Jun never saw coming.\n\n(Source: Lezhin US)\n\n*Note: Includes two extra chapters.*",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80LzkvYi81LzQvOC9jL2QvYmYxZS80MzEwL2I0NzUvMzM3OTI3ODQ3Zjcx",
   "total_chapters": "8",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-24",
+    "end_date": "2026-11-05",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T22:42:15.438Z",
+  "last_updated_at": "2026-12-29T22:44:01.184Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -73,7 +86,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221760,
+      "rating": null,
+      "url": "https://anilist.co/manga/221760"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "l3q35no",
@@ -82,19 +99,38 @@
     }
   },
   "tag_ids": [
+    755,
     41,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted",
+    "755": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 3,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 40
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0253,
+    "popularityPercentile": 0.7218,
+    "fanFavouriteDiscoveryScore": 5.5176,
+    "fanFavouriteDiscoveryPercentile": 0.6813
   }
 }

@@ -55,7 +55,7 @@
   },
   "first_seen_at": "2026-06-10T15:40:09.234Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-28T09:43:42.982Z",
+  "last_updated_at": "2026-12-29T09:44:38.137Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -90,8 +90,10 @@
     3735,
     158,
     2397,
+    885,
     2828,
     106,
+    880,
     97,
     36,
     22,
@@ -109,7 +111,9 @@
     428,
     7332
   ],
-  "spoiler_tag_ids": [],
+  "spoiler_tag_ids": [
+    885
+  ],
   "tag_weights": {
     "9": "defining",
     "10": "defining",
@@ -127,6 +131,8 @@
     "228": "defining",
     "342": "defining",
     "428": "unweighted",
+    "880": "recurrent",
+    "885": "recurrent",
     "2397": "recurrent",
     "2828": "defining",
     "3735": "core",
@@ -134,16 +140,16 @@
     "7332": "unweighted"
   },
   "stats": {
-    "popularity": 424,
+    "popularity": 427,
     "favourites": 3,
     "meanScore": 72
   },
   "analytics": {
-    "fanFavouriteRaw": 0.7075,
-    "fanRatioPercentile": 42.3173,
-    "popularityPercentile": 63.6615,
-    "fanFavouriteDiscoveryScore": 41.2332,
-    "fanFavouriteDiscoveryPercentile": 46.3459
+    "fanFavouriteRaw": 0.7026,
+    "fanRatioPercentile": 42.2799,
+    "popularityPercentile": 63.7369,
+    "fanFavouriteDiscoveryScore": 41.2034,
+    "fanFavouriteDiscoveryPercentile": 46.2934
   },
   "context": {
     "primaryProfile": "romance-core",

@@ -2,8 +2,8 @@
   "id": 599204,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Peach Blossom Land",
-  "mangabaka_title": "Mureungdowon",
+  "display_title": "Peaches & Cream",
+  "mangabaka_title": "Peaches & Cream",
   "native_title": "무릉도원",
   "romanized_title": "Earthly Paradise (GuGu)",
   "titles": [
@@ -57,6 +57,15 @@
       "language": "en",
       "title": "Peach Blossom Land",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Peaches & Cream",
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -73,7 +82,7 @@
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-08-06",
@@ -83,7 +92,7 @@
   },
   "first_seen_at": "2026-08-08T02:38:24.102Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T04:44:43.070Z",
+  "last_updated_at": "2026-12-29T22:22:28.062Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -134,15 +143,15 @@
     "428": "unweighted"
   },
   "stats": {
-    "popularity": 32,
+    "popularity": 33,
     "favourites": null,
     "meanScore": 45
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 33.0319,
-    "popularityPercentile": 17.0997,
-    "fanFavouriteDiscoveryScore": 14.5297,
-    "fanFavouriteDiscoveryPercentile": 15.4126
+    "fanRatioPercentile": 33.0253,
+    "popularityPercentile": 17.3895,
+    "fanFavouriteDiscoveryScore": 14.7236,
+    "fanFavouriteDiscoveryPercentile": 15.6358
   }
 }

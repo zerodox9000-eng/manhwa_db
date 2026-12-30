@@ -2,7 +2,7 @@
   "id": 615053,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Cheoeum Haneun Mopsseul Jit",
+  "display_title": "The First Sin",
   "mangabaka_title": "Cheoeum Haneun Mopsseul Jit",
   "native_title": "처음 하는 몹쓸 짓",
   "romanized_title": "Cheoeum Haneun Mopsseul Jit",
@@ -24,9 +24,16 @@
       ],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "en",
+      "title": "The First Sin",
+      "traits": [],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": null,
+  "description": "**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=859351), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15217477)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82L2UvNS83LzMvMy9lLzUvZTg2My80ZmJlLzg4ZDEvMGYwOGMxNGNhNTdk",
   "total_chapters": null,
   "status": "releasing",
@@ -41,7 +48,7 @@
   },
   "first_seen_at": "2026-12-29T00:51:50.146Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T13:16:03.553Z",
+  "last_updated_at": "2026-12-29T18:31:32.133Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -63,9 +70,14 @@
       "url": "https://anilist.co/manga/221729"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "kovfz3o",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/kovfz3o"
+    }
   },
   "tag_ids": [
+    43,
     108,
     9,
     93,
@@ -75,21 +87,22 @@
   "spoiler_tag_ids": [],
   "tag_weights": {
     "9": "defining",
+    "43": "defining",
     "57": "unweighted",
     "93": "unweighted",
     "108": "unweighted",
     "428": "unweighted"
   },
   "stats": {
-    "popularity": null,
-    "favourites": null,
+    "popularity": 7,
+    "favourites": 1,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 33.0319,
-    "popularityPercentile": 0.2294,
-    "fanFavouriteDiscoveryScore": 5.3327,
-    "fanFavouriteDiscoveryPercentile": 0.2294
+    "fanFavouriteRaw": 14.2857,
+    "fanRatioPercentile": 99.8044,
+    "popularityPercentile": 2.8668,
+    "fanFavouriteDiscoveryScore": 19.3068,
+    "fanFavouriteDiscoveryPercentile": 20.6543
   }
 }

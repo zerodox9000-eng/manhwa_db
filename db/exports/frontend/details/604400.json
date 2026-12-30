@@ -4,13 +4,15 @@
   "type": "manhwa",
   "display_title": "Roadkill",
   "mangabaka_title": "Roadkill",
-  "native_title": "[금기해방구역 단편선] 로드킬",
-  "romanized_title": null,
+  "native_title": "로드킬",
+  "romanized_title": "Roadkill",
   "titles": [
     {
       "language": "ko",
       "title": "로드킬",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -24,12 +26,23 @@
     {
       "language": "en",
       "title": "Roadkill",
-      "traits": [],
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Roadkill",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Jeong Jin-oh has it all: he went first overall in the draft, he has a championship ring, and he has the family he always wanted. His wife Hana is expecting their first child. Her older brother Suhan, the quiet neighbor whose home-cooked meals once filled Jin-oh's lonely teenage years, is finally back in his life.\n\nThen a motorcycle comes out of nowhere.\n\nJin-oh wakes up with a shattered body, a baseball career that may be over, and gaps in his memory he can't explain. Suhan is now a nurse at the hospital treating him, and he never leaves Jin-oh's side. He changes the IV. He adjusts the medication. He promises everything will be okay.\n\nBut the days keep slipping away, and the questions keep piling up. As for the hit-and-run rider, Jin-oh remembers only a tall figure in a black helmet. It may be someone he already knows.\n\nHow far would you go for a love that was never returned? *(Source: Lezhin US)*\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081574)\n\n**Official Translations:**  \n[English](https://www.lezhinus.com/en/comic/roadkill)\n\n##### Note: All official translations are uncensored.",
+  "description": "Jeong Jin-Oh has it all: he went first overall in the draft, he has a championship ring, and he has the family he always wanted. His wife Hana is expecting their first child. Her older brother Su-Han, the quiet neighbor whose home-cooked meals once filled Jin-Oh's lonely teenage years, is finally back in his life. Then a motorcycle comes out of nowhere. \n\nJin-Oh wakes up with a shattered body, a baseball career that may be over, and gaps in his memory he can't explain. Su-Han is now a nurse at the hospital treating him, and he never leaves Jin-Oh's side. He changes the IV. He adjusts the medication. He promises everything will be okay. But the days keep slipping away, and the questions keep piling up. As for the hit-and-run rider, Jin-oh remembers only a tall figure in a black helmet. It may be someone he already knows. How far would you go for a love that was never returned?\n\n(Source: Lezhin US)\n\n*Note: Includes two extra chapters.*",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iLzYvOC9mL2IvMy8zL2EvNjI3NC80ZDRjLzgyN2UvN2Y4MjBkNTY2ODQ0",
   "total_chapters": "9",
   "status": "completed",
@@ -37,21 +50,21 @@
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-24",
+    "end_date": "2026-11-05",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T19:51:37.415Z",
+  "last_updated_at": "2026-12-29T19:52:34.355Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "UHM Seongbin"
+    "Seong-Bin Eom"
   ],
   "artists": [
-    "UHM Seongbin"
+    "Seong-Bin Eom"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604400",
@@ -59,7 +72,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221761,
+      "rating": null,
+      "url": "https://anilist.co/manga/221761"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "ngvqgif",
@@ -69,18 +86,35 @@
   },
   "tag_ids": [
     41,
+    180,
     16,
-    31
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 3,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 40
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0253,
+    "popularityPercentile": 0.7218,
+    "fanFavouriteDiscoveryScore": 5.5176,
+    "fanFavouriteDiscoveryPercentile": 0.6813
   }
 }

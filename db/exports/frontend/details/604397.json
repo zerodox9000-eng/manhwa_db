@@ -4,13 +4,15 @@
   "type": "manhwa",
   "display_title": "Student's Pet",
   "mangabaka_title": "Student's Pet",
-  "native_title": "[금기해방구역 단편선] 체벌교사체벌",
-  "romanized_title": "Chebeol Gyosa Chebeol",
+  "native_title": "체벌교사체벌",
+  "romanized_title": "Chebeolgyosachebeol",
   "titles": [
     {
       "language": "ko",
       "title": "체벌교사체벌",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -23,42 +25,53 @@
     },
     {
       "language": "ko-Latn",
-      "title": "Chebeol Gyosa Chebeol",
-      "traits": [],
+      "title": "Chebeolgyosachebeol",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
       "language": "en",
-      "title": "Student's Pet",
+      "title": "Corporal Punishment by Teachers",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Student's Pet",
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "Years ago, Kwon Gyowon was the kind of teacher who used \"discipline\" as an excuse to beat his students, and Lee Hakdo was one of the kids who suffered for it.\n\nNow Gyowon has lost his job, been divorced, and is living a dead-end life all alone. Then one day, the repairman who shows up at his door turns out to be Hakdo.\n\nWhen Hakdo leaves without saying much of anything, Gyowon breathes a sigh of relief. But it's far too soon to relax... *(Source: Lezhin US)*\n\n**Original Webtoon:**  \n[MrBlue](https://www.mrblue.com/webtoon/wt_000081572)\n\n**Official Translations:**  \n[English](https://www.lezhinus.com/en/comic/studentspet)\n\n##### Note: All official translations are uncensored.",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9mL2QvMC83LzgvOC9mL2MvZjU4NC80OWFmLzhjZWIvNGIyZDYzMzMzN2M2",
+  "description": "Years ago, Kwon Gyo-Won was the kind of teacher who used “discipline” as an excuse to beat his students, and Lee Hak-Do was one of the kids who suffered for it. Now Gyo-Won has lost his job, been divorced, and is living a dead-end life all alone. Then one day, the repairman who shows up at his door turns out to be Hak-Do. When Hak-Do leaves without saying much of anything, Gyo-Won breathes a sigh of relief. But it’s far too soon to relax…\n\n(Source: Lezhin US)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jL2MvNS9iL2MvYS9mL2IvYzYyZS80YjhhLzg2YWYvMjY3M2M5MWZlZjJk",
   "total_chapters": "5",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": true,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-09-24",
+    "end_date": "2026-11-05",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-09-19T05:03:46.247Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T22:12:22.282Z",
+  "last_updated_at": "2026-12-29T22:13:53.482Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Chae Yun-seo"
+    "Yun-Seo Chae"
   ],
   "artists": [
-    "BuBe"
+    "Beobe"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/604397",
@@ -66,7 +79,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221740,
+      "rating": 42,
+      "url": "https://anilist.co/manga/221740"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "hnd0dvs",
@@ -81,11 +98,13 @@
     808,
     107,
     175,
+    106,
     880,
     4177,
     41,
     95,
     1079,
+    180,
     1947,
     16,
     31,
@@ -93,20 +112,50 @@
     3618,
     227,
     1004,
+    93,
     1167,
-    57
+    57,
+    428
   ],
   "spoiler_tag_ids": [
     4177
   ],
+  "tag_weights": {
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "95": "core",
+    "106": "incidental",
+    "107": "unweighted",
+    "175": "core",
+    "180": "incidental",
+    "227": "core",
+    "235": "core",
+    "428": "unweighted",
+    "808": "core",
+    "880": "core",
+    "1004": "core",
+    "1079": "unweighted",
+    "1167": "unweighted",
+    "1374": "core",
+    "1378": "core",
+    "1387": "core",
+    "1947": "core",
+    "3618": "core",
+    "4177": "core"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 12,
     "favourites": null,
-    "meanScore": null
+    "meanScore": 42
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0253,
+    "popularityPercentile": 6.3406,
+    "fanFavouriteDiscoveryScore": 8.0131,
+    "fanFavouriteDiscoveryPercentile": 5.9427
   }
 }

@@ -2,8 +2,8 @@
   "id": 603981,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Neoreul Meongneun Bam",
-  "mangabaka_title": "Neoreul Meongneun Bam",
+  "display_title": "The Night Devours",
+  "mangabaka_title": "The Night Devours",
   "native_title": "너를 먹는 밤",
   "romanized_title": "Neoreul Meongneun Bam",
   "titles": [
@@ -31,17 +31,26 @@
       "note": null
     },
     {
-      "language": "en",
-      "title": "Neoreul Meongneun Bam",
-      "traits": [],
-      "is_primary": true,
-      "note": null
-    },
-    {
       "language": "ko-Latn",
       "title": "Neoreul Meongneun Bam",
       "traits": [
         "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Neoreul Meongneun Bam",
+      "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "The Night Devours",
+      "traits": [
+        "official"
       ],
       "is_primary": true,
       "note": null
@@ -66,7 +75,7 @@
   "total_chapters": "10",
   "status": "completed",
   "content_rating": "erotica",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-09-15",
@@ -76,7 +85,7 @@
   },
   "first_seen_at": "2026-09-15T05:19:50.254Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-28T18:04:50.816Z",
+  "last_updated_at": "2026-12-29T18:04:30.457Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -93,7 +102,7 @@
   "source": {
     "anilist": {
       "id": 216821,
-      "rating": 76,
+      "rating": 75,
       "url": "https://anilist.co/manga/216821"
     },
     "animeplanet": null,
@@ -157,15 +166,15 @@
     "4777": "core"
   },
   "stats": {
-    "popularity": 484,
+    "popularity": 490,
     "favourites": 1,
     "meanScore": 75
   },
   "analytics": {
-    "fanFavouriteRaw": 0.2066,
-    "fanRatioPercentile": 33.2748,
-    "popularityPercentile": 66.0638,
-    "fanFavouriteDiscoveryScore": 32.5738,
-    "fanFavouriteDiscoveryPercentile": 33.9159
+    "fanFavouriteRaw": 0.2041,
+    "fanRatioPercentile": 33.2614,
+    "popularityPercentile": 66.2395,
+    "fanFavouriteDiscoveryScore": 32.5706,
+    "fanFavouriteDiscoveryPercentile": 33.8887
   }
 }
