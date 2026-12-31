@@ -3,14 +3,25 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "The Man Beyond the Wall",
-  "mangabaka_title": "The Man Beyond the Wall",
-  "native_title": "墙那边的大叔",
-  "romanized_title": null,
+  "mangabaka_title": "Byeong Neomeo Ajeossi",
+  "native_title": "벽 너머 아저씨",
+  "romanized_title": "Byeong Neomeo Ajeossi",
   "titles": [
     {
       "language": "ko",
       "title": "벽 너머 아저씨",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Byeong Neomeo Ajeossi",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -37,29 +48,29 @@
     }
   ],
   "description": "A man who smokes on his balcony every day. He has a fierce face and an aloof personality, yet he's secretly caring. He was a man I would never, ever have anything to do with... At least, not until the night I was chased by a stalker and desperately blurted out a lie just to make it through: \"Honey, I'm home...!\"\n\n**Original Webtoon:**  \nR19: [Naver Series](https://series.naver.com/comic/detail.series?productNo=15016440), [Bomtoon](https://www.bomtoon.com/detail/Behind_the_wall), [Lezhin](https://www.lezhin.com/ko/comic/wall_neighbor)  \nR15: [Naver Series](https://series.naver.com/comic/detail.series?productNo=15016443), [Bomtoon](https://www.bomtoon.com/detail/Behind_the_wall_15), [Lezhin](https://www.lezhin.com/ko/comic/wall_neighbor_15)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80L2IvMi8zLzMvNy85L2IvZTk3Yi80MTBmLzhkZWUvOThmNWQwZjY3MzFl",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi81LzgvNS9kLzgvZi81LzYvMDk4NC80YzE3L2E0Y2MvYmMzZmVjZGU1YmEz",
   "total_chapters": "10",
   "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-20",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-11-26T00:42:26.973Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-29T08:26:04.643Z",
+  "last_updated_at": "2026-12-30T08:26:44.719Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Maru the Red",
+    "MARUCOMICS",
     "Sanjago"
   ],
   "artists": [
-    "Baem Dalpaengyi"
+    "Baemdalpaengi"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/612022",
@@ -67,7 +78,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221799,
+      "rating": null,
+      "url": "https://anilist.co/manga/221799"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "vdpox0p",
@@ -77,19 +92,37 @@
   },
   "tag_ids": [
     43,
+    108,
     46,
     41,
-    9
+    31,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "41": "defining",
+    "43": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 1,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0389,
+    "popularityPercentile": 0.1821,
+    "fanFavouriteDiscoveryScore": 5.3162,
+    "fanFavouriteDiscoveryPercentile": 0.1821
   }
 }

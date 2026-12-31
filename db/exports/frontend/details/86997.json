@@ -2,14 +2,32 @@
   "id": 86997,
   "state": "active",
   "type": "manhwa",
-  "display_title": "A Romantic Ending With My 2D Boyfriend!",
+  "display_title": "A Romantic Ending with My 2D Boyfriend!",
   "mangabaka_title": "A Romantic Ending with My 2D Boyfriend!",
-  "native_title": "2D 남친과 엔딩을 보는 법",
-  "romanized_title": null,
+  "native_title": "남친과 엔딩을 보는 법",
+  "romanized_title": "2D Namchingwa Ending-eul Boneun Beop",
   "titles": [
     {
       "language": "ko",
+      "title": "남친과 엔딩을 보는 법",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "ko",
       "title": "2D 남친과 엔딩을 보는 법",
+      "traits": [
+        "native"
+      ],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "2D Namchingwa Ending-eul Boneun Beop",
       "traits": [
         "native"
       ],
@@ -32,8 +50,10 @@
     },
     {
       "language": "en",
-      "title": "A Romantic Ending With My 2D Boyfriend!",
-      "traits": [],
+      "title": "A Romantic Ending with My 2D Boyfriend!",
+      "traits": [
+        "official"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -59,29 +79,29 @@
       "note": null
     }
   ],
-  "description": "From flirts to mama's boys to married men, intentionally Sun Choi keeps dating men like those. Promising to herself, not to date men like those ever again, she developed a game called 'Dating Simulation.' Since its release is just around the corner that she went to work even on the weekend and played the game as a developer. She plays a 'share house version' where you can meet various men of various classes all at once. However, she gets wakes up in the game as the female character.\n\n**Original Webtoon:**  \n[KakaoPage](https://page.kakao.com/content/60108596), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14960791), [Bomtoon](https://www.bomtoon.com/detail/My_2D_Boyfriend)\n\n**Official Translations:**  \n[English](https://manta.net/en/series/a-romantic-ending-with-my-2d-boyfriend?seriesId=2925),\n[Thai](https://www.webtoons.com/th/romance/2dboyfriends/list?title_no=5247), [T.Chinese](https://www.webtoons.com/zh-hant/romance/2dboyfriends/list?title_no=5288)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zL2UvYS81L2UvNS8wLzcvODMzMi80YWRjL2JhYTgvOGFkMGI4Y2I2NzMz",
+  "description": "From flirts to mama’s boys to married men, intentionally Sun Choi keeps dating men like those. Promising to herself, not to date men like those ever again, she developed a game called ‘Dating Simulation.’ Since its release is just around the corner that she went to work even on the weekend and played the game as a developer. She plays a ‘share house version’ where you can meet various men of various classes all at once. However, she gets wakes up in the game as the female character.\n\n(Source: Manta)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jL2EvOC85LzQvMS9mL2UvNzg1Zi80ODM3L2IyYzcvZDlhMDZmNWM4Mjlk",
   "total_chapters": "48",
   "status": "completed",
   "content_rating": "safe",
   "is_licensed": true,
   "year": 2022,
   "published": {
-    "start_date": "2022-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2022-07-26",
+    "end_date": "2023-04-11",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-06-10T15:45:01.175Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-26T10:25:11.178Z",
+  "last_updated_at": "2026-12-30T03:16:13.251Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Geulmoowon"
+    "Geulmuwon"
   ],
   "artists": [
-    "GUNGAM"
+    "Gungam"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/86997",
@@ -89,7 +109,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221803,
+      "rating": null,
+      "url": "https://anilist.co/manga/221803"
+    },
     "animeplanet": {
       "id": "a-romantic-ending-with-my-2d-boyfriend",
       "rating": null,
@@ -103,6 +127,7 @@
   },
   "tag_ids": [
     40,
+    108,
     36,
     31,
     9,
@@ -112,15 +137,28 @@
     7332
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "31": "defining",
+    "36": "defining",
+    "40": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "108": "unweighted",
+    "428": "unweighted",
+    "7332": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.0389,
+    "popularityPercentile": 0.445,
+    "fanFavouriteDiscoveryScore": 5.4147,
+    "fanFavouriteDiscoveryPercentile": 0.4315
   },
   "context": {
     "primaryProfile": "engineering-builder",
