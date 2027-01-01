@@ -115,7 +115,7 @@
   },
   "first_seen_at": "2026-06-10T15:48:24.821Z",
   "first_seen_at_is_trusted": false,
-  "last_updated_at": "2026-12-30T13:21:34.606Z",
+  "last_updated_at": "2026-12-31T13:21:56.994Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -166,6 +166,9 @@
     4966,
     1205,
     107,
+    283,
+    679,
+    3362,
     1675,
     648,
     449,
@@ -181,6 +184,7 @@
     14,
     15,
     41,
+    3116,
     109,
     100,
     370,
@@ -200,6 +204,7 @@
     44,
     1153,
     241,
+    673,
     18,
     3070,
     9,
@@ -214,6 +219,8 @@
     7332
   ],
   "spoiler_tag_ids": [
+    283,
+    679,
     3736,
     511,
     228
@@ -243,8 +250,9 @@
     "228": "defining",
     "235": "core",
     "241": "unweighted",
-    "248": "unweighted",
+    "248": "incidental",
     "262": "defining",
+    "283": "incidental",
     "286": "recurrent",
     "303": "incidental",
     "315": "core",
@@ -257,6 +265,8 @@
     "511": "recurrent",
     "600": "defining",
     "648": "defining",
+    "673": "incidental",
+    "679": "incidental",
     "893": "defining",
     "985": "defining",
     "1006": "defining",
@@ -270,12 +280,14 @@
     "3058": "defining",
     "3070": "recurrent",
     "3090": "core",
+    "3116": "incidental",
     "3129": "core",
     "3164": "core",
     "3315": "defining",
     "3358": "defining",
+    "3362": "unweighted",
     "3660": "defining",
-    "3736": "defining",
+    "3736": "recurrent",
     "4219": "defining",
     "4966": "recurrent",
     "5268": "recurrent",
@@ -284,16 +296,16 @@
     "7550": "defining"
   },
   "stats": {
-    "popularity": 1651,
+    "popularity": 1656,
     "favourites": 144,
     "meanScore": 85
   },
   "analytics": {
-    "fanFavouriteRaw": 8.722,
-    "fanRatioPercentile": 99.5145,
-    "popularityPercentile": 85.8472,
-    "fanFavouriteDiscoveryScore": 99.1043,
-    "fanFavouriteDiscoveryPercentile": 99.8247
+    "fanFavouriteRaw": 8.6957,
+    "fanRatioPercentile": 99.5084,
+    "popularityPercentile": 85.8788,
+    "fanFavouriteDiscoveryScore": 99.0993,
+    "fanFavouriteDiscoveryPercentile": 99.8249
   },
   "context": {
     "primaryProfile": "business-career-regression",

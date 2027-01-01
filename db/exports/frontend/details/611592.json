@@ -2,8 +2,8 @@
   "id": 611592,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Bewitchment 1953",
-  "mangabaka_title": "Hyeonhok 1953",
+  "display_title": "Delusion 1953",
+  "mangabaka_title": "Delusion 1953",
   "native_title": "현혹 1953",
   "romanized_title": "Hyeonhok 1953",
   "titles": [
@@ -20,14 +20,16 @@
       "language": "en",
       "title": "Bewitchment 1953",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
       "language": "en",
       "title": "Delusion 1953",
-      "traits": [],
-      "is_primary": false,
+      "traits": [
+        "official"
+      ],
+      "is_primary": true,
       "note": null
     },
     {
@@ -37,6 +39,13 @@
         "native"
       ],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Portraits of Deception 1953",
+      "traits": [],
+      "is_primary": false,
       "note": null
     },
     {
@@ -54,12 +63,12 @@
       "note": null
     }
   ],
-  "description": "After Song Jeonghwa disappeared in Season 1 of \"[Delusion](https://mangabaka.org/series/0vxwvsu/delusion-hongjacga),\" a young man covered in blood is found in front of the Nammun Hotel, which Yun Iho runs while growing old alone. On his belongings is the name \"Kim Chunseok.\" Suffering from both amnesia and prosopagnosia, he is hired by Yun Iho as the final caregiver of his life. Yun Iho passes away, leaving behind a dying wish to deliver a painting to Song Jeonghwa. Tasked with finding Song Jeonghwa, Chunseok is left at a complete loss.\n\n**Original Webtoon:**    \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=857452), [Naver Series](https://series.naver.com/comic/detail.series?productNo=14986250)",
+  "description": "The year is 1972. Stripped of his memories and unable to recognize faces, Chun-Seok awakens to a fractured world, where a dying wish draws him down a trail of shadows. Entrusted with delivering a secret painting to the elusive Madam Jeong-Hwa Song, he is swept into a web of hunters, cults, and ancient orders hiding far darker truths. He who weaves his fate with a creature of the night may never reclaim the life he once knew, and Chun-Seok’s world is about to change forever.\n\n(Source: WEBTOON)",
   "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi82LzIvZC8wLzUvMS8wLzAvMTg3NS80OWM0L2JmNjUvMzA3MDRkNTk4ZDAw",
-  "total_chapters": null,
+  "total_chapters": "1",
   "status": "releasing",
   "content_rating": "safe",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-11-20",
@@ -69,7 +78,7 @@
   },
   "first_seen_at": "2026-11-21T00:42:23.621Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-30T14:28:44.669Z",
+  "last_updated_at": "2026-12-31T15:51:30.274Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -80,8 +89,10 @@
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611592",
-    "read_en": null,
-    "read_en_all": []
+    "read_en": "https://www.webtoons.com/en/-/-/list?title_no=11832",
+    "read_en_all": [
+      "https://www.webtoons.com/en/-/-/list?title_no=11832"
+    ]
   },
   "source": {
     "anilist": {
@@ -120,15 +131,15 @@
     "428": "unweighted"
   },
   "stats": {
-    "popularity": 12,
+    "popularity": 15,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
     "fanFavouriteRaw": 0,
-    "fanRatioPercentile": 33.0389,
-    "popularityPercentile": 6.2976,
-    "fanFavouriteDiscoveryScore": 7.9947,
-    "fanFavouriteDiscoveryPercentile": 5.9133
+    "fanRatioPercentile": 33.1111,
+    "popularityPercentile": 8.1347,
+    "fanFavouriteDiscoveryScore": 8.9782,
+    "fanFavouriteDiscoveryPercentile": 7.6431
   }
 }

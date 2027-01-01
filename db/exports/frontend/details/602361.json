@@ -2,7 +2,7 @@
   "id": 602361,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Winning With Drawings",
+  "display_title": "Draw to Win",
   "mangabaka_title": "Geurimeuro Seungbu",
   "native_title": "그림으로 승부",
   "romanized_title": "Geurimeuro Seungbu",
@@ -17,6 +17,13 @@
       "note": null
     },
     {
+      "language": "en",
+      "title": "Draw to Win",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "ko-Latn",
       "title": "Geurimeuro Seungbu",
       "traits": [
@@ -26,10 +33,17 @@
       "note": null
     },
     {
+      "language": "fr",
+      "title": "Tout se Joue au Crayon",
+      "traits": [],
+      "is_primary": true,
+      "note": null
+    },
+    {
       "language": "en",
       "title": "Winning With Drawings",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     },
     {
@@ -45,7 +59,7 @@
   "total_chapters": "21",
   "status": "releasing",
   "content_rating": "safe",
-  "is_licensed": false,
+  "is_licensed": true,
   "year": 2026,
   "published": {
     "start_date": "2026-09-09",
@@ -55,7 +69,7 @@
   },
   "first_seen_at": "2026-09-10T05:14:05.367Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-30T22:51:41.174Z",
+  "last_updated_at": "2026-12-31T15:51:27.093Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -108,15 +122,15 @@
     "7550": "incidental"
   },
   "stats": {
-    "popularity": 55,
+    "popularity": 56,
     "favourites": 5,
     "meanScore": 81
   },
   "analytics": {
-    "fanFavouriteRaw": 9.0909,
-    "fanRatioPercentile": 99.582,
-    "popularityPercentile": 25.622,
-    "fanFavouriteDiscoveryScore": 61.2458,
-    "fanFavouriteDiscoveryPercentile": 69.0378
+    "fanFavouriteRaw": 8.9286,
+    "fanRatioPercentile": 99.5219,
+    "popularityPercentile": 25.9327,
+    "fanFavouriteDiscoveryScore": 61.817,
+    "fanFavouriteDiscoveryPercentile": 69.6768
   }
 }

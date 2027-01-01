@@ -2,14 +2,23 @@
   "id": 611983,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Omega Jusikhoesa",
-  "mangabaka_title": "Omega Jusikhoesa",
+  "display_title": "Omega Inc.",
+  "mangabaka_title": "Omega Jusikoesa",
   "native_title": "오메가 주식회사",
   "romanized_title": "Omega Jusikhoesa",
   "titles": [
     {
       "language": "ko",
       "title": "오메가 주식회사",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "Omega Inc.",
       "traits": [],
       "is_primary": true,
       "note": null
@@ -18,34 +27,43 @@
       "language": "ko-Latn",
       "title": "Omega Jusikhoesa",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Omega Jusikoesa",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
-  "description": "An office life filled with thrilling, messy, heart-pounding romance between Omega and Alpha couples working at the same company!\n\n**Original Novel:**  \nVolumes: [RIDI](https://ridibooks.com/books/4516008815), [MrBlue](https://www.mrblue.com/novel/E000164867)  \nChapters: [MrBlue](https://www.mrblue.com/novel/E000164869)\n\n**Original Webtoon:**  \nRIDI",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9jL2EvYS9mL2IvYy9iLzMvNGIwMy80ZmM3L2E4ZDkvZTg5NmNlMzgzM2E5",
-  "total_chapters": null,
-  "status": "unknown",
+  "description": "An office life filled with thrilling, messy, heart-pounding romance between Omega and Alpha couples working at the same company!\n\n**Original Novel:**  \nVolumes: [RIDI](https://ridibooks.com/books/4516008815), [MrBlue](https://www.mrblue.com/novel/E000164867)  \nChapters: [MrBlue](https://www.mrblue.com/novel/E000164869)\n\n**Original Webtoon:**  \n[RIDI](https://ridibooks.com/books/4516013350?_s=instant&_q=%EC%98%A4%EB%A9%94%EA%B0%80+%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&_rdt_sid=search_instant&_rdt_idx=4&_rdt_arg=%EC%98%A4%EB%A9%94%EA%B0%80+%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8zL2YvNS9iL2YvNi9lLzMvM2NmMS80OGI0L2E2ZGMvMGJkNjJiMDUyNzk1",
+  "total_chapters": "7",
+  "status": "completed",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
-    "end_date": null,
-    "start_date_is_estimated": true,
-    "end_date_is_estimated": null
+    "start_date": "2026-12-29",
+    "end_date": "2026-12-29",
+    "start_date_is_estimated": false,
+    "end_date_is_estimated": false
   },
   "first_seen_at": "2026-11-25T00:42:24.519Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-30T23:19:40.108Z",
+  "last_updated_at": "2026-12-31T23:22:28.864Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
     "Dolsak",
-    "Heenok"
+    "Huinok"
   ],
   "artists": [
-    "Hyunsaek"
+    "Saek Hyeon"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/611983",
@@ -53,7 +71,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221875,
+      "rating": null,
+      "url": "https://anilist.co/manga/221875"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "9bjw04l",
@@ -62,21 +84,42 @@
     }
   },
   "tag_ids": [
+    429,
+    118,
     46,
     41,
+    180,
     16,
     31,
-    9
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "9": "defining",
+    "16": "defining",
+    "31": "defining",
+    "41": "defining",
+    "46": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "118": "incidental",
+    "180": "incidental",
+    "428": "unweighted",
+    "429": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.1111,
+    "popularityPercentile": 0.1818,
+    "fanFavouriteDiscoveryScore": 5.3277,
+    "fanFavouriteDiscoveryPercentile": 0.1818
   }
 }

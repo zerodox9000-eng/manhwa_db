@@ -3,14 +3,16 @@
   "state": "active",
   "type": "manhwa",
   "display_title": "Specter (Dagabi)",
-  "mangabaka_title": "Specter (Dagabi)",
-  "native_title": null,
-  "romanized_title": null,
+  "mangabaka_title": "Spectre",
+  "native_title": "스펙터",
+  "romanized_title": "Spectre",
   "titles": [
     {
       "language": "ko",
       "title": "스펙터",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -20,29 +22,38 @@
       "traits": [],
       "is_primary": true,
       "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Spectre",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
     }
   ],
-  "description": "**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=859390), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15223099)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iLzgvZC9mLzQvMy81L2IvYjFlZS80YjM3L2FkNDcvNTU5NDhkMDFlYWU1",
+  "description": "Those who stand above the law. What they fear most is a single man who refuses to give up.\n\nShin Tae-min of the Board of Audit and Inspection, a man who knows no compromise.\n\nThe moment he reopens the records he had buried, a massive force begins to stir. The evidence vanishes, and it's impossible to know whom to trust.\n\nThe price of getting closer to the truth is losing everything.\nBut warnings to stop are merely signals for him to open the next door.\n\n**Original Webtoon:**  \n[Naver Webtoon](https://comic.naver.com/webtoon/list?titleId=859390), [Naver Series](https://series.naver.com/comic/detail.series?productNo=15223099)",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xLzgvNy8wLzkvMi80LzAvZjE5NC80MWUzLzg4MmEvY2QyODBiMjI4MGRi",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-29",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-30T00:42:45.580Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-29T17:31:22.639Z",
+  "last_updated_at": "2027-01-01T00:40:53.318Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
     "Dagabi",
-    "SUO"
+    "Suo"
   ],
   "artists": [
     "Dagabi"
@@ -53,7 +64,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221784,
+      "rating": null,
+      "url": "https://anilist.co/manga/221784"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "uqadb53",
@@ -62,17 +77,34 @@
     }
   },
   "tag_ids": [
-    31
+    7550,
+    31,
+    378,
+    7,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "7": "defining",
+    "31": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "378": "incidental",
+    "428": "unweighted",
+    "7550": "incidental"
+  },
   "stats": {
     "popularity": null,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.1111,
+    "popularityPercentile": 0.1818,
+    "fanFavouriteDiscoveryScore": 5.3277,
+    "fanFavouriteDiscoveryPercentile": 0.1818
   }
 }

@@ -5,39 +5,43 @@
   "display_title": "Revenge Scam",
   "mangabaka_title": "Revenge Scam",
   "native_title": "리벤지 스캠",
-  "romanized_title": null,
+  "romanized_title": "Revenge Scam",
   "titles": [
     {
       "language": "ko",
       "title": "리벤지 스캠",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
     {
-      "language": "en",
+      "language": "ko-Latn",
       "title": "Revenge Scam",
-      "traits": [],
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     }
   ],
   "description": "[Original Webtoon](https://www.bomtoon.com/detail/revenge_scam)",
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi80L2UvNS81L2QvZS9hL2IvZTFkNS80Y2JkL2JkOGYvZDQ3ZGIxNzk3MGVi",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9hLzEvOS81L2UvNy84L2EvNTQzZS80OGRlL2IwN2QvMTMzZjFhYzFmNjhj",
   "total_chapters": "10",
-  "status": "completed",
-  "content_rating": "safe",
+  "status": "releasing",
+  "content_rating": "erotica",
   "is_licensed": false,
   "year": 2026,
   "published": {
-    "start_date": "2026-01-01",
+    "start_date": "2026-12-28",
     "end_date": null,
-    "start_date_is_estimated": true,
+    "start_date_is_estimated": false,
     "end_date_is_estimated": null
   },
   "first_seen_at": "2026-12-29T00:51:50.146Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-30T23:59:02.483Z",
+  "last_updated_at": "2026-12-31T23:59:32.551Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -52,7 +56,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 221844,
+      "rating": null,
+      "url": "https://anilist.co/manga/221844"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "sey5fjp",
@@ -61,17 +69,34 @@
     }
   },
   "tag_ids": [
-    16
+    180,
+    16,
+    6,
+    9,
+    93,
+    57,
+    428
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "6": "defining",
+    "9": "defining",
+    "16": "defining",
+    "57": "unweighted",
+    "93": "unweighted",
+    "180": "incidental",
+    "428": "unweighted"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 2,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.1111,
+    "popularityPercentile": 0.4377,
+    "fanFavouriteDiscoveryScore": 5.4237,
+    "fanFavouriteDiscoveryPercentile": 0.4242
   }
 }
