@@ -9,9 +9,19 @@
   "titles": [
     {
       "language": "en",
-      "title": "City: Crime Stories",
+      "title": "City",
       "traits": [
         "native"
+      ],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "City: Crime Stories",
+      "traits": [
+        "native",
+        "official"
       ],
       "is_primary": true,
       "note": "MANGA Plus Creators\nGlobalCoamix"
@@ -36,8 +46,8 @@
     }
   ],
   "description": "The city is a terrible place to live. Greedy corporations, crazy cyborgs and shootouts on every corner.\nArmed gangs look at the rest of the inhabitants as their legitimate prey.\nAlice is a young girl who accidentally finds herself in the center of a criminal showdown.\nNow she can only dream of a quiet life, but it will soon become clear who is the real predator.\n\n*Source: MANGA Plus Creators*",
-  "cover": null,
-  "total_chapters": null,
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi8xLzQvNC9iL2UvMy82L2UvYmFjOC80NzhhL2I3MjgvZDQ2YTViZjAyZWI4",
+  "total_chapters": "26",
   "status": "releasing",
   "content_rating": "safe",
   "is_licensed": false,
@@ -50,7 +60,7 @@
   },
   "first_seen_at": "2026-09-07T18:17:58.828Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-09-07T15:16:00.858Z",
+  "last_updated_at": "2027-01-01T16:26:50.027Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [],
@@ -78,7 +88,8 @@
     230,
     42,
     830,
-    262
+    262,
+    428
   ],
   "spoiler_tag_ids": [],
   "stats": {

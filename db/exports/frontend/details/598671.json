@@ -2,15 +2,33 @@
   "id": 598671,
   "state": "active",
   "type": "manhwa",
-  "display_title": "Cross the Line (Kim Baljeon)",
-  "mangabaka_title": "Cross the Line (Kim Baljeon)",
-  "native_title": "크로스 더 라인 (김발전)",
-  "romanized_title": "Cross the Line (Kim Baljeon)",
+  "display_title": "Cross the Line",
+  "mangabaka_title": "Cross the Line",
+  "native_title": "크로스 더 라인",
+  "romanized_title": "Cross the Line",
   "titles": [
+    {
+      "language": "ko",
+      "title": "크로스 더 라인",
+      "traits": [
+        "native"
+      ],
+      "is_primary": true,
+      "note": null
+    },
     {
       "language": "ko",
       "title": "크로스 더 라인 (김발전)",
       "traits": [],
+      "is_primary": false,
+      "note": null
+    },
+    {
+      "language": "ko-Latn",
+      "title": "Cross the Line",
+      "traits": [
+        "native"
+      ],
       "is_primary": true,
       "note": null
     },
@@ -18,14 +36,14 @@
       "language": "ko-Latn",
       "title": "Cross the Line (Kim Baljeon)",
       "traits": [],
-      "is_primary": true,
+      "is_primary": false,
       "note": null
     }
   ],
   "description": null,
-  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9iL2MvMi9kL2MvYy81L2YvYWQwOC80YmUzL2JiZmQvMjYzOTIyNGRkYmY3",
+  "cover": "https://cdn.mangabaka.dev/imgproxy/plain/x350@1/aHR0cHM6Ly9pbWFnZXMubWFuZ2FiYWthLmRldi9lL2IvNi81L2IvYS9kLzMvODBjOC80MDhmLzg4NmIvZTM2ZTA4ODljZmNi",
   "total_chapters": null,
-  "status": "unknown",
+  "status": "upcoming",
   "content_rating": "erotica",
   "is_licensed": false,
   "year": 2027,
@@ -37,14 +55,14 @@
   },
   "first_seen_at": "2027-01-01T00:42:30.314Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-31T13:24:33.418Z",
+  "last_updated_at": "2027-01-02T00:13:24.431Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
-    "Kim Baljeon"
+    "Bal-Jeon Kim"
   ],
   "artists": [
-    "Kim Baljeon"
+    "Bal-Jeon Kim"
   ],
   "links": {
     "mangabaka": "https://mangabaka.org/598671",
@@ -52,7 +70,11 @@
     "read_en_all": []
   },
   "source": {
-    "anilist": null,
+    "anilist": {
+      "id": 214927,
+      "rating": null,
+      "url": "https://anilist.co/manga/214927"
+    },
     "animeplanet": null,
     "mangaupdates": {
       "id": "09n0xje",
@@ -63,19 +85,29 @@
   "tag_ids": [
     46,
     41,
+    180,
     16,
     32
   ],
   "spoiler_tag_ids": [],
+  "tag_weights": {
+    "16": "defining",
+    "32": "defining",
+    "41": "defining",
+    "46": "defining",
+    "180": "incidental"
+  },
   "stats": {
-    "popularity": null,
+    "popularity": 16,
     "favourites": null,
     "meanScore": null
   },
   "analytics": {
-    "fanFavouriteRaw": null,
-    "fanFavouriteWeighted": null,
-    "fanFavouritePercentile": null
+    "fanFavouriteRaw": 0,
+    "fanRatioPercentile": 33.1202,
+    "popularityPercentile": 8.7562,
+    "fanFavouriteDiscoveryScore": 9.3237,
+    "fanFavouriteDiscoveryPercentile": 8.2245
   },
   "context": {
     "primaryProfile": null,

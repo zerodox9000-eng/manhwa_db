@@ -2,7 +2,7 @@
   "id": 615303,
   "state": "active",
   "type": "manhwa",
-  "display_title": "You Can't Quit the Company in The Heat Cycle",
+  "display_title": "You Can't Quit During a Heat Cycle",
   "mangabaka_title": "Heat Cycle-en Toesaga An Dwaeyo",
   "native_title": "히트사이클엔 퇴사가 안 돼요",
   "romanized_title": "Heat Cycle-en Toesaga An Dwaeyo",
@@ -41,9 +41,16 @@
     },
     {
       "language": "en",
-      "title": "You Can't Quit the Company in The Heat Cycle",
+      "title": "You Can't Quit During a Heat Cycle",
       "traits": [],
       "is_primary": true,
+      "note": null
+    },
+    {
+      "language": "en",
+      "title": "You Can't Quit the Company in The Heat Cycle",
+      "traits": [],
+      "is_primary": false,
       "note": null
     }
   ],
@@ -62,7 +69,7 @@
   },
   "first_seen_at": "2027-01-01T00:42:26.663Z",
   "first_seen_at_is_trusted": true,
-  "last_updated_at": "2026-12-31T03:51:49.868Z",
+  "last_updated_at": "2027-01-02T00:32:24.468Z",
   "mangabaka_latest_rank": null,
   "mangabaka_latest_snapshot_at": null,
   "authors": [
@@ -79,13 +86,19 @@
   "source": {
     "anilist": {
       "id": 221850,
-      "rating": null,
+      "rating": 70,
       "url": "https://anilist.co/manga/221850"
     },
     "animeplanet": null,
-    "mangaupdates": null
+    "mangaupdates": {
+      "id": "r0ams0n",
+      "rating": null,
+      "url": "https://www.mangaupdates.com/series/r0ams0n"
+    }
   },
   "tag_ids": [
+    46,
+    41,
     31,
     33,
     9,
@@ -97,21 +110,23 @@
   "tag_weights": {
     "9": "defining",
     "31": "defining",
-    "33": "incidental",
+    "33": "defining",
+    "41": "defining",
+    "46": "defining",
     "57": "unweighted",
     "93": "unweighted",
     "428": "unweighted"
   },
   "stats": {
-    "popularity": 7,
+    "popularity": 27,
     "favourites": 1,
-    "meanScore": 70
+    "meanScore": 67
   },
   "analytics": {
-    "fanFavouriteRaw": 14.2857,
-    "fanRatioPercentile": 99.8114,
-    "popularityPercentile": 2.8418,
-    "fanFavouriteDiscoveryScore": 19.2757,
-    "fanFavouriteDiscoveryPercentile": 20.6869
+    "fanFavouriteRaw": 3.7037,
+    "fanRatioPercentile": 95.3897,
+    "popularityPercentile": 14.8674,
+    "fanFavouriteDiscoveryScore": 37.6476,
+    "fanFavouriteDiscoveryPercentile": 41.6611
   }
 }
